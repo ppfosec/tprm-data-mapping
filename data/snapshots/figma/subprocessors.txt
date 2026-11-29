@@ -1,5 +1,5 @@
 # source: https://www.figma.com/sub-processors/
-# collected: 2026-11-28
+# collected: 2026-11-29
 
 Figma Sub-processors
 Last Updated:

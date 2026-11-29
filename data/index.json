@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:57:31+00:00",
+  "generated_at": "2026-11-29T12:07:10+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,10 +155,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 171,
-            "revisions": 170,
+            "captures": 173,
+            "revisions": 172,
             "first": "2024-09-26",
-            "last": "2026-11-28"
+            "last": "2026-11-29"
           }
         },
         {
@@ -590,10 +590,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 336,
-            "revisions": 335,
+            "captures": 337,
+            "revisions": 336,
             "first": "2021-09-03",
-            "last": "2026-11-17"
+            "last": "2026-11-28"
           }
         },
         {
@@ -1106,8 +1106,8 @@
           "Canada": 1,
           "Indonesia": 1,
           "Chile": 1,
-          "Poland": 1,
           "Austria": 1,
+          "Poland": 1,
           "Italy": 1
         },
         "scanned": 26,
@@ -1951,10 +1951,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 432,
-            "revisions": 431,
+            "captures": 429,
+            "revisions": 428,
             "first": "2024-01-18",
-            "last": "2026-11-27"
+            "last": "2026-11-17"
           }
         },
         {
@@ -3036,20 +3036,20 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 369,
-        "placeable": 369,
+        "total": 376,
+        "placeable": 376,
         "unplaceable": 0,
-        "eea": 148,
-        "non_eea": 221,
+        "eea": 152,
+        "non_eea": 224,
         "countries": {
-          "United States": 113,
-          "Spain": 35,
-          "Canada": 29,
-          "United Kingdom": 26,
-          "Greece": 21,
+          "United States": 114,
+          "Spain": 36,
+          "Canada": 30,
+          "United Kingdom": 27,
+          "Greece": 22,
+          "Ireland": 19,
           "Poland": 19,
-          "Ireland": 18,
-          "Portugal": 18,
+          "Portugal": 19,
           "India": 16,
           "Norway": 8,
           "Germany": 7,
@@ -3064,8 +3064,8 @@
           "Costa Rica": 3,
           "Indonesia": 3,
           "Mexico": 3,
-          "South Korea": 2,
           "Italy": 2,
+          "South Korea": 2,
           "Brazil": 2,
           "France": 1,
           "Austria": 1,
