@@ -612,10 +612,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 173,
-            "revisions": 172,
+            "captures": 174,
+            "revisions": 173,
             "first": "2024-09-26",
-            "last": "2026-11-29"
+            "last": "2026-11-30"
           }
         },
         {
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "596 of 632 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "593 of 625 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -653,11 +653,15 @@
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 44 open roles"
+              "excerpt": "United Kingdom: 42 open roles"
             },
             {
               "kind": "stat",
               "excerpt": "Australia: 17 open roles"
+            },
+            {
+              "kind": "stat",
+              "excerpt": "Japan: 14 open roles"
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
@@ -676,18 +680,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "location": "Bangalore, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             },
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Sydney, Australia",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
               "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -779,23 +783,23 @@
       },
       "jobs": {
         "ok": true,
-        "total": 634,
-        "placeable": 632,
+        "total": 627,
+        "placeable": 625,
         "unplaceable": 2,
-        "eea": 36,
-        "non_eea": 596,
+        "eea": 32,
+        "non_eea": 593,
         "countries": {
           "United States": 493,
-          "United Kingdom": 44,
+          "United Kingdom": 42,
           "Australia": 17,
-          "Germany": 15,
           "Japan": 14,
           "South Korea": 12,
+          "Germany": 12,
           "Singapore": 9,
           "Ireland": 9,
-          "France": 9,
+          "France": 8,
           "India": 7,
-          "Switzerland": 5,
+          "Switzerland": 4,
           "Canada": 3,
           "Italy": 2,
           "Spain": 1
@@ -811,6 +815,13 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
+                "location": "Bangalore, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+              },
+              {
+                "title": "Applied AI Architect",
                 "location": "Mumbai, India",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
                 "matched": "across time zones",
@@ -822,13 +833,6 @@
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-              },
-              {
-                "title": "Applied AI Architect",
-                "location": "Bangalore, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               }
             ]
           },
@@ -1044,8 +1048,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 337,
-            "revisions": 336,
+            "captures": 340,
+            "revisions": 339,
             "first": "2021-09-03",
             "last": "2026-11-28"
           }
@@ -1181,9 +1185,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 532,
+        "total": 540,
         "placeable": 3,
-        "unplaceable": 529,
+        "unplaceable": 537,
         "eea": 0,
         "non_eea": 3,
         "countries": {
@@ -1662,11 +1666,11 @@
       },
       "jobs": {
         "ok": true,
-        "total": 392,
-        "placeable": 392,
+        "total": 390,
+        "placeable": 390,
         "unplaceable": 0,
         "eea": 59,
-        "non_eea": 333,
+        "non_eea": 331,
         "countries": {
           "United States": 213,
           "Japan": 38,
@@ -1678,7 +1682,7 @@
           "Australia": 13,
           "South Korea": 11,
           "Brazil": 11,
-          "India": 7,
+          "India": 5,
           "Spain": 4,
           "Mexico": 4,
           "Israel": 3,
@@ -1687,11 +1691,11 @@
           "Colombia": 2,
           "Denmark": 2,
           "Sweden": 2,
+          "United Arab Emirates": 2,
           "Portugal": 1,
-          "United Arab Emirates": 1,
-          "Canada": 1,
-          "Indonesia": 1,
           "Chile": 1,
+          "Indonesia": 1,
+          "Canada": 1,
           "Austria": 1,
           "Poland": 1,
           "Italy": 1
@@ -1968,10 +1972,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 251,
-            "revisions": 250,
+            "captures": 254,
+            "revisions": 253,
             "first": "2022-05-27",
-            "last": "2026-11-15"
+            "last": "2026-11-29"
           }
         },
         {
@@ -2110,18 +2114,18 @@
       },
       "jobs": {
         "ok": true,
-        "total": 771,
-        "placeable": 690,
-        "unplaceable": 81,
+        "total": 770,
+        "placeable": 691,
+        "unplaceable": 79,
         "eea": 128,
-        "non_eea": 562,
+        "non_eea": 563,
         "countries": {
           "United States": 335,
-          "Ireland": 90,
+          "Ireland": 89,
           "Canada": 59,
-          "Singapore": 52,
+          "Singapore": 51,
           "United Kingdom": 46,
-          "India": 41,
+          "India": 43,
           "Mexico": 28,
           "Japan": 14,
           "Australia": 11,
@@ -2137,6 +2141,7 @@
           "Brazil": 2,
           "Malaysia": 2,
           "Israel": 1,
+          "Italy": 1,
           "Netherlands": 1
         },
         "scanned": 26,
@@ -2146,7 +2151,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 7,
+            "count": 6,
             "examples": [
               {
                 "title": "Account Executive - Platforms Hunter (French Fluency)",
@@ -2163,11 +2168,11 @@
                 "excerpt": "act. Own the complete sales cycle, from lead generation through to product adoption within the target Startup segment. Develop robust outbound strategies and execute creative prospecting programmes to create and nurture new bus"
               },
               {
-                "title": "Account Executive, Platforms Hunter (Spanish fluency)",
-                "location": "Dublin ",
-                "url": "https://stripe.com/jobs/search?gh_jid=8319459",
+                "title": "Account Executive, SaaS Platforms Grower",
+                "location": "Dublin",
+                "url": "https://stripe.com/jobs/search?gh_jid=8241294",
                 "matched": "segment",
-                "excerpt": "act. Own the complete sales cycle, from lead generation through to product adoption within the target Startup segment. Develop robust outbound strategies and execute creative prospecting programmes to create and nurture new bus"
+                "excerpt": "re a curious, well-rounded strategic seller who builds strong relationships with Stripe’s clients in this key segment. You’re comfortable owning your territory and balancing a mix of high-value, strategic deals with smaller, hi"
               }
             ]
           }
@@ -2396,10 +2401,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 429,
-            "revisions": 428,
+            "captures": 464,
+            "revisions": 463,
             "first": "2024-01-18",
-            "last": "2026-11-17"
+            "last": "2026-11-29"
           }
         },
         {
@@ -2428,10 +2433,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 87,
-            "revisions": 86,
+            "captures": 88,
+            "revisions": 87,
             "first": "2019-04-01",
-            "last": "2026-11-17"
+            "last": "2026-11-20"
           }
         }
       ],
@@ -2440,7 +2445,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "130 of 140 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "128 of 138 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2552,22 +2557,22 @@
       },
       "jobs": {
         "ok": true,
-        "total": 140,
-        "placeable": 140,
+        "total": 138,
+        "placeable": 138,
         "unplaceable": 0,
         "eea": 10,
-        "non_eea": 130,
+        "non_eea": 128,
         "countries": {
           "United States": 93,
           "United Kingdom": 18,
           "Germany": 7,
           "Brazil": 5,
-          "Japan": 5,
+          "Japan": 4,
           "France": 3,
           "Israel": 3,
           "India": 2,
-          "Australia": 2,
           "Singapore": 1,
+          "Australia": 1,
           "South Korea": 1
         },
         "scanned": 26,
@@ -2623,7 +2628,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 5,
+            "count": 6,
             "examples": [
               {
                 "title": "Data & Integration Engineer, Business Systems",
@@ -3040,13 +3045,13 @@
           "Canada": 53,
           "United Kingdom": 35,
           "India": 30,
-          "Poland": 12,
+          "Poland": 13,
           "Australia": 11,
-          "France": 11,
           "Singapore": 11,
-          "Germany": 10,
-          "Spain": 9,
+          "France": 10,
           "Ireland": 9,
+          "Germany": 9,
+          "Spain": 8,
           "Israel": 7,
           "Netherlands": 6,
           "Brazil": 6,
@@ -3056,7 +3061,6 @@
           "Sweden": 2,
           "United Arab Emirates": 2,
           "Mexico": 1,
-          "Italy": 1,
           "Switzerland": 1
         },
         "scanned": 26,
@@ -3535,40 +3539,40 @@
       },
       "jobs": {
         "ok": true,
-        "total": 376,
-        "placeable": 376,
+        "total": 372,
+        "placeable": 372,
         "unplaceable": 0,
-        "eea": 152,
+        "eea": 148,
         "non_eea": 224,
         "countries": {
-          "United States": 114,
+          "United States": 115,
           "Spain": 36,
-          "Canada": 30,
-          "United Kingdom": 27,
+          "Canada": 29,
+          "United Kingdom": 28,
           "Greece": 22,
           "Ireland": 19,
-          "Poland": 19,
-          "Portugal": 19,
-          "India": 16,
+          "Poland": 18,
+          "Portugal": 18,
+          "India": 15,
           "Norway": 8,
-          "Germany": 7,
           "Switzerland": 7,
-          "Japan": 6,
+          "Germany": 6,
           "Romania": 6,
           "Australia": 5,
           "Singapore": 5,
-          "Netherlands": 4,
+          "Japan": 5,
           "Hungary": 4,
           "Belgium": 3,
           "Costa Rica": 3,
           "Indonesia": 3,
           "Mexico": 3,
+          "Netherlands": 3,
           "Italy": 2,
           "South Korea": 2,
           "Brazil": 2,
+          "Israel": 2,
           "France": 1,
           "Austria": 1,
-          "Israel": 1,
           "Denmark": 1
         },
         "scanned": 26,
@@ -3695,8 +3699,8 @@
               },
               {
                 "title": "Manager, Salesforce Revenue Cloud",
-                "location": "Bangalore, India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
+                "location": "United States",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
                 "matched": "Salesforce",
                 "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
@@ -3923,10 +3927,10 @@
             {
               "kind": "job",
               "title": "Security Software Engineer, Detection & Response",
-              "location": "Hybrid - San Francisco, New York City, London",
-              "url": "https://job-boards.greenhouse.io/vercel/jobs/6111332004",
+              "location": "Remote - United States",
+              "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
               "matched": "on-call",
-              "excerpt": "ponse (EDR) and fleet management across Mac, Windows, and Linux, email security, and GitHub controls Join the on-call rotation, work with the managed security operations center (SOC) on escalations, and automate evidence collec"
+              "excerpt": "solation, and credential revocation, and help evolve Vector, Vercel's AI-powered triage system Participate in on-call and incident response, and turn what you learn into better detections, tooling, and preventative controls Wha"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -3990,7 +3994,7 @@
         "non_eea": 76,
         "countries": {
           "United States": 68,
-          "United Kingdom": 11,
+          "United Kingdom": 10,
           "Germany": 5,
           "Australia": 3
         },
@@ -4012,10 +4016,10 @@
               },
               {
                 "title": "Security Software Engineer, Detection & Response",
-                "location": "Hybrid - San Francisco, New York City, London",
-                "url": "https://job-boards.greenhouse.io/vercel/jobs/6111332004",
+                "location": "Remote - United States",
+                "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
                 "matched": "on-call",
-                "excerpt": "ponse (EDR) and fleet management across Mac, Windows, and Linux, email security, and GitHub controls Join the on-call rotation, work with the managed security operations center (SOC) on escalations, and automate evidence collec"
+                "excerpt": "solation, and credential revocation, and help evolve Vector, Vercel's AI-powered triage system Participate in on-call and incident response, and turn what you learn into better detections, tooling, and preventative controls Wha"
               },
               {
                 "title": "Security Software Engineer, IAM",
