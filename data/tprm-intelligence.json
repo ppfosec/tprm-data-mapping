@@ -612,10 +612,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 174,
-            "revisions": 173,
+            "captures": 177,
+            "revisions": 176,
             "first": "2024-09-26",
-            "last": "2026-11-30"
+            "last": "2026-12-01"
           }
         },
         {
@@ -628,10 +628,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 98,
-            "revisions": 97,
+            "captures": 100,
+            "revisions": 99,
             "first": "2025-03-11",
-            "last": "2026-11-26"
+            "last": "2026-12-01"
           }
         }
       ],
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "593 of 625 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "606 of 638 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,15 +649,15 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 493 open roles"
+              "excerpt": "United States: 504 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 42 open roles"
+              "excerpt": "United Kingdom: 41 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Australia: 17 open roles"
+              "excerpt": "Australia: 18 open roles"
             },
             {
               "kind": "stat",
@@ -680,18 +680,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Bangalore, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             },
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "location": "Sydney, Australia",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -783,21 +783,21 @@
       },
       "jobs": {
         "ok": true,
-        "total": 627,
-        "placeable": 625,
+        "total": 640,
+        "placeable": 638,
         "unplaceable": 2,
         "eea": 32,
-        "non_eea": 593,
+        "non_eea": 606,
         "countries": {
-          "United States": 493,
-          "United Kingdom": 42,
-          "Australia": 17,
+          "United States": 504,
+          "United Kingdom": 41,
+          "Australia": 18,
           "Japan": 14,
+          "Germany": 14,
           "South Korea": 12,
-          "Germany": 12,
           "Singapore": 9,
-          "Ireland": 9,
           "France": 8,
+          "Ireland": 7,
           "India": 7,
           "Switzerland": 4,
           "Canada": 3,
@@ -815,13 +815,6 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Bangalore, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Mumbai, India",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
                 "matched": "across time zones",
@@ -833,6 +826,13 @@
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Bangalore, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               }
             ]
           },
@@ -1185,9 +1185,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 540,
+        "total": 534,
         "placeable": 3,
-        "unplaceable": 537,
+        "unplaceable": 531,
         "eea": 0,
         "non_eea": 3,
         "countries": {
@@ -1232,7 +1232,7 @@
             "label": "Travel expected",
             "severity": "high",
             "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 4,
+            "count": 5,
             "examples": [
               {
                 "title": "Data Center Architect",
@@ -1348,22 +1348,6 @@
                 "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
               }
             ]
-          },
-          {
-            "key": "sovereignty_work",
-            "label": "Sovereignty workstream",
-            "severity": "low",
-            "why": "They are staffing the problem, which is a good sign and an admission it is open.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Enterprise Architect - Toronto, Canada",
-                "location": "Distributed",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8319377?gh_jid=8319377",
-                "matched": "sovereign",
-                "excerpt": "ctivity, telco integration Application performance: caching, latency, scaling at the edge Data protection and sovereignty: data residency, encryption and key management, post-quantum readiness Preferred Experience Financial servi"
-              }
-            ]
           }
         ]
       },
@@ -1474,7 +1458,7 @@
       "category": "Observability",
       "public_evidence_only": true,
       "surface": {
-        "grade": "43",
+        "grade": "46",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "3 public documents · 4 open reconciliations"
@@ -1666,38 +1650,38 @@
       },
       "jobs": {
         "ok": true,
-        "total": 390,
-        "placeable": 390,
+        "total": 388,
+        "placeable": 388,
         "unplaceable": 0,
         "eea": 59,
-        "non_eea": 331,
+        "non_eea": 329,
         "countries": {
-          "United States": 213,
+          "United States": 210,
           "Japan": 38,
-          "France": 26,
+          "France": 27,
           "Ireland": 22,
-          "Singapore": 20,
-          "Netherlands": 19,
+          "Singapore": 21,
+          "Netherlands": 18,
           "United Kingdom": 18,
-          "Australia": 13,
+          "Australia": 12,
+          "Brazil": 12,
           "South Korea": 11,
-          "Brazil": 11,
           "India": 5,
           "Spain": 4,
           "Mexico": 4,
           "Israel": 3,
           "Saudi Arabia": 3,
+          "United Arab Emirates": 3,
           "Germany": 3,
           "Colombia": 2,
           "Denmark": 2,
           "Sweden": 2,
-          "United Arab Emirates": 2,
           "Portugal": 1,
-          "Chile": 1,
           "Indonesia": 1,
           "Canada": 1,
-          "Austria": 1,
+          "Chile": 1,
           "Poland": 1,
+          "Austria": 1,
           "Italy": 1
         },
         "scanned": 26,
@@ -1707,7 +1691,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 2,
+            "count": 3,
             "examples": [
               {
                 "title": "Manager, Corporate Security",
@@ -1722,6 +1706,13 @@
                 "url": "https://careers.datadoghq.com/detail/8102794/?gh_jid=8102794",
                 "matched": "on-call",
                 "excerpt": "ustomer needs and business impact Stay hands-on: contribute to design decisions and participate in the team’s on-call rotation Recruit, mentor, and develop engineers as the team grows beyond its initial size Help build a strong"
+              },
+              {
+                "title": "Recruiting Operations Program Manager",
+                "location": "New York, New York, USA",
+                "url": "https://careers.datadoghq.com/detail/8237428/?gh_jid=8237428",
+                "matched": "on call",
+                "excerpt": "in a renewal conversation Comfortable owning a roadmap and influencing without authority: making prioritization calls, saying no, and bringing sourcers and leadership along with you Humble, thoughtful, and driven by a sense of"
               }
             ]
           },
@@ -1948,39 +1939,39 @@
       "documents": [
         {
           "kind": "privacy",
-          "url": "https://stripe.com/privacy",
+          "url": "https://stripe.com/en-ca/privacy",
           "path": "data/snapshots/stripe/privacy.txt",
-          "lines": 1072,
-          "chars": 96172,
-          "sha256": "9c54f1e37b4bae11",
+          "lines": 851,
+          "chars": 69850,
+          "sha256": "6c10803f0f2d8727",
           "note": null,
           "archive": {
             "ok": true,
             "captures": 500,
             "revisions": 499,
-            "first": "2008-07-19",
-            "last": "2020-04-30"
+            "first": "2019-04-05",
+            "last": "2023-07-08"
           }
         },
         {
           "kind": "dpa",
-          "url": "https://stripe.com/legal/dpa",
+          "url": "https://stripe.com/en-ca/legal/dpa",
           "path": "data/snapshots/stripe/dpa.txt",
-          "lines": 321,
-          "chars": 28681,
-          "sha256": "2da116f320774a92",
+          "lines": 320,
+          "chars": 28682,
+          "sha256": "eaf826a4603d0035",
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 254,
-            "revisions": 253,
-            "first": "2022-05-27",
-            "last": "2026-11-29"
+            "captures": 85,
+            "revisions": 84,
+            "first": "2022-05-30",
+            "last": "2026-10-11"
           }
         },
         {
           "kind": "subprocessors",
-          "url": "https://stripe.com/legal/service-providers",
+          "url": "https://stripe.com/en-ca/legal/service-providers",
           "path": "data/snapshots/stripe/subprocessors.txt",
           "lines": 476,
           "chars": 17902,
@@ -1988,10 +1979,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 111,
-            "revisions": 110,
-            "first": "2022-12-05",
-            "last": "2026-11-05"
+            "captures": 38,
+            "revisions": 37,
+            "first": "2023-01-09",
+            "last": "2026-11-18"
           }
         }
       ],
@@ -2000,7 +1991,7 @@
           "rule": "subprocessor_gap",
           "severity": "low",
           "headline": "Segment appears in hiring, not in the published documents",
-          "detail": "Engineering job descriptions name Segment, but it does not appear anywhere in the legal documents collected including the sub-processor list at https://stripe.com/legal/service-providers.",
+          "detail": "Engineering job descriptions name Segment, but it does not appear anywhere in the legal documents collected including the sub-processor list at https://stripe.com/en-ca/legal/service-providers.",
           "claim": null,
           "evidence": [
             {
@@ -2110,38 +2101,38 @@
         "sensitivity_score": 30,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "jobs": {
         "ok": true,
-        "total": 770,
-        "placeable": 691,
-        "unplaceable": 79,
-        "eea": 128,
-        "non_eea": 563,
+        "total": 764,
+        "placeable": 684,
+        "unplaceable": 80,
+        "eea": 129,
+        "non_eea": 555,
         "countries": {
-          "United States": 335,
-          "Ireland": 89,
-          "Canada": 59,
-          "Singapore": 51,
-          "United Kingdom": 46,
+          "United States": 330,
+          "Ireland": 90,
+          "Canada": 61,
+          "Singapore": 50,
+          "United Kingdom": 45,
           "India": 43,
-          "Mexico": 28,
+          "Mexico": 26,
           "Japan": 14,
-          "Australia": 11,
           "Spain": 11,
-          "Germany": 10,
-          "France": 7,
+          "Australia": 10,
+          "Germany": 9,
+          "France": 6,
           "Romania": 5,
           "Taiwan": 4,
           "Belgium": 3,
           "New Zealand": 3,
           "Luxembourg": 3,
-          "Sweden": 2,
           "Brazil": 2,
           "Malaysia": 2,
           "Israel": 1,
           "Italy": 1,
+          "Sweden": 1,
           "Netherlands": 1
         },
         "scanned": 26,
@@ -2179,6 +2170,76 @@
         ]
       },
       "drift": [
+        {
+          "id": "stripe-privacy-2026-12-01",
+          "vendor_id": "stripe",
+          "vendor_name": "Stripe",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-01",
+          "url": "https://stripe.com/en-ca/privacy",
+          "hunks": [
+            {
+              "before": "November 20, 2026",
+              "after": "January 16, 2025"
+            },
+            {
+              "before": "We build programmable financial infrastructure.",
+              "after": "We provide financial infrastructure for the internet."
+            },
+            {
+              "before": "Individuals and businesses of all sizes use our technology and services to facilitate purchases, accept payments, send payouts, and manage their online businesses.",
+              "after": "Individuals and businesses of all sizes use our technology and services to facilitate purchases, accept payments, send payouts, and manage online businesses."
+            },
+            {
+              "before": "This Privacy Policy (“Policy”) describes the Personal Data that we collect, how we use and share it, and how you can reach us with privacy-related inquiries.",
+              "after": "This Privacy Policy (“Policy”) describes the Personal Data that we collect, how we use and share it, and details on how you can reach us with privacy-related inquiries."
+            },
+            {
+              "before": "Depending on the activity, Stripe assumes the role of a “data controller” and/or “data processor”.",
+              "after": "Depending on the activity, Stripe assumes the role of a “data controller” and/or “data processor” (or “service provider”)."
+            },
+            {
+              "before": "In this Policy, “Stripe”, “we”, “our,” or “us” refers to the Stripe entity responsible for the collection, use, processing, and handling of Personal Data as described in this document.",
+              "after": "In this Policy, “Stripe”, “we”, “our,” or “us” refers to the Stripe entity responsible for the collection, use, and handling of Personal Data as described in this document."
+            }
+          ]
+        },
+        {
+          "id": "stripe-dpa-2026-12-01",
+          "vendor_id": "stripe",
+          "vendor_name": "Stripe",
+          "document": "dpa",
+          "document_label": "Data processing agreement",
+          "date": "2026-12-01",
+          "url": "https://stripe.com/en-ca/legal/dpa",
+          "hunks": [
+            {
+              "before": "Last updated:",
+              "after": "Last updated: 28 September 2026"
+            },
+            {
+              "before": "September 28, 2026",
+              "after": null
+            },
+            {
+              "before": "This Data Processing Agreement (“",
+              "after": "This Data Processing Agreement (\""
+            },
+            {
+              "before": "”) is between the Stripe entity specified in the Agreement (and its Affiliate(s), collectively “Stripe”) and the User specified in the Agreement, and is subject to and incorporated by reference into the Agreement.",
+              "after": "\") is between the Stripe entity specified in the Agreement (and its Affiliate(s), collectively \"Stripe\") and the User specified in the Agreement, and is subject to and incorporated by reference into the Agreement."
+            },
+            {
+              "before": "This DPA governs Stripe’s and its Aﬃliates’ Processing of Personal Data.",
+              "after": "This DPA governs Stripe's and its Affiliates' Processing of Personal Data."
+            },
+            {
+              "before": "Stripe as Data Processor and Data Controller.",
+              "after": "Stripe as Data Processor and Data Controller"
+            }
+          ]
+        },
         {
           "id": "stripe-privacy-2026-11-21",
           "vendor_id": "stripe",
@@ -2306,76 +2367,6 @@
               "after": "Stripe as Data Processor and Data Controller."
             }
           ]
-        },
-        {
-          "id": "stripe-privacy-2026-10-17",
-          "vendor_id": "stripe",
-          "vendor_name": "Stripe",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-10-17",
-          "url": "https://stripe.com/en-ca/privacy",
-          "hunks": [
-            {
-              "before": "April 28, 2026",
-              "after": "January 16, 2025"
-            },
-            {
-              "before": "Individuals and businesses of all sizes use our technology and services to facilitate purchases, accept payments, send payouts, and manage their online businesses.",
-              "after": "Individuals and businesses of all sizes use our technology and services to facilitate purchases, accept payments, send payouts, and manage online businesses."
-            },
-            {
-              "before": "This Privacy Policy (“Policy”) describes the Personal Data that we collect, how we use and share it, and how you can reach us with privacy-related inquiries.",
-              "after": "This Privacy Policy (“Policy”) describes the Personal Data that we collect, how we use and share it, and details on how you can reach us with privacy-related inquiries."
-            },
-            {
-              "before": "In this Policy, “Stripe”, “we”, “our,” or “us” refers to the Stripe entity responsible for the collection, use, processing, and handling of Personal Data as described in this document.",
-              "after": "In this Policy, “Stripe”, “we”, “our,” or “us” refers to the Stripe entity responsible for the collection, use, and handling of Personal Data as described in this document."
-            },
-            {
-              "before": "Depending on your jurisdiction, the specific Stripe entity responsible for your Personal Data might vary.",
-              "after": "Depending on your jurisdiction, the specific Stripe entity accountable for your Personal Data might vary."
-            },
-            {
-              "before": "“Services” refers to the products, services, devices, and applications that we provide under the Stripe Services Agreement or the Stripe Credit Card Terms of Service (collectively, “Business Services”), or the Stripe Consumer Terms of Service (“End User Services”); websites (“Sites”) like Stripe.com and Link.com; and other Stripe applications and online services.",
-              "after": "“Services” refers to the products, services, devices, and applications, that we provide under the Stripe Services Agreement (“Business Services”) or the Stripe Consumer Terms of Service (“End User Services”); websites (“Sites”) like Stripe.com and Link.com; and other Stripe applications and online services."
-            }
-          ]
-        },
-        {
-          "id": "stripe-dpa-2026-10-17",
-          "vendor_id": "stripe",
-          "vendor_name": "Stripe",
-          "document": "dpa",
-          "document_label": "Data processing agreement",
-          "date": "2026-10-17",
-          "url": "https://stripe.com/en-ca/legal/dpa",
-          "hunks": [
-            {
-              "before": "Last updated:",
-              "after": "Last updated: 28 September 2026"
-            },
-            {
-              "before": "September 28, 2026",
-              "after": null
-            },
-            {
-              "before": "This Data Processing Agreement (“",
-              "after": "This Data Processing Agreement (\""
-            },
-            {
-              "before": "”) is between the Stripe entity specified in the Agreement (and its Affiliate(s), collectively “Stripe”) and the User specified in the Agreement, and is subject to and incorporated by reference into the Agreement.",
-              "after": "\") is between the Stripe entity specified in the Agreement (and its Affiliate(s), collectively \"Stripe\") and the User specified in the Agreement, and is subject to and incorporated by reference into the Agreement."
-            },
-            {
-              "before": "This DPA governs Stripe’s and its Aﬃliates’ Processing of Personal Data.",
-              "after": "This DPA governs Stripe's and its Affiliates' Processing of Personal Data."
-            },
-            {
-              "before": "Stripe as Data Processor and Data Controller.",
-              "after": "Stripe as Data Processor and Data Controller"
-            }
-          ]
         }
       ]
     },
@@ -2385,7 +2376,7 @@
       "category": "Design SaaS",
       "public_evidence_only": true,
       "surface": {
-        "grade": "48",
+        "grade": "47",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "3 public documents · 2 open reconciliations"
@@ -2401,10 +2392,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 464,
-            "revisions": 463,
+            "captures": 469,
+            "revisions": 468,
             "first": "2024-01-18",
-            "last": "2026-11-29"
+            "last": "2026-12-01"
           }
         },
         {
@@ -2445,7 +2436,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "128 of 138 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "127 of 137 placeable roles name no EEA site — most prominently United States, United Kingdom, Israel. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2454,15 +2445,15 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 93 open roles"
+              "excerpt": "United States: 90 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 18 open roles"
+              "excerpt": "United Kingdom: 17 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Brazil: 5 open roles"
+              "excerpt": "Israel: 6 open roles"
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
@@ -2557,19 +2548,19 @@
       },
       "jobs": {
         "ok": true,
-        "total": 138,
-        "placeable": 138,
+        "total": 137,
+        "placeable": 137,
         "unplaceable": 0,
         "eea": 10,
-        "non_eea": 128,
+        "non_eea": 127,
         "countries": {
-          "United States": 93,
-          "United Kingdom": 18,
+          "United States": 90,
+          "United Kingdom": 17,
           "Germany": 7,
+          "Israel": 6,
           "Brazil": 5,
           "Japan": 4,
           "France": 3,
-          "Israel": 3,
           "India": 2,
           "Singapore": 1,
           "Australia": 1,
@@ -2599,11 +2590,11 @@
                 "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As a Business Systems Architect"
               },
               {
-                "title": "Compliance Engineer",
-                "location": "San Francisco, CA • New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6223155004?gh_jid=6223155004",
+                "title": "Data Engineer Intern (2027)",
+                "location": "San Francisco, CA • New York, NY",
+                "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
                 "matched": "from anywhere in the world",
-                "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As a Compliance Engineer at Figm"
+                "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! We are looking for Data Engineer"
               }
             ]
           },
@@ -2628,7 +2619,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 6,
+            "count": 7,
             "examples": [
               {
                 "title": "Data & Integration Engineer, Business Systems",
@@ -2658,15 +2649,8 @@
             "label": "Government enclave",
             "severity": "low",
             "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
-            "count": 2,
+            "count": 1,
             "examples": [
-              {
-                "title": "Compliance Engineer",
-                "location": "San Francisco, CA • New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6223155004?gh_jid=6223155004",
-                "matched": "FedRAMP",
-                "excerpt": "le in designing, implementing, and testing security controls across multiple compliance frameworks, including FedRAMP, SOC 2, ISO 27001, and NIST. You will collaborate closely with security, infrastructure, and product engineer"
-              },
               {
                 "title": "Director, Governance Risk & Compliance",
                 "location": "San Francisco, CA • New York, NY • United States",
@@ -3035,27 +3019,27 @@
       },
       "jobs": {
         "ok": true,
-        "total": 244,
-        "placeable": 239,
+        "total": 243,
+        "placeable": 238,
         "unplaceable": 5,
         "eea": 39,
-        "non_eea": 200,
+        "non_eea": 199,
         "countries": {
-          "United States": 117,
-          "Canada": 53,
-          "United Kingdom": 35,
+          "United States": 116,
+          "Canada": 49,
+          "United Kingdom": 38,
           "India": 30,
           "Poland": 13,
+          "Ireland": 11,
           "Australia": 11,
           "Singapore": 11,
           "France": 10,
-          "Ireland": 9,
-          "Germany": 9,
-          "Spain": 8,
-          "Israel": 7,
+          "Germany": 10,
+          "Spain": 9,
           "Netherlands": 6,
-          "Brazil": 6,
+          "Israel": 6,
           "Japan": 5,
+          "Brazil": 5,
           "South Korea": 4,
           "Austria": 3,
           "Sweden": 2,
@@ -3070,7 +3054,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 19,
+            "count": 18,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -3100,7 +3084,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 7,
+            "count": 6,
             "examples": [
               {
                 "title": "Backend Engineer, Trusted Agentic Development",
@@ -3110,18 +3094,18 @@
                 "excerpt": "e in code and design reviews, explain implementation trade-offs, and seek feedback on your work. Take part in on-call or operational support where your team's ownership model requires it. What you’ll bring Hands-on experience b"
               },
               {
-                "title": "Cloud Platform Engineer",
-                "location": "Remote, Canada; Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8889193002",
-                "matched": "on-call",
-                "excerpt": "integration and continuous delivery (CI/CD) pipelines to support end-to-end delivery workflows. Take part in on-call or operational support where your team’s ownership model requires it. What you’ll bring Experience operating"
-              },
-              {
                 "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
                 "location": "Remote, Canada; Remote, United Kingdom; Remote, United States",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002",
                 "matched": "on-call",
                 "excerpt": "urity, and Customer Support to keep customer commitments, architecture, and investments aligned. Take part in on-call or operational support where your team’s ownership model requires it. What you'll bring You have led engineer"
+              },
+              {
+                "title": "Engineering Manager, Architecture Engineering: Async",
+                "location": "Remote, Poland; Remote, United Kingdom",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002",
+                "matched": "on-call",
+                "excerpt": "admap projects and rescoping work when deadlines can't be met. Run the team's part of GitLab.com's first-tier on-call rotation, including shift coverage, onboarding, and handovers, and serve as incident commander for high-sever"
               }
             ]
           },
@@ -3130,15 +3114,8 @@
             "label": "Cross-region replication",
             "severity": "high",
             "why": "Resilience design moves copies by default, and failover does not ask permission.",
-            "count": 4,
+            "count": 3,
             "examples": [
-              {
-                "title": "Cloud Platform Engineer",
-                "location": "Remote, Canada; Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8889193002",
-                "matched": "multi-region",
-                "excerpt": "bility to document systems and collaborate across teams. Optional: experience with managed, multi-cluster, or multi-region Kubernetes, service meshes, policy as code, observability, or Kubernetes-native infrastructure as code; open"
-              },
               {
                 "title": "Customer Success Architect, Japan",
                 "location": "Remote, Japan",
@@ -3152,6 +3129,13 @@
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002",
                 "matched": "disaster recovery",
                 "excerpt": "with external products. Core Features, Resilience &amp; Response: compliance and operations driven features, disaster recovery, automated failover, rate limiting, and incident response automation. Switchboard &amp; Control Plane: the AP"
+              },
+              {
+                "title": "Director of Product Management, Platforms ",
+                "location": "Remote, United States",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8893054002",
+                "matched": "disaster recovery",
+                "excerpt": "tools to monitor, observe, and operate their Dedicated tenants. Guide capabilities such as customer-initiated disaster recovery and geographic redundancy, and enable earlier access to beta features on GitLab Dedicated. Reduce the delay b"
               }
             ]
           },
@@ -3160,7 +3144,7 @@
             "label": "Travel expected",
             "severity": "high",
             "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 4,
+            "count": 3,
             "examples": [
               {
                 "title": "Demo Architect, EMEA",
@@ -3223,16 +3207,16 @@
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               },
               {
-                "title": "Cloud Platform Engineer",
-                "location": "Remote, Canada; Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8889193002",
+                "title": "Customer Success Architect",
+                "location": "Remote, United States",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               },
               {
-                "title": "Customer Success Architect",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
+                "title": "Customer Success Architect, Australia",
+                "location": "Remote, Australia",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               }
@@ -3539,14 +3523,14 @@
       },
       "jobs": {
         "ok": true,
-        "total": 372,
-        "placeable": 372,
+        "total": 364,
+        "placeable": 364,
         "unplaceable": 0,
         "eea": 148,
-        "non_eea": 224,
+        "non_eea": 216,
         "countries": {
-          "United States": 115,
-          "Spain": 36,
+          "United States": 107,
+          "Spain": 35,
           "Canada": 29,
           "United Kingdom": 28,
           "Greece": 22,
@@ -3556,22 +3540,22 @@
           "India": 15,
           "Norway": 8,
           "Switzerland": 7,
+          "Australia": 6,
           "Germany": 6,
           "Romania": 6,
-          "Australia": 5,
-          "Singapore": 5,
           "Japan": 5,
           "Hungary": 4,
+          "Singapore": 4,
           "Belgium": 3,
           "Costa Rica": 3,
           "Indonesia": 3,
           "Mexico": 3,
           "Netherlands": 3,
-          "Italy": 2,
+          "France": 2,
           "South Korea": 2,
+          "Italy": 2,
           "Brazil": 2,
           "Israel": 2,
-          "France": 1,
           "Austria": 1,
           "Denmark": 1
         },
@@ -3612,7 +3596,7 @@
             "label": "Travel expected",
             "severity": "high",
             "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 8,
+            "count": 9,
             "examples": [
               {
                 "title": "Consulting Architect - Observability",
@@ -3629,34 +3613,11 @@
                 "excerpt": "a corporate environment like Python, Javascript, Go or Chef/Puppet etc. Understanding of databasesAbility and willingness to travel from time to time as required Comfortable working remotely in a highly distributed team Bonus Points BS or Ma"
               },
               {
-                "title": "Consulting Architect - Search",
-                "location": "India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=7447236&gh_jid=7447236",
-                "matched": "willingness to travel",
-                "excerpt": "conversations. Proven ability to lead and articulate technical solutions to stakeholders. Travel: Ability and willingness to travel to client sites periodically as required for project success (up to 20%)&nbsp; Work Style: Comfortable workin"
-              }
-            ]
-          },
-          {
-            "key": "oncall",
-            "label": "On-call access",
-            "severity": "high",
-            "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 2,
-            "examples": [
-              {
-                "title": "Principal Software Engineer I - Platform Billing Core",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
-                "matched": "on-call",
-                "excerpt": "Finance to set roadmap priorities. Make sure plans are feasible and aligned with business goals. Take part in on-call rotations. Make sure systems are production-ready through automation, resilience testing, and alerting. What"
-              },
-              {
-                "title": "Principal Software Engineer I - Platform Billing Experience",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245815&gh_jid=8245815",
-                "matched": "on-call",
-                "excerpt": "Finance to set roadmap priorities. Make sure plans are feasible and aligned with business goals. Take part in on-call rotations. Make sure systems are production-ready through automation, resilience testing, and alerting. What"
+                "title": "Consulting Architect (Public Sector)",
+                "location": "Paris, France",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
+                "matched": "Willingness to travel",
+                "excerpt": "with senior and C-level stakeholders, and the ability to explain the business value of outcome-based delivery Willingness to travel and to work at customer sites (up to 60%), as well as comfort working in a distributed remote team Bonus Poin"
               }
             ]
           },
@@ -3673,6 +3634,22 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426",
                 "matched": "disaster recovery",
                 "excerpt": "ping and index strategies where the original design no longer holds Lead major-version upgrades, snapshot and disaster recovery strategy, and multi-cluster architectures Diagnose performance problems across the full stack — Elastic, the"
+              }
+            ]
+          },
+          {
+            "key": "oncall",
+            "label": "On-call access",
+            "severity": "high",
+            "why": "Out-of-hours production access, granted broadly and audited thinly.",
+            "count": 1,
+            "examples": [
+              {
+                "title": "Principal Software Engineer I - Platform Billing Core",
+                "location": "United States",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
+                "matched": "on-call",
+                "excerpt": "Finance to set roadmap priorities. Make sure plans are feasible and aligned with business goals. Take part in on-call rotations. Make sure systems are production-ready through automation, resilience testing, and alerting. What"
               }
             ]
           },
@@ -3699,8 +3676,8 @@
               },
               {
                 "title": "Manager, Salesforce Revenue Cloud",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
+                "location": "India",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
                 "matched": "Salesforce",
                 "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
@@ -3711,7 +3688,7 @@
             "label": "Nationality restriction",
             "severity": "low",
             "why": "Some roles are nationality-gated, which means the rest are deliberately not.",
-            "count": 3,
+            "count": 4,
             "examples": [
               {
                 "title": "Consulting Architect - Observability (Canberra)",
@@ -3721,18 +3698,18 @@
                 "excerpt": "unicate to a variety of stakeholders up to the C-suite level What You Bring Based in Canberra, with a current Security Clearance (NV1 or NV2) Minimum of 5 years as a Consulting Architect or senior IT functional leadership experience Histo"
               },
               {
+                "title": "Consulting Architect (Public Sector)",
+                "location": "Paris, France",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
+                "matched": "security clearance",
+                "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
+              },
+              {
                 "title": "Consulting Architect - Security (EMEA / Public Sector eligible ) ",
                 "location": "Germany",
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8153274&gh_jid=8153274",
                 "matched": "security clearance",
                 "excerpt": "s, with the ability to pivot easily between delivery and strategic engagements Eligibility to obtain national security clearance in your country of employment (screening sponsored by Elastic where required) Willingness to travel and work"
-              },
-              {
-                "title": "Elastic Consulting Architect - Public Sector",
-                "location": "United Kingdom",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8018328&gh_jid=8018328",
-                "matched": "Security clearance",
-                "excerpt": "s. Given the opportunity and the organisations that you will be working with, you must be a current holder of Security clearance. What You Will Be Doing: Strong customer advocacy, relationship building, and communications skills The abili"
               }
             ]
           },
@@ -3741,7 +3718,7 @@
             "label": "Government enclave",
             "severity": "low",
             "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
-            "count": 3,
+            "count": 2,
             "examples": [
               {
                 "title": "Principal Software Developer - Security - Elasticsearch",
@@ -3756,13 +3733,6 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
                 "matched": "Impact Level",
                 "excerpt": "ment, and debugging, while continuing to own the outcomes. Is eligible to work in Department of Defense (DoD) Impact Level 4 or above cloud service environments. &nbsp; Compensation for this role is in the form of base salary.&nbsp;"
-              },
-              {
-                "title": "Principal Software Engineer I - Platform Billing Experience",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245815&gh_jid=8245815",
-                "matched": "Impact Level",
-                "excerpt": "ystems, and improve code quality — while owning the outcomes. Eligible to work in Department of Defense (DoD) Impact Level 4 or above cloud service environments. &nbsp; Compensation for this role is in the form of base salary.&nbsp;"
               }
             ]
           }
@@ -3988,12 +3958,12 @@
       "jobs": {
         "ok": true,
         "total": 85,
-        "placeable": 81,
-        "unplaceable": 4,
+        "placeable": 80,
+        "unplaceable": 5,
         "eea": 5,
-        "non_eea": 76,
+        "non_eea": 75,
         "countries": {
-          "United States": 68,
+          "United States": 67,
           "United Kingdom": 10,
           "Germany": 5,
           "Australia": 3
