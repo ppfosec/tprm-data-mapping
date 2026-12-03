@@ -1,5 +1,180 @@
 [
   {
+    "id": "stripe-privacy-2026-12-03",
+    "vendor_id": "stripe",
+    "vendor_name": "Stripe",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-03",
+    "url": "https://stripe.com/privacy",
+    "hunks": [
+      {
+        "before": "January 16, 2025",
+        "after": "November 20, 2026"
+      },
+      {
+        "before": "We provide financial infrastructure for the internet.",
+        "after": "We build programmable financial infrastructure."
+      },
+      {
+        "before": "Individuals and businesses of all sizes use our technology and services to facilitate purchases, accept payments, send payouts, and manage online businesses.",
+        "after": "Individuals and businesses of all sizes use our technology and services to facilitate purchases, accept payments, send payouts, and manage their online businesses."
+      },
+      {
+        "before": "This Privacy Policy (“Policy”) describes the Personal Data that we collect, how we use and share it, and details on how you can reach us with privacy-related inquiries.",
+        "after": "This Privacy Policy (“Policy”) describes the Personal Data that we collect, how we use and share it, and how you can reach us with privacy-related inquiries."
+      },
+      {
+        "before": "Depending on the activity, Stripe assumes the role of a “data controller” and/or “data processor” (or “service provider”).",
+        "after": "Depending on the activity, Stripe assumes the role of a “data controller” and/or “data processor”."
+      },
+      {
+        "before": "In this Policy, “Stripe”, “we”, “our,” or “us” refers to the Stripe entity responsible for the collection, use, and handling of Personal Data as described in this document.",
+        "after": "In this Policy, “Stripe”, “we”, “our,” or “us” refers to the Stripe entity responsible for the collection, use, processing, and handling of Personal Data as described in this document."
+      }
+    ]
+  },
+  {
+    "id": "stripe-dpa-2026-12-03",
+    "vendor_id": "stripe",
+    "vendor_name": "Stripe",
+    "document": "dpa",
+    "document_label": "Data processing agreement",
+    "date": "2026-12-03",
+    "url": "https://stripe.com/legal/dpa",
+    "hunks": [
+      {
+        "before": "Last updated: 28 September 2026",
+        "after": "Last updated:"
+      },
+      {
+        "before": null,
+        "after": "September 28, 2026"
+      },
+      {
+        "before": "This Data Processing Agreement (\"",
+        "after": "This Data Processing Agreement (“"
+      },
+      {
+        "before": "\") is between the Stripe entity specified in the Agreement (and its Affiliate(s), collectively \"Stripe\") and the User specified in the Agreement, and is subject to and incorporated by reference into the Agreement.",
+        "after": "”) is between the Stripe entity specified in the Agreement (and its Affiliate(s), collectively “Stripe”) and the User specified in the Agreement, and is subject to and incorporated by reference into the Agreement."
+      },
+      {
+        "before": "This DPA governs Stripe's and its Affiliates' Processing of Personal Data.",
+        "after": "This DPA governs Stripe’s and its Aﬃliates’ Processing of Personal Data."
+      },
+      {
+        "before": "Stripe as Data Processor and Data Controller",
+        "after": "Stripe as Data Processor and Data Controller."
+      }
+    ]
+  },
+  {
+    "id": "figma-subprocessors-2026-12-03",
+    "vendor_id": "figma",
+    "vendor_name": "Figma",
+    "document": "subprocessors",
+    "document_label": "Sub-processor list",
+    "date": "2026-12-03",
+    "url": "https://www.figma.com/sub-processors/",
+    "hunks": [
+      {
+        "before": "October 23, 2026",
+        "after": "Dec 1, 2026"
+      },
+      {
+        "before": "Figma maintains an up-to-date list of all sub-processors below, including a description of their processing activities, the categories of personal data they process, and the locations where data is processed.",
+        "after": "Figma keeps this list up to date and customers may subscribe to updates about new or replacement sub-processors using the"
+      },
+      {
+        "before": "Customers may subscribe to updates about new or replacement sub-processors using the",
+        "after": null
+      },
+      {
+        "before": null,
+        "after": "Figma uses the infrastructure Sub-processors listed below to host and process Customer Content and to provide additional functionality related to the Services, such as web infrastructure, service analytics and diagnostics, and identity management."
+      },
+      {
+        "before": null,
+        "after": "Information about Enterprise data hosting options is available"
+      },
+      {
+        "before": null,
+        "after": "here"
+      }
+    ]
+  },
+  {
+    "id": "vercel-privacy-2026-12-03",
+    "vendor_id": "vercel",
+    "vendor_name": "Vercel",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-03",
+    "url": "https://vercel.com/legal/privacy-notice",
+    "hunks": [
+      {
+        "before": null,
+        "after": "Policies"
+      },
+      {
+        "before": null,
+        "after": "Copy for LLM"
+      },
+      {
+        "before": null,
+        "after": "View Markdown"
+      },
+      {
+        "before": "On this page",
+        "after": null
+      },
+      {
+        "before": "About Vercel",
+        "after": null
+      },
+      {
+        "before": "Applicability",
+        "after": null
+      }
+    ]
+  },
+  {
+    "id": "vercel-dpa-2026-12-03",
+    "vendor_id": "vercel",
+    "vendor_name": "Vercel",
+    "document": "dpa",
+    "document_label": "Data processing agreement",
+    "date": "2026-12-03",
+    "url": "https://vercel.com/legal/dpa",
+    "hunks": [
+      {
+        "before": null,
+        "after": "Customers"
+      },
+      {
+        "before": null,
+        "after": "Copy for LLM"
+      },
+      {
+        "before": null,
+        "after": "View Markdown"
+      },
+      {
+        "before": "On this page",
+        "after": null
+      },
+      {
+        "before": "Data Processing Addendum",
+        "after": null
+      },
+      {
+        "before": "Introduction",
+        "after": null
+      }
+    ]
+  },
+  {
     "id": "stripe-privacy-2026-12-01",
     "vendor_id": "stripe",
     "vendor_name": "Stripe",
