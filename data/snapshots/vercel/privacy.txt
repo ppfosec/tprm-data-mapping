@@ -1,5 +1,5 @@
 # source: https://vercel.com/legal/privacy-notice
-# collected: 2026-12-04
+# collected: 2026-12-05
 
 Policies
 Privacy Notice
@@ -301,7 +301,7 @@ VeraSafe Data Privacy Framework Dispute Resolution Procedure
 .
 Subject to the terms of the VeraSafe Data Privacy Framework Dispute Resolution Procedure, VeraSafe will provide appropriate recourse free of charge to you.
 To file a complaint with VeraSafe and participate in the VeraSafe Data Privacy Framework Dispute Resolution Procedure, please submit the required information here:
-https://www.verasafe.com/privacy-services/dispute-resolution/submit-dispute/
+https://www.verasafe.com/public-resources/dispute-resolution/submit-dispute
 For transfers of personal information to a third party acting as a controller, Vercel complies with the DPF
 Notice Principle
 and

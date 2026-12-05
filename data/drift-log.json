@@ -1,5 +1,35 @@
 [
   {
+    "id": "cloudflare-privacy-2026-12-05",
+    "vendor_id": "cloudflare",
+    "vendor_name": "Cloudflare",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-05",
+    "url": "https://www.cloudflare.com/privacypolicy/",
+    "hunks": [
+      {
+        "before": "(“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
+        "after": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
+      }
+    ]
+  },
+  {
+    "id": "vercel-privacy-2026-12-05",
+    "vendor_id": "vercel",
+    "vendor_name": "Vercel",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-05",
+    "url": "https://vercel.com/legal/privacy-notice",
+    "hunks": [
+      {
+        "before": "https://www.verasafe.com/privacy-services/dispute-resolution/submit-dispute/",
+        "after": "https://www.verasafe.com/public-resources/dispute-resolution/submit-dispute"
+      }
+    ]
+  },
+  {
     "id": "stripe-privacy-2026-12-03",
     "vendor_id": "stripe",
     "vendor_name": "Stripe",
