@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:10:41+00:00",
+  "generated_at": "2026-12-06T12:07:21+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,10 +155,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 184,
-            "revisions": 183,
+            "captures": 186,
+            "revisions": 185,
             "first": "2024-09-26",
-            "last": "2026-12-05"
+            "last": "2026-12-06"
           }
         },
         {
@@ -180,13 +180,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 668,
-        "placeable": 666,
+        "total": 667,
+        "placeable": 665,
         "unplaceable": 2,
         "eea": 30,
-        "non_eea": 636,
+        "non_eea": 635,
         "countries": {
-          "United States": 527,
+          "United States": 526,
           "United Kingdom": 44,
           "Australia": 19,
           "Japan": 16,
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "636 of 666 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "635 of 665 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,7 +297,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 527 open roles"
+              "excerpt": "United States: 526 open roles"
             },
             {
               "kind": "stat",
@@ -566,8 +566,8 @@
           "url": "https://www.cloudflare.com/privacypolicy/",
           "path": "data/snapshots/cloudflare/privacy.txt",
           "lines": 648,
-          "chars": 47103,
-          "sha256": "cb4e75ad4a9122d5",
+          "chars": 47104,
+          "sha256": "134f6c8048da2879",
           "note": null,
           "archive": {
             "ok": true,
@@ -898,6 +898,21 @@
       },
       "drift": [
         {
+          "id": "cloudflare-privacy-2026-12-06",
+          "vendor_id": "cloudflare",
+          "vendor_name": "Cloudflare",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-06",
+          "url": "https://www.cloudflare.com/privacypolicy/",
+          "hunks": [
+            {
+              "before": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
+              "after": "(\u0000\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
+            }
+          ]
+        },
+        {
           "id": "cloudflare-privacy-2026-12-05",
           "vendor_id": "cloudflare",
           "vendor_name": "Cloudflare",
@@ -969,29 +984,6 @@
             {
               "before": "(“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
               "after": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
-            }
-          ]
-        },
-        {
-          "id": "cloudflare-other-2026-11-07",
-          "vendor_id": "cloudflare",
-          "vendor_name": "Cloudflare",
-          "document": "other",
-          "document_label": "Other legal page",
-          "date": "2026-11-07",
-          "url": "https://www.cloudflare.com/trust-hub/gdpr/",
-          "hunks": [
-            {
-              "before": "Cloudflare's network can encrypt data throughout its journey from origin servers to end-users, using the very latest protocols.",
-              "after": "Cloudflare’s network can encrypt data throughout its journey from origin servers to end-users, using the very latest protocols."
-            },
-            {
-              "before": "Cloudflare's Web Analytics does not use any client-side state, such as cookies or localStorage, to collect usage metrics — and never 'fingerprints' individual users.",
-              "after": "Cloudflare’s Web Analytics does not use any client-side state, such as cookies or localStorage, to collect usage metrics — and never ‘fingerprints’ individual users."
-            },
-            {
-              "before": "In many regions — including Japan — Cloudflare lets organizations control which regional data centers their traffic is inspected in and where logs are sent.",
-              "after": "In many regions Cloudflare lets organizations control which regional data centers their traffic is inspected in and where logs are sent."
             }
           ]
         }
@@ -3007,13 +2999,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 364,
-        "placeable": 364,
+        "total": 366,
+        "placeable": 366,
         "unplaceable": 0,
         "eea": 150,
-        "non_eea": 214,
+        "non_eea": 216,
         "countries": {
-          "United States": 103,
+          "United States": 105,
           "Spain": 39,
           "Canada": 29,
           "United Kingdom": 29,
@@ -3122,22 +3114,6 @@
             ]
           },
           {
-            "key": "oncall",
-            "label": "On-call access",
-            "severity": "high",
-            "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Principal Software Engineer I - Platform Billing Core",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
-                "matched": "on-call",
-                "excerpt": "Finance to set roadmap priorities. Make sure plans are feasible and aligned with business goals. Take part in on-call rotations. Make sure systems are production-ready through automation, resilience testing, and alerting. What"
-              }
-            ]
-          },
-          {
             "key": "named_tooling",
             "label": "Named internal tooling",
             "severity": "low",
@@ -3212,11 +3188,11 @@
                 "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
               },
               {
-                "title": "Principal Software Engineer I - Platform Billing Core",
+                "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
                 "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105",
                 "matched": "Impact Level",
-                "excerpt": "ment, and debugging, while continuing to own the outcomes. Is eligible to work in Department of Defense (DoD) Impact Level 4 or above cloud service environments. &nbsp; Compensation for this role is in the form of base salary.&nbsp;"
+                "excerpt": "problems into executable work and holding the outcome. Eligibility to work in the Department of Defense (DoD) Impact Level 4 or above cloud environments. &nbsp; Compensation for this role is in the form of base salary.&nbsp; This ro"
               }
             ]
           }
@@ -3600,7 +3576,7 @@
         "sensitivity_score": 20,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "score": {
         "total": 81,
