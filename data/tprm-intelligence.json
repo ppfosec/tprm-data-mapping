@@ -612,10 +612,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 188,
-            "revisions": 187,
+            "captures": 191,
+            "revisions": 190,
             "first": "2024-09-26",
-            "last": "2026-12-07"
+            "last": "2026-12-08"
           }
         },
         {
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "639 of 670 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "645 of 677 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,11 +649,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 526 open roles"
+              "excerpt": "United States: 535 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 47 open roles"
+              "excerpt": "United Kingdom: 46 open roles"
             },
             {
               "kind": "stat",
@@ -783,22 +783,22 @@
       },
       "jobs": {
         "ok": true,
-        "total": 672,
-        "placeable": 670,
+        "total": 679,
+        "placeable": 677,
         "unplaceable": 2,
-        "eea": 31,
-        "non_eea": 639,
+        "eea": 32,
+        "non_eea": 645,
         "countries": {
-          "United States": 526,
-          "United Kingdom": 47,
+          "United States": 535,
+          "United Kingdom": 46,
           "Australia": 19,
           "Japan": 16,
           "Germany": 13,
-          "Singapore": 12,
           "South Korea": 12,
-          "Ireland": 8,
+          "Singapore": 11,
+          "Ireland": 9,
           "France": 7,
-          "India": 6,
+          "India": 5,
           "Switzerland": 4,
           "Canada": 3,
           "Italy": 2,
@@ -1041,10 +1041,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 340,
-            "revisions": 339,
+            "captures": 345,
+            "revisions": 344,
             "first": "2021-09-03",
-            "last": "2026-11-28"
+            "last": "2026-12-05"
           }
         },
         {
@@ -1057,10 +1057,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 161,
-            "revisions": 160,
+            "captures": 162,
+            "revisions": 161,
             "first": "2018-11-17",
-            "last": "2026-11-14"
+            "last": "2026-12-03"
           }
         },
         {
@@ -1174,13 +1174,13 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "jobs": {
         "ok": true,
-        "total": 540,
+        "total": 538,
         "placeable": 2,
-        "unplaceable": 538,
+        "unplaceable": 536,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1190,11 +1190,41 @@
         "scanned": 26,
         "signals": [
           {
+            "key": "travel",
+            "label": "Travel expected",
+            "severity": "high",
+            "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
+            "count": 7,
+            "examples": [
+              {
+                "title": "Cloudforce One REACT Analyst",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8448304?gh_jid=8448304",
+                "matched": "travel up to 20%",
+                "excerpt": "bash command line executables to conduct static analysis and investigate IOCs Travel requirements Ability to travel up to 20% of the time Position may require foreign and domestic travel, passport will be required &nbsp; What Makes Clo"
+              },
+              {
+                "title": "Data Center Architect",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8344893?gh_jid=8344893",
+                "matched": "international travel",
+                "excerpt": "ravel for site assessments, vendor reviews, factory testing, commissioning, and deployment support, including international travel. What success looks like Sites are qualified against real hardware requirements. Power, cooling, and connecti"
+              },
+              {
+                "title": "Data Center Design Engineer",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8227832?gh_jid=8227832",
+                "matched": "Travel up to 25%",
+                "excerpt": "s and fulfil ad-hoc reporting requests Research new and innovative power efficiency technologies and programs Travel up to 25% to perform infrastructure audits, validate data center construction work and buildouts, and participate in co"
+              }
+            ]
+          },
+          {
             "key": "oncall",
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 7,
+            "count": 6,
             "examples": [
               {
                 "title": "AI Security Research & Red Team Engineer",
@@ -1216,36 +1246,6 @@
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
                 "matched": "on-call",
                 "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
-              }
-            ]
-          },
-          {
-            "key": "travel",
-            "label": "Travel expected",
-            "severity": "high",
-            "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 6,
-            "examples": [
-              {
-                "title": "Data Center Architect",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8344893?gh_jid=8344893",
-                "matched": "international travel",
-                "excerpt": "ravel for site assessments, vendor reviews, factory testing, commissioning, and deployment support, including international travel. What success looks like Sites are qualified against real hardware requirements. Power, cooling, and connecti"
-              },
-              {
-                "title": "Data Center Design Engineer",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8227832?gh_jid=8227832",
-                "matched": "Travel up to 25%",
-                "excerpt": "s and fulfil ad-hoc reporting requests Research new and innovative power efficiency technologies and programs Travel up to 25% to perform infrastructure audits, validate data center construction work and buildouts, and participate in co"
-              },
-              {
-                "title": "Data Center Site Selection - Hyperscale",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8234130?gh_jid=8234130",
-                "matched": "Willing to travel",
-                "excerpt": "at once, across time zones, with incomplete information Has taken a campus or BTS lease from LOI to execution Willing to travel ~30% International deal experience preferred Bachelor’s degree or equivalent experience required Nice to have"
               }
             ]
           },
@@ -1316,7 +1316,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 4,
+            "count": 3,
             "examples": [
               {
                 "title": "GTM Data Specialist, Consumption & Revenue Operations",
@@ -1490,8 +1490,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 23,
-            "revisions": 22,
+            "captures": 24,
+            "revisions": 23,
             "first": "2024-05-24",
             "last": "2026-11-06"
           }
@@ -1634,29 +1634,29 @@
       },
       "jobs": {
         "ok": true,
-        "total": 390,
-        "placeable": 390,
+        "total": 391,
+        "placeable": 391,
         "unplaceable": 0,
-        "eea": 59,
-        "non_eea": 331,
+        "eea": 61,
+        "non_eea": 330,
         "countries": {
-          "United States": 216,
+          "United States": 215,
           "Japan": 39,
-          "France": 27,
-          "Ireland": 22,
-          "Netherlands": 17,
-          "United Kingdom": 17,
-          "Singapore": 15,
+          "France": 29,
+          "Ireland": 23,
+          "Netherlands": 19,
+          "United Kingdom": 18,
+          "Singapore": 16,
           "Australia": 12,
           "South Korea": 11,
-          "Brazil": 10,
+          "Brazil": 8,
           "India": 6,
-          "Spain": 5,
+          "Spain": 6,
+          "Mexico": 6,
           "United Arab Emirates": 4,
-          "Mexico": 4,
+          "Germany": 4,
           "Israel": 3,
           "Saudi Arabia": 3,
-          "Germany": 3,
           "Colombia": 2,
           "Denmark": 2,
           "Sweden": 2,
@@ -1752,7 +1752,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 2,
+            "count": 3,
             "examples": [
               {
                 "title": "FP&A Analyst, Cloud Finance",
@@ -1767,6 +1767,13 @@
                 "url": "https://careers.datadoghq.com/detail/8189660/?gh_jid=8189660",
                 "matched": "Salesforce",
                 "excerpt": "leadership and other stakeholders Manage technology used by the legal team (current tools include Brightflag, Salesforce, ChatGPT, Claude, Perplexity) and become a superuser of new tools Champion new systems and emerging AI capabi"
+              },
+              {
+                "title": "Program Manager - Technical Solutions Enablement",
+                "location": "New York, New York, USA",
+                "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
+                "matched": "Salesforce",
+                "excerpt": "to shape decisions, tell a story, and make the case for where to invest. Comfortable pulling and interpreting Salesforce and LMS data to track program performance. Strong presentation skills — builds well-structured, visually clea"
               }
             ]
           },
@@ -1955,8 +1962,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 111,
-            "revisions": 110,
+            "captures": 112,
+            "revisions": 111,
             "first": "2022-12-05",
             "last": "2026-11-05"
           }
@@ -2081,29 +2088,29 @@
       },
       "jobs": {
         "ok": true,
-        "total": 749,
-        "placeable": 673,
+        "total": 738,
+        "placeable": 662,
         "unplaceable": 76,
         "eea": 119,
-        "non_eea": 554,
+        "non_eea": 543,
         "countries": {
-          "United States": 325,
-          "Ireland": 83,
-          "Canada": 62,
+          "United States": 318,
+          "Ireland": 82,
+          "Canada": 61,
           "Singapore": 51,
-          "India": 45,
-          "United Kingdom": 45,
-          "Mexico": 25,
-          "Japan": 13,
+          "India": 44,
+          "United Kingdom": 43,
+          "Mexico": 26,
+          "Japan": 12,
           "Spain": 11,
-          "Australia": 10,
           "Germany": 9,
+          "Australia": 9,
           "France": 6,
           "Taiwan": 4,
           "Romania": 4,
           "New Zealand": 3,
+          "Luxembourg": 3,
           "Brazil": 2,
-          "Luxembourg": 2,
           "Malaysia": 2,
           "Israel": 1,
           "Italy": 1,
@@ -2368,10 +2375,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 478,
-            "revisions": 477,
+            "captures": 479,
+            "revisions": 478,
             "first": "2024-01-18",
-            "last": "2026-12-03"
+            "last": "2026-12-04"
           }
         },
         {
@@ -2412,7 +2419,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "121 of 131 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "126 of 136 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2421,7 +2428,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 87 open roles"
+              "excerpt": "United States: 89 open roles"
             },
             {
               "kind": "stat",
@@ -2524,20 +2531,20 @@
       },
       "jobs": {
         "ok": true,
-        "total": 131,
-        "placeable": 131,
+        "total": 136,
+        "placeable": 136,
         "unplaceable": 0,
         "eea": 10,
-        "non_eea": 121,
+        "non_eea": 126,
         "countries": {
-          "United States": 87,
+          "United States": 89,
           "United Kingdom": 17,
           "Germany": 7,
           "Brazil": 5,
+          "South Korea": 5,
           "Japan": 4,
           "Israel": 4,
           "France": 3,
-          "South Korea": 2,
           "India": 1,
           "Singapore": 1
         },
@@ -2565,11 +2572,27 @@
                 "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As a Business Systems Architect"
               },
               {
-                "title": "Data Engineer Intern (2027)",
-                "location": "San Francisco, CA • New York, NY",
-                "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
+                "title": "Data & Integration Engineer, Business Systems",
+                "location": "San Francisco, CA • New York, NY • United States",
+                "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004",
                 "matched": "from anywhere in the world",
-                "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! We are looking for Data Engineer"
+                "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! Our Integration Engineering team"
+              }
+            ]
+          },
+          {
+            "key": "oncall",
+            "label": "On-call access",
+            "severity": "high",
+            "why": "Out-of-hours production access, granted broadly and audited thinly.",
+            "count": 1,
+            "examples": [
+              {
+                "title": "Director, Trust & Safety",
+                "location": "San Francisco, CA • New York, NY",
+                "url": "https://boards.greenhouse.io/figma/jobs/6238506004?gh_jid=6238506004",
+                "matched": "on-call",
+                "excerpt": "he DMCA Own incident response for T&amp;S escalations in partnership with Security and Engineering, including on-call coverage for time-sensitive incidents Lead and grow the Trust &amp; Safety team – setting clear goals and KPI"
               }
             ]
           },
@@ -2843,10 +2866,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 89,
-            "revisions": 88,
+            "captures": 90,
+            "revisions": 89,
             "first": "2020-11-27",
-            "last": "2026-11-16"
+            "last": "2026-12-06"
           }
         },
         {
@@ -3001,23 +3024,23 @@
       },
       "jobs": {
         "ok": true,
-        "total": 230,
+        "total": 229,
         "placeable": 223,
-        "unplaceable": 7,
-        "eea": 37,
-        "non_eea": 186,
+        "unplaceable": 6,
+        "eea": 38,
+        "non_eea": 185,
         "countries": {
-          "United States": 111,
-          "Canada": 45,
-          "United Kingdom": 32,
-          "India": 25,
+          "United States": 109,
+          "Canada": 46,
+          "United Kingdom": 34,
+          "India": 24,
           "Poland": 13,
+          "France": 10,
           "Singapore": 10,
+          "Germany": 10,
           "Australia": 9,
-          "France": 9,
-          "Germany": 9,
-          "Spain": 7,
-          "Ireland": 6,
+          "Spain": 8,
+          "Ireland": 7,
           "Netherlands": 6,
           "Israel": 6,
           "Brazil": 5,
@@ -3423,7 +3446,7 @@
       "category": "Search and data",
       "public_evidence_only": true,
       "surface": {
-        "grade": "81",
+        "grade": "82",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "1 public documents · 1 open reconciliations"
@@ -3505,36 +3528,36 @@
       },
       "jobs": {
         "ok": true,
-        "total": 377,
-        "placeable": 377,
+        "total": 364,
+        "placeable": 364,
         "unplaceable": 0,
-        "eea": 159,
-        "non_eea": 218,
+        "eea": 152,
+        "non_eea": 212,
         "countries": {
-          "United States": 105,
-          "Spain": 41,
-          "Canada": 30,
-          "United Kingdom": 29,
-          "Greece": 27,
-          "Ireland": 22,
-          "Portugal": 22,
+          "United States": 102,
+          "Spain": 39,
+          "Canada": 28,
+          "United Kingdom": 27,
+          "Greece": 26,
           "Poland": 21,
-          "India": 16,
-          "Norway": 10,
+          "Ireland": 21,
+          "Portugal": 21,
+          "India": 17,
+          "Norway": 9,
           "Romania": 8,
-          "Switzerland": 8,
-          "Germany": 6,
+          "Switzerland": 7,
+          "Australia": 6,
           "Japan": 6,
-          "Australia": 5,
+          "Germany": 5,
           "Hungary": 5,
           "Singapore": 4,
+          "Mexico": 4,
           "Israel": 4,
           "Belgium": 3,
           "Indonesia": 3,
-          "Mexico": 3,
           "Netherlands": 3,
-          "South Korea": 2,
           "Italy": 2,
+          "South Korea": 2,
           "Costa Rica": 2,
           "Brazil": 2,
           "France": 1,
@@ -3923,16 +3946,16 @@
       },
       "jobs": {
         "ok": true,
-        "total": 81,
-        "placeable": 76,
+        "total": 84,
+        "placeable": 79,
         "unplaceable": 5,
         "eea": 5,
-        "non_eea": 71,
+        "non_eea": 74,
         "countries": {
-          "United States": 63,
+          "United States": 65,
           "United Kingdom": 10,
           "Germany": 5,
-          "Australia": 3
+          "Australia": 4
         },
         "scanned": 21,
         "signals": [
@@ -3978,7 +4001,7 @@
                 "location": "Remote - Australia",
                 "url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004",
                 "matched": "globally distributed",
-                "excerpt": "ical problems, not workarounds Available for a weekend and on-call rota Experience working on a fully remote, globally distributed team Bonus if You: Have hands-on experience with React and Next.js Have backend development experience, espec"
+                "excerpt": "ical problems, not workarounds Available for a weekend and on-call rota Experience working on a fully remote, globally distributed team Bonus if you: Have hands-on experience with React and Next.js Have backend development experience, espec"
               },
               {
                 "title": "Engineering Director, Vercel for Platforms",
@@ -4008,7 +4031,7 @@
                 "location": "Hybrid - San Francisco, New York City, Austin",
                 "url": "https://job-boards.greenhouse.io/vercel/jobs/6280828004",
                 "matched": "Salesforce",
-                "excerpt": "Friday.&nbsp; What You Will Do: Administer the martech stack, including Customer.io and its integrations with Salesforce, Snowflake, and downstream systems, so data flows reliably Build, QA, and launch campaigns, email programs, a"
+                "excerpt": "d Friday.&nbsp; What you'll do: Administer the martech stack, including Customer.io and its integrations with Salesforce, Snowflake, and downstream systems, so data flows reliably Build, QA, and launch campaigns, email programs, a"
               },
               {
                 "title": "Member of Technical Staff, Financial Data",
