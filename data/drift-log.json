@@ -1,5 +1,36 @@
 [
   {
+    "id": "anthropic-other-2026-12-09",
+    "vendor_id": "anthropic",
+    "vendor_name": "Anthropic",
+    "document": "other",
+    "document_label": "Other legal page",
+    "date": "2026-12-09",
+    "url": "https://www.anthropic.com/legal/aup",
+    "hunks": [
+      {
+        "before": null,
+        "after": "Do Not Develop Cryptographic Attacks"
+      },
+      {
+        "before": null,
+        "after": "This includes using our products or services to:"
+      },
+      {
+        "before": null,
+        "after": "Develop novel or improved methods to break widely used cryptography deployed in real-world systems, including legacy or deprecated schemes"
+      },
+      {
+        "before": null,
+        "after": "Develop novel or improved techniques for solving the mathematical problems that widely deployed cryptography relies on for its security"
+      },
+      {
+        "before": null,
+        "after": "This section does not prohibit learning about, teaching, or explaining published work, using or implementing cryptography, designing new cryptographic schemes, or unrelated mathematical research, provided these activities are not used for the purposes prohibited above."
+      }
+    ]
+  },
+  {
     "id": "cloudflare-privacy-2026-12-07",
     "vendor_id": "cloudflare",
     "vendor_name": "Cloudflare",
