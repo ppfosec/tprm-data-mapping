@@ -1,5 +1,5 @@
 # source: https://stripe.com/privacy
-# collected: 2026-12-09
+# collected: 2026-12-10
 
 Last updated:
 November 20, 2026

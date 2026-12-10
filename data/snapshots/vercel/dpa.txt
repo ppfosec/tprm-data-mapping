@@ -1,5 +1,5 @@
 # source: https://vercel.com/legal/dpa
-# collected: 2026-12-09
+# collected: 2026-12-10
 
 Customers
 Data Processing Addendum
