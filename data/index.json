@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:28:51+00:00",
+  "generated_at": "2026-12-11T19:47:01+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -100,9 +100,9 @@
           "kind": "privacy",
           "url": "https://www.anthropic.com/legal/privacy",
           "path": "data/snapshots/anthropic/privacy.txt",
-          "lines": 492,
-          "chars": 39511,
-          "sha256": "bed7cfa137fb40d6",
+          "lines": 498,
+          "chars": 40286,
+          "sha256": "ea01309ca0e492b2",
           "note": null,
           "archive": {
             "ok": true,
@@ -155,8 +155,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 192,
-            "revisions": 191,
+            "captures": 193,
+            "revisions": 192,
             "first": "2024-09-26",
             "last": "2026-12-09"
           }
@@ -180,22 +180,22 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 702,
-        "placeable": 700,
+        "total": 709,
+        "placeable": 707,
         "unplaceable": 2,
-        "eea": 37,
-        "non_eea": 663,
+        "eea": 38,
+        "non_eea": 669,
         "countries": {
-          "United States": 544,
-          "United Kingdom": 52,
-          "Australia": 19,
-          "Japan": 17,
+          "United States": 548,
+          "United Kingdom": 51,
+          "Australia": 20,
+          "Japan": 16,
           "Germany": 16,
           "South Korea": 13,
-          "Singapore": 11,
-          "Ireland": 10,
+          "Singapore": 12,
+          "Ireland": 11,
+          "India": 8,
           "France": 8,
-          "India": 6,
           "Switzerland": 4,
           "Canada": 3,
           "Italy": 2,
@@ -208,7 +208,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 3,
+            "count": 5,
             "examples": [
               {
                 "title": "Applied AI Architect",
@@ -225,11 +225,11 @@
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
               },
               {
-                "title": "Applied AI Architect ( Global Customers)",
-                "location": "Bangalore, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461252008",
+                "title": "Applied AI Architect,Cybersecurity",
+                "location": "Sydney, Australia",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
                 "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+                "excerpt": "lnerability discovery, triage, or investigation Excitement for engaging in cross-organizational collaboration across time zones, working through trade-offs, and balancing competing priorities A love of teaching, mentoring, and helping ot"
               }
             ]
           },
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "663 of 700 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "669 of 707 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,19 +297,19 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 544 open roles"
+              "excerpt": "United States: 548 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 52 open roles"
+              "excerpt": "United Kingdom: 51 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Australia: 19 open roles"
+              "excerpt": "Australia: 20 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Japan: 17 open roles"
+              "excerpt": "Japan: 16 open roles"
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
@@ -427,16 +427,51 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "score": {
-        "total": 47,
+        "total": 51,
         "footprint": 24,
-        "access": 19,
+        "access": 23,
         "transparency": 4,
         "record": 0
       },
       "drift": [
+        {
+          "id": "anthropic-privacy-2026-12-11",
+          "vendor_id": "anthropic",
+          "vendor_name": "Anthropic",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-11",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "hunks": [
+            {
+              "before": null,
+              "after": "Some of our Services may also allow you to create a username, upload a profile picture, or share other information as part of a profile, which may be visible to other users or the public depending on the Service and your settings."
+            },
+            {
+              "before": null,
+              "after": "If you interact with audio features, such as dictation, your speech is converted to a text Input."
+            },
+            {
+              "before": null,
+              "after": "By default, we don’t keep your audio and delete the recording after converting the speech to text."
+            },
+            {
+              "before": null,
+              "after": "You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models."
+            },
+            {
+              "before": null,
+              "after": "Audio sharing is off unless you turn it on."
+            },
+            {
+              "before": "When you provide Inputs—including by uploading files, granting Claude access to third-party services, or instructing Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions, or authority to do so.",
+              "after": "When you provide Inputs—including by uploading files, granting Claude access to third-party services, sharing audio, or enabling Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions, or authority to do so."
+            }
+          ]
+        },
         {
           "id": "anthropic-other-2026-12-09",
           "vendor_id": "anthropic",
@@ -527,41 +562,6 @@
               "after": null
             }
           ]
-        },
-        {
-          "id": "anthropic-other-2026-10-22",
-          "vendor_id": "anthropic",
-          "vendor_name": "Anthropic",
-          "document": "other",
-          "document_label": "Other legal page",
-          "date": "2026-10-22",
-          "url": "https://www.anthropic.com/legal/aup",
-          "hunks": [
-            {
-              "before": null,
-              "after": "Section"
-            },
-            {
-              "before": null,
-              "after": "Universal Usage Standards"
-            },
-            {
-              "before": "High-risk Use Case Requirements",
-              "after": null
-            },
-            {
-              "before": "Additional Use Case Guidelines",
-              "after": null
-            },
-            {
-              "before": null,
-              "after": "High-risk Use Case Requirements"
-            },
-            {
-              "before": null,
-              "after": "Additional Use Case Guidelines"
-            }
-          ]
         }
       ]
     },
@@ -599,10 +599,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 345,
-            "revisions": 344,
+            "captures": 346,
+            "revisions": 345,
             "first": "2021-09-03",
-            "last": "2026-12-05"
+            "last": "2026-12-10"
           }
         },
         {
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 545,
+        "total": 550,
         "placeable": 2,
-        "unplaceable": 543,
+        "unplaceable": 548,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -899,7 +899,7 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "score": {
         "total": 50,
@@ -1060,38 +1060,40 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 385,
-        "placeable": 385,
+        "total": 403,
+        "placeable": 403,
         "unplaceable": 0,
-        "eea": 61,
-        "non_eea": 324,
+        "eea": 69,
+        "non_eea": 334,
         "countries": {
-          "United States": 211,
+          "United States": 215,
           "Japan": 40,
-          "France": 28,
+          "France": 32,
           "Ireland": 23,
+          "United Kingdom": 19,
+          "Singapore": 18,
           "Netherlands": 17,
-          "Singapore": 17,
-          "United Kingdom": 16,
-          "Australia": 12,
+          "Australia": 11,
           "South Korea": 11,
+          "India": 6,
           "Brazil": 6,
           "Mexico": 6,
-          "India": 5,
           "Spain": 5,
+          "Germany": 5,
+          "United Arab Emirates": 4,
           "Israel": 3,
           "Saudi Arabia": 3,
-          "United Arab Emirates": 3,
-          "Germany": 3,
+          "Sweden": 3,
           "Colombia": 2,
-          "Indonesia": 2,
+          "Italy": 2,
           "Denmark": 2,
-          "Sweden": 2,
+          "Thailand": 1,
           "Portugal": 1,
+          "Canada": 1,
+          "Indonesia": 1,
           "Chile": 1,
           "Poland": 1,
-          "Austria": 1,
-          "Italy": 1
+          "Austria": 1
         },
         "scanned": 26,
         "signals": [
@@ -1100,7 +1102,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 3,
+            "count": 2,
             "examples": [
               {
                 "title": "Manager, Corporate Security",
@@ -1115,13 +1117,6 @@
                 "url": "https://careers.datadoghq.com/detail/8102794/?gh_jid=8102794",
                 "matched": "on-call",
                 "excerpt": "ustomer needs and business impact Stay hands-on: contribute to design decisions and participate in the team’s on-call rotation Recruit, mentor, and develop engineers as the team grows beyond its initial size Help build a strong"
-              },
-              {
-                "title": "Recruiting Operations Program Manager",
-                "location": "New York, New York, USA",
-                "url": "https://careers.datadoghq.com/detail/8237428/?gh_jid=8237428",
-                "matched": "on call",
-                "excerpt": "in a renewal conversation Comfortable owning a roadmap and influencing without authority: making prioritization calls, saying no, and bringing sourcers and leadership along with you Humble, thoughtful, and driven by a sense of"
               }
             ]
           },
@@ -1178,7 +1173,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 3,
+            "count": 4,
             "examples": [
               {
                 "title": "FP&A Analyst, Cloud Finance",
@@ -1195,11 +1190,11 @@
                 "excerpt": "leadership and other stakeholders Manage technology used by the legal team (current tools include Brightflag, Salesforce, ChatGPT, Claude, Perplexity) and become a superuser of new tools Champion new systems and emerging AI capabi"
               },
               {
-                "title": "Program Manager - Technical Solutions Enablement",
-                "location": "New York, New York, USA",
-                "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
-                "matched": "Salesforce",
-                "excerpt": "to shape decisions, tell a story, and make the case for where to invest. Comfortable pulling and interpreting Salesforce and LMS data to track program performance. Strong presentation skills — builds well-structured, visually clea"
+                "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
+                "location": "Singapore, Singapore",
+                "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250",
+                "matched": "segment",
+                "excerpt": "o Datadog’s Head of Partner Solutions APAC and Japan, and is aligned to our Channels &amp; Alliances business segment. The Partner SA is responsible for supporting a variety of technical initiatives and activities for our partn"
               }
             ]
           },
@@ -1305,6 +1300,24 @@
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
+        },
+        {
+          "rule": "subprocessor_gap",
+          "severity": "low",
+          "headline": "Segment appears in hiring, not in the published documents",
+          "detail": "Engineering job descriptions name Segment, but it does not appear anywhere in the legal documents collected including the sub-processor list at https://www.datadoghq.com/legal/subprocessors/.",
+          "claim": null,
+          "evidence": [
+            {
+              "kind": "job",
+              "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
+              "location": "Singapore, Singapore",
+              "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250",
+              "matched": "segment",
+              "excerpt": "o Datadog’s Head of Partner Solutions APAC and Japan, and is aligned to our Channels &amp; Alliances business segment. The Partner SA is responsible for supporting a variety of technical initiatives and activities for our partn"
+            }
+          ],
+          "question": "Is Segment a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
         }
       ],
       "data_classification": {
@@ -1357,9 +1370,9 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 46,
+        "total": 44,
         "footprint": 21,
-        "access": 25,
+        "access": 23,
         "transparency": 0,
         "record": 0
       },
@@ -1535,31 +1548,30 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 729,
-        "placeable": 650,
-        "unplaceable": 79,
-        "eea": 115,
-        "non_eea": 535,
+        "total": 730,
+        "placeable": 652,
+        "unplaceable": 78,
+        "eea": 116,
+        "non_eea": 536,
         "countries": {
-          "United States": 314,
-          "Ireland": 79,
-          "Canada": 62,
+          "United States": 315,
+          "Ireland": 80,
+          "Canada": 61,
           "Singapore": 51,
-          "India": 48,
+          "India": 49,
           "United Kingdom": 39,
-          "Mexico": 23,
+          "Mexico": 24,
           "Japan": 12,
+          "Germany": 10,
           "Spain": 10,
-          "Germany": 9,
           "Australia": 9,
           "France": 7,
           "Taiwan": 4,
           "Romania": 4,
           "New Zealand": 3,
-          "Luxembourg": 3,
           "Brazil": 2,
+          "Luxembourg": 2,
           "Malaysia": 2,
-          "Israel": 1,
           "Sweden": 1,
           "Belgium": 1,
           "Netherlands": 1
@@ -1941,10 +1953,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 483,
-            "revisions": 482,
+            "captures": 485,
+            "revisions": 484,
             "first": "2024-01-18",
-            "last": "2026-12-09"
+            "last": "2026-12-10"
           }
         },
         {
@@ -1982,11 +1994,11 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 148,
-        "placeable": 148,
+        "total": 149,
+        "placeable": 149,
         "unplaceable": 0,
         "eea": 10,
-        "non_eea": 138,
+        "non_eea": 139,
         "countries": {
           "United States": 100,
           "United Kingdom": 17,
@@ -1995,8 +2007,8 @@
           "South Korea": 5,
           "Japan": 4,
           "Israel": 4,
+          "India": 3,
           "France": 3,
-          "India": 2,
           "Singapore": 1
         },
         "scanned": 26,
@@ -2068,7 +2080,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 5,
+            "count": 6,
             "examples": [
               {
                 "title": "Customer Support Specialist",
@@ -2085,11 +2097,11 @@
                 "excerpt": "h teams across Finance, GTM, People, and Engineering to build reliable integrations and data pipelines across Salesforce, NetSuite, Workday, Snowflake, and other core applications. We’re looking for a Data &amp; Integration Engine"
               },
               {
-                "title": "Sales Operations Manager",
-                "location": "New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6235320004?gh_jid=6235320004",
-                "matched": "segment",
-                "excerpt": "nal processes: from pipeline analysis and forecasting accuracy to identifying patterns in rep performance and segment health that would be impossible to surface manually Partner cross-functionally with Sales Systems, Finance, a"
+                "title": "Product Support Specialist (Bengaluru, India)",
+                "location": "Bengaluru, India",
+                "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004",
+                "matched": "Zendesk",
+                "excerpt": "our Bengaluru office (in Koramangala) on a hybrid basis. What you'll do at Figma Resolve customer tickets in Zendesk, mostly by email, such as helping a designer get back into a locked account or sorting out who can view and e"
               }
             ]
           },
@@ -2116,7 +2128,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "138 of 148 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "139 of 149 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2451,26 +2463,26 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 234,
-        "placeable": 226,
-        "unplaceable": 8,
-        "eea": 41,
-        "non_eea": 185,
+        "total": 228,
+        "placeable": 219,
+        "unplaceable": 9,
+        "eea": 40,
+        "non_eea": 179,
         "countries": {
-          "United States": 108,
-          "Canada": 43,
-          "United Kingdom": 39,
-          "India": 18,
+          "United States": 102,
+          "Canada": 40,
+          "United Kingdom": 37,
           "Poland": 16,
+          "India": 16,
           "Germany": 10,
-          "Australia": 9,
           "France": 9,
           "Singapore": 9,
           "Spain": 8,
-          "Ireland": 7,
+          "Australia": 8,
           "Netherlands": 7,
-          "Israel": 7,
+          "Ireland": 6,
           "Brazil": 6,
+          "Israel": 6,
           "South Korea": 4,
           "Japan": 4,
           "Mexico": 2,
@@ -2486,7 +2498,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 16,
+            "count": 17,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -2516,7 +2528,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 4,
+            "count": 3,
             "examples": [
               {
                 "title": "Backend Engineer, Trusted Agentic Development",
@@ -2526,48 +2538,18 @@
                 "excerpt": "e in code and design reviews, explain implementation trade-offs, and seek feedback on your work. Take part in on-call or operational support where your team's ownership model requires it. What you’ll bring Hands-on experience b"
               },
               {
-                "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
-                "location": "Remote, Canada; Remote, United Kingdom; Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002",
-                "matched": "on-call",
-                "excerpt": "urity, and Customer Support to keep customer commitments, architecture, and investments aligned. Take part in on-call or operational support where your team’s ownership model requires it. What you'll bring You have led engineer"
-              },
-              {
                 "title": "Engineering Manager, Architecture Engineering: Async",
                 "location": "Remote, Poland; Remote, United Kingdom",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002",
                 "matched": "on-call",
                 "excerpt": "admap projects and rescoping work when deadlines can't be met. Run the team's part of GitLab.com's first-tier on-call rotation, including shift coverage, onboarding, and handovers, and serve as incident commander for high-sever"
-              }
-            ]
-          },
-          {
-            "key": "replication",
-            "label": "Cross-region replication",
-            "severity": "high",
-            "why": "Resilience design moves copies by default, and failover does not ask permission.",
-            "count": 3,
-            "examples": [
-              {
-                "title": "Customer Success Architect, Japan",
-                "location": "Remote, Japan",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8880999002",
-                "matched": "multi-region",
-                "excerpt": "s stakeholders on cloud and platform architecture decisions with enterprise-wide impact, which includes&nbsp; multi-region deployment strategy, secrets management architecture and network/security topology for regulated environments"
               },
               {
-                "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
-                "location": "Remote, Canada; Remote, United Kingdom; Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002",
-                "matched": "disaster recovery",
-                "excerpt": "with external products. Core Features, Resilience &amp; Response: compliance and operations driven features, disaster recovery, automated failover, rate limiting, and incident response automation. Switchboard &amp; Control Plane: the AP"
-              },
-              {
-                "title": "Director of Product Management, Platforms ",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8893054002",
-                "matched": "disaster recovery",
-                "excerpt": "tools to monitor, observe, and operate their Dedicated tenants. Guide capabilities such as customer-initiated disaster recovery and geographic redundancy, and enable earlier access to beta features on GitLab Dedicated. Reduce the delay b"
+                "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
+                "location": "Remote, Israel; Remote, United Kingdom",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
+                "matched": "on-call",
+                "excerpt": "ze impediments to our efficiency as a team (\"technical debt\"), propose and implement solutions Participate in on-call rotations to assist troubleshooting product operations, security operations, and urgent engineering issues. T"
               }
             ]
           },
@@ -2598,6 +2580,22 @@
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940610002",
                 "matched": "travel up to 25%",
                 "excerpt": "eas where needed. Experience using AI to scale how your team scopes, documents, and delivers work. Ability to travel up to 25%. About the team The Professional Services team helps customers adopt GitLab in ways that create lasting value"
+              }
+            ]
+          },
+          {
+            "key": "replication",
+            "label": "Cross-region replication",
+            "severity": "high",
+            "why": "Resilience design moves copies by default, and failover does not ask permission.",
+            "count": 1,
+            "examples": [
+              {
+                "title": "Customer Success Architect, Japan",
+                "location": "Remote, Japan",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8880999002",
+                "matched": "multi-region",
+                "excerpt": "s stakeholders on cloud and platform architecture decisions with enterprise-wide impact, which includes&nbsp; multi-region deployment strategy, secrets management architecture and network/security topology for regulated environments"
               }
             ]
           },
@@ -2659,7 +2657,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 4,
+            "count": 6,
             "examples": [
               {
                 "title": "Data Scientist, Enterprise Analytics",
@@ -2676,11 +2674,11 @@
                 "excerpt": "as they launch. Be the business owner of the partner technology stack, including the partner portal and PRM, Salesforce partner objects, the marketplace platform, and the integrations to CPQ, billing, and finance systems. Partner"
               },
               {
-                "title": "Ecosystem Operations Specialist",
-                "location": "Remote, Canada; Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907694002",
-                "matched": "Salesforce",
-                "excerpt": "e with Programs and policy owners on required notifications, documentation, and compliance reporting. Monitor Salesforce and partner-management data for missing links, incorrect ownership, incomplete attribution, failed synchroniz"
+                "title": "Manager, Solutions Architects LATAM ",
+                "location": "Remote, Brazil",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002",
+                "matched": "segment",
+                "excerpt": "AM Team: 1 to 3 Managers, or a larger group of SAs across Latin America The role Leads Managers or a large SA segment across Latin America. Owns regional standards for technical win rate, forecast quality, adoption, expansion i"
               }
             ]
           },
@@ -2733,14 +2731,6 @@
               "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002",
               "matched": "Salesforce",
               "excerpt": "as they launch. Be the business owner of the partner technology stack, including the partner portal and PRM, Salesforce partner objects, the marketplace platform, and the integrations to CPQ, billing, and finance systems. Partner"
-            },
-            {
-              "kind": "job",
-              "title": "Ecosystem Operations Specialist",
-              "location": "Remote, Canada; Remote, United States",
-              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907694002",
-              "matched": "Salesforce",
-              "excerpt": "e with Programs and policy owners on required notifications, documentation, and compliance reporting. Monitor Salesforce and partner-management data for missing links, incorrect ownership, incomplete attribution, failed synchroniz"
             }
           ],
           "question": "Is Salesforce a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
@@ -2792,6 +2782,24 @@
             }
           ],
           "question": "Is Looker a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
+        },
+        {
+          "rule": "subprocessor_gap",
+          "severity": "low",
+          "headline": "Segment appears in hiring, not in the published documents",
+          "detail": "Engineering job descriptions name Segment, but it does not appear anywhere in the legal documents collected including the sub-processor list at https://about.gitlab.com/privacy/subprocessors/.",
+          "claim": null,
+          "evidence": [
+            {
+              "kind": "job",
+              "title": "Manager, Solutions Architects LATAM ",
+              "location": "Remote, Brazil",
+              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002",
+              "matched": "segment",
+              "excerpt": "AM Team: 1 to 3 Managers, or a larger group of SAs across Latin America The role Leads Managers or a large SA segment across Latin America. Owns regional standards for technical win rate, forecast quality, adoption, expansion i"
+            }
+          ],
+          "question": "Is Segment a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
         }
       ],
       "data_classification": {
@@ -3049,42 +3057,43 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 339,
-        "placeable": 339,
+        "total": 344,
+        "placeable": 344,
         "unplaceable": 0,
-        "eea": 139,
-        "non_eea": 200,
+        "eea": 142,
+        "non_eea": 202,
         "countries": {
           "United States": 100,
-          "Spain": 37,
+          "Spain": 40,
           "Canada": 29,
-          "United Kingdom": 25,
-          "Greece": 24,
-          "Poland": 21,
-          "Ireland": 19,
-          "Portugal": 19,
+          "United Kingdom": 27,
+          "Greece": 25,
+          "Poland": 22,
+          "Ireland": 20,
+          "Portugal": 20,
           "India": 11,
-          "Norway": 8,
-          "Romania": 8,
+          "Romania": 9,
+          "Norway": 9,
+          "Switzerland": 8,
           "Germany": 7,
-          "Switzerland": 7,
           "Japan": 6,
           "Australia": 5,
           "Singapore": 5,
           "Hungary": 5,
           "Mexico": 4,
+          "Netherlands": 4,
           "Israel": 4,
           "Belgium": 3,
+          "Italy": 3,
           "Indonesia": 3,
-          "Netherlands": 3,
-          "Italy": 2,
+          "France": 2,
           "South Korea": 2,
+          "Sweden": 2,
+          "Costa Rica": 2,
           "Brazil": 2,
-          "France": 1,
-          "Costa Rica": 1,
-          "Sweden": 1,
           "Austria": 1,
-          "Denmark": 1
+          "Denmark": 1,
+          "South Africa": 1
         },
         "scanned": 26,
         "signals": [
@@ -3153,7 +3162,7 @@
             "label": "Cross-region replication",
             "severity": "high",
             "why": "Resilience design moves copies by default, and failover does not ask permission.",
-            "count": 1,
+            "count": 2,
             "examples": [
               {
                 "title": "Consulting Architect - Platform",
@@ -3161,22 +3170,13 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426",
                 "matched": "disaster recovery",
                 "excerpt": "ping and index strategies where the original design no longer holds Lead major-version upgrades, snapshot and disaster recovery strategy, and multi-cluster architectures Diagnose performance problems across the full stack — Elastic, the"
-              }
-            ]
-          },
-          {
-            "key": "oncall",
-            "label": "On-call access",
-            "severity": "high",
-            "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 1,
-            "examples": [
+              },
               {
-                "title": "Principal Software Engineer I - Platform Billing Core",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
-                "matched": "on-call",
-                "excerpt": "Finance to set roadmap priorities. Make sure plans are feasible and aligned with business goals. Take part in on-call rotations. Make sure systems are production-ready through automation, resilience testing, and alerting. What"
+                "title": "Customer Architect Observability ",
+                "location": "Barcelona, Spain",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8313426&gh_jid=8313426",
+                "matched": "multi-region",
+                "excerpt": "ty works Scale and cost&nbsp; Data tiering and retention, ingest sizing, cost per GB,&nbsp; cross-cluster and multi-region designs, Elastic Cloud&nbsp; Serverless and self-managed &nbsp; Nice to have&nbsp; Hands-on OpenTelemetry ins"
               }
             ]
           },
@@ -3245,7 +3245,7 @@
             "label": "Government enclave",
             "severity": "low",
             "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
-            "count": 3,
+            "count": 1,
             "examples": [
               {
                 "title": "Principal Software Developer (Java) - Security - Elasticsearch",
@@ -3253,20 +3253,6 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
                 "matched": "FedRAMP",
                 "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
-              },
-              {
-                "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105",
-                "matched": "Impact Level",
-                "excerpt": "problems into executable work and holding the outcome. Eligibility to work in the Department of Defense (DoD) Impact Level 4 or above cloud environments. &nbsp; Compensation for this role is in the form of base salary.&nbsp; This ro"
-              },
-              {
-                "title": "Principal Software Engineer I - Platform Billing Core",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8245817&gh_jid=8245817",
-                "matched": "Impact Level",
-                "excerpt": "ment, and debugging, while continuing to own the outcomes. Is eligible to work in Department of Defense (DoD) Impact Level 4 or above cloud service environments. &nbsp; Compensation for this role is in the form of base salary.&nbsp;"
               }
             ]
           }
@@ -3464,13 +3450,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 79,
-        "placeable": 74,
+        "total": 78,
+        "placeable": 73,
         "unplaceable": 5,
         "eea": 5,
-        "non_eea": 69,
+        "non_eea": 68,
         "countries": {
-          "United States": 61,
+          "United States": 60,
           "United Kingdom": 10,
           "Germany": 5,
           "Australia": 3

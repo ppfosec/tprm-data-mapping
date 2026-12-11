@@ -1,5 +1,40 @@
 [
   {
+    "id": "anthropic-privacy-2026-12-11",
+    "vendor_id": "anthropic",
+    "vendor_name": "Anthropic",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-11",
+    "url": "https://www.anthropic.com/legal/privacy",
+    "hunks": [
+      {
+        "before": null,
+        "after": "Some of our Services may also allow you to create a username, upload a profile picture, or share other information as part of a profile, which may be visible to other users or the public depending on the Service and your settings."
+      },
+      {
+        "before": null,
+        "after": "If you interact with audio features, such as dictation, your speech is converted to a text Input."
+      },
+      {
+        "before": null,
+        "after": "By default, we don’t keep your audio and delete the recording after converting the speech to text."
+      },
+      {
+        "before": null,
+        "after": "You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models."
+      },
+      {
+        "before": null,
+        "after": "Audio sharing is off unless you turn it on."
+      },
+      {
+        "before": "When you provide Inputs—including by uploading files, granting Claude access to third-party services, or instructing Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions, or authority to do so.",
+        "after": "When you provide Inputs—including by uploading files, granting Claude access to third-party services, sharing audio, or enabling Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions, or authority to do so."
+      }
+    ]
+  },
+  {
     "id": "cloudflare-privacy-2026-12-10",
     "vendor_id": "cloudflare",
     "vendor_name": "Cloudflare",
