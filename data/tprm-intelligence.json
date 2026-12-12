@@ -628,10 +628,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 102,
-            "revisions": 101,
+            "captures": 103,
+            "revisions": 102,
             "first": "2025-03-11",
-            "last": "2026-12-10"
+            "last": "2026-12-12"
           }
         }
       ],
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "669 of 707 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "678 of 716 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,11 +649,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 548 open roles"
+              "excerpt": "United States: 555 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 51 open roles"
+              "excerpt": "United Kingdom: 53 open roles"
             },
             {
               "kind": "stat",
@@ -779,18 +779,18 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "jobs": {
         "ok": true,
-        "total": 709,
-        "placeable": 707,
+        "total": 718,
+        "placeable": 716,
         "unplaceable": 2,
         "eea": 38,
-        "non_eea": 669,
+        "non_eea": 678,
         "countries": {
-          "United States": 548,
-          "United Kingdom": 51,
+          "United States": 555,
+          "United Kingdom": 53,
           "Australia": 20,
           "Japan": 16,
           "Germany": 16,
@@ -1053,10 +1053,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 346,
-            "revisions": 345,
+            "captures": 347,
+            "revisions": 346,
             "first": "2021-09-03",
-            "last": "2026-12-10"
+            "last": "2026-12-12"
           }
         },
         {
@@ -1069,10 +1069,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 162,
-            "revisions": 161,
+            "captures": 163,
+            "revisions": 162,
             "first": "2018-11-17",
-            "last": "2026-12-03"
+            "last": "2026-12-12"
           }
         },
         {
@@ -1190,9 +1190,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 550,
+        "total": 551,
         "placeable": 2,
-        "unplaceable": 548,
+        "unplaceable": 549,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1664,19 +1664,19 @@
       },
       "jobs": {
         "ok": true,
-        "total": 403,
-        "placeable": 403,
+        "total": 405,
+        "placeable": 405,
         "unplaceable": 0,
-        "eea": 69,
-        "non_eea": 334,
+        "eea": 70,
+        "non_eea": 335,
         "countries": {
           "United States": 215,
           "Japan": 40,
           "France": 32,
-          "Ireland": 23,
-          "United Kingdom": 19,
+          "Ireland": 24,
+          "United Kingdom": 20,
+          "Netherlands": 18,
           "Singapore": 18,
-          "Netherlands": 17,
           "Australia": 11,
           "South Korea": 11,
           "India": 6,
@@ -1694,10 +1694,10 @@
           "Thailand": 1,
           "Portugal": 1,
           "Canada": 1,
-          "Indonesia": 1,
           "Chile": 1,
-          "Poland": 1,
-          "Austria": 1
+          "Indonesia": 1,
+          "Austria": 1,
+          "Poland": 1
         },
         "scanned": 26,
         "signals": [
@@ -1971,10 +1971,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 254,
-            "revisions": 253,
+            "captures": 255,
+            "revisions": 254,
             "first": "2022-05-27",
-            "last": "2026-11-29"
+            "last": "2026-12-10"
           }
         },
         {
@@ -2113,16 +2113,16 @@
       },
       "jobs": {
         "ok": true,
-        "total": 730,
-        "placeable": 652,
+        "total": 733,
+        "placeable": 655,
         "unplaceable": 78,
-        "eea": 116,
-        "non_eea": 536,
+        "eea": 117,
+        "non_eea": 538,
         "countries": {
-          "United States": 315,
+          "United States": 316,
           "Ireland": 80,
           "Canada": 61,
-          "Singapore": 51,
+          "Singapore": 52,
           "India": 49,
           "United Kingdom": 39,
           "Mexico": 24,
@@ -2134,8 +2134,8 @@
           "Taiwan": 4,
           "Romania": 4,
           "New Zealand": 3,
+          "Luxembourg": 3,
           "Brazil": 2,
-          "Luxembourg": 2,
           "Malaysia": 2,
           "Sweden": 1,
           "Belgium": 1,
@@ -2382,7 +2382,7 @@
       "category": "Design SaaS",
       "public_evidence_only": true,
       "surface": {
-        "grade": "48",
+        "grade": "47",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "3 public documents · 2 open reconciliations"
@@ -2398,8 +2398,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 485,
-            "revisions": 484,
+            "captures": 484,
+            "revisions": 483,
             "first": "2024-01-18",
             "last": "2026-12-10"
           }
@@ -2414,10 +2414,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 17,
-            "revisions": 16,
+            "captures": 18,
+            "revisions": 17,
             "first": "2025-04-01",
-            "last": "2026-12-02"
+            "last": "2026-12-11"
           }
         },
         {
@@ -2442,7 +2442,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "139 of 149 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "137 of 147 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2451,7 +2451,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 100 open roles"
+              "excerpt": "United States: 98 open roles"
             },
             {
               "kind": "stat",
@@ -2554,13 +2554,13 @@
       },
       "jobs": {
         "ok": true,
-        "total": 149,
-        "placeable": 149,
+        "total": 147,
+        "placeable": 147,
         "unplaceable": 0,
         "eea": 10,
-        "non_eea": 139,
+        "non_eea": 137,
         "countries": {
-          "United States": 100,
+          "United States": 98,
           "United Kingdom": 17,
           "Germany": 7,
           "Brazil": 5,
@@ -2616,22 +2616,6 @@
                 "url": "https://boards.greenhouse.io/figma/jobs/6238506004?gh_jid=6238506004",
                 "matched": "on-call",
                 "excerpt": "he DMCA Own incident response for T&amp;S escalations in partnership with Security and Engineering, including on-call coverage for time-sensitive incidents Lead and grow the Trust &amp; Safety team – setting clear goals and KPI"
-              }
-            ]
-          },
-          {
-            "key": "distributed",
-            "label": "Distributed across time zones",
-            "severity": "high",
-            "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Manager, Solutions Consulting",
-                "location": "New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6223693004?gh_jid=6223693004",
-                "matched": "across multiple time zones",
-                "excerpt": "red, it’s an added plus if you also have: Practical experience using or working with Figma Experience working across multiple time zones&nbsp; Knowledge of light scripting, querying, or prototyping At Figma, one of our values is Grow as you go. W"
               }
             ]
           },
@@ -3050,14 +3034,14 @@
       },
       "jobs": {
         "ok": true,
-        "total": 228,
-        "placeable": 219,
+        "total": 229,
+        "placeable": 220,
         "unplaceable": 9,
         "eea": 40,
-        "non_eea": 179,
+        "non_eea": 180,
         "countries": {
           "United States": 102,
-          "Canada": 40,
+          "Canada": 39,
           "United Kingdom": 37,
           "Poland": 16,
           "India": 16,
@@ -3067,8 +3051,8 @@
           "Spain": 8,
           "Australia": 8,
           "Netherlands": 7,
+          "Brazil": 7,
           "Ireland": 6,
-          "Brazil": 6,
           "Israel": 6,
           "South Korea": 4,
           "Japan": 4,
@@ -3474,7 +3458,7 @@
       "category": "Search and data",
       "public_evidence_only": true,
       "surface": {
-        "grade": "82",
+        "grade": "81",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "1 public documents · 1 open reconciliations"
@@ -3556,20 +3540,20 @@
       },
       "jobs": {
         "ok": true,
-        "total": 344,
-        "placeable": 344,
+        "total": 347,
+        "placeable": 347,
         "unplaceable": 0,
-        "eea": 142,
-        "non_eea": 202,
+        "eea": 147,
+        "non_eea": 200,
         "countries": {
-          "United States": 100,
-          "Spain": 40,
+          "United States": 97,
+          "Spain": 41,
           "Canada": 29,
-          "United Kingdom": 27,
-          "Greece": 25,
-          "Poland": 22,
-          "Ireland": 20,
-          "Portugal": 20,
+          "United Kingdom": 28,
+          "Greece": 26,
+          "Poland": 23,
+          "Ireland": 21,
+          "Portugal": 21,
           "India": 11,
           "Romania": 9,
           "Norway": 9,
@@ -3976,18 +3960,18 @@
       },
       "jobs": {
         "ok": true,
-        "total": 78,
-        "placeable": 73,
+        "total": 77,
+        "placeable": 72,
         "unplaceable": 5,
         "eea": 5,
-        "non_eea": 68,
+        "non_eea": 67,
         "countries": {
-          "United States": 60,
+          "United States": 59,
           "United Kingdom": 10,
           "Germany": 5,
           "Australia": 3
         },
-        "scanned": 20,
+        "scanned": 19,
         "signals": [
           {
             "key": "oncall",
