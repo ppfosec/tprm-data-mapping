@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:28:03+00:00",
+  "generated_at": "2026-12-13T17:57:29+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,8 +155,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 193,
-            "revisions": 192,
+            "captures": 192,
+            "revisions": 191,
             "first": "2024-09-26",
             "last": "2026-12-09"
           }
@@ -602,7 +602,7 @@
             "captures": 347,
             "revisions": 346,
             "first": "2021-09-03",
-            "last": "2026-12-12"
+            "last": "2026-12-11"
           }
         },
         {
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 551,
+        "total": 553,
         "placeable": 2,
-        "unplaceable": 549,
+        "unplaceable": 551,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1092,8 +1092,8 @@
           "Canada": 1,
           "Chile": 1,
           "Indonesia": 1,
-          "Austria": 1,
-          "Poland": 1
+          "Poland": 1,
+          "Austria": 1
         },
         "scanned": 26,
         "signals": [
@@ -1548,18 +1548,18 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 733,
-        "placeable": 655,
+        "total": 731,
+        "placeable": 653,
         "unplaceable": 78,
         "eea": 117,
-        "non_eea": 538,
+        "non_eea": 536,
         "countries": {
           "United States": 316,
           "Ireland": 80,
           "Canada": 61,
           "Singapore": 52,
-          "India": 49,
-          "United Kingdom": 39,
+          "India": 48,
+          "United Kingdom": 38,
           "Mexico": 24,
           "Japan": 12,
           "Germany": 10,
@@ -3041,20 +3041,20 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 347,
-        "placeable": 347,
+        "total": 341,
+        "placeable": 341,
         "unplaceable": 0,
-        "eea": 147,
-        "non_eea": 200,
+        "eea": 143,
+        "non_eea": 198,
         "countries": {
-          "United States": 97,
-          "Spain": 41,
+          "United States": 96,
+          "Spain": 40,
           "Canada": 29,
-          "United Kingdom": 28,
-          "Greece": 26,
-          "Poland": 23,
-          "Ireland": 21,
+          "United Kingdom": 27,
+          "Greece": 25,
+          "Poland": 22,
           "Portugal": 21,
+          "Ireland": 20,
           "India": 11,
           "Romania": 9,
           "Norway": 9,
@@ -3303,8 +3303,8 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 81,
-        "footprint": 14,
+        "total": 82,
+        "footprint": 15,
         "access": 25,
         "transparency": 17,
         "record": 25
