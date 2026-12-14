@@ -1,21 +1,21 @@
 # source: https://www.cloudflare.com/trust-hub/gdpr/
-# collected: 2026-12-13
+# collected: 2026-12-14
 
 Cloudflare and GDPR compliance
 Cloudflare is a privacy-first company.
 As such, the General Data Protection Regulation ("GDPR") represents many steps we were already taking.
 We do not sell personal data we process, or use it for any purpose other than delivering our services.
 In addition, we let people access, correct, and delete their personal information, and give our customers control over the information passing through our network.
-To learn more, explore our GDPR FAQ below, or check out Cloudflare’s overall privacy policy.
+To learn more, explore our GDPR FAQ below, or check out Cloudflareâs overall privacy policy.
 Read FAQ
 Privacy policy
 Frequently asked questions
 What personal data does Cloudflare process for its customers and where?
 Cloudflare is a security, performance, and reliability company headquartered in the United States with global operations including five offices in Europe that delivers a broad range of network services to businesses of all sizes and in all geographies.
 We help make our customers' websites and Internet applications more secure, enhance the performance of their business-critical applications, and eliminate the cost and complexity of managing individual network hardware.
-Cloudflare's Global Network – which is powered by Edge servers in more than 330 cities around the world, as described
+Cloudflare's Global Network â which is powered by Edge servers in more than 330 cities around the world, as described
 here
-– serves as the foundation on which we can rapidly develop and deploy our products for our customers.
+â serves as the foundation on which we can rapidly develop and deploy our products for our customers.
 The types of personal data Cloudflare processes on behalf of a customer depend on which Cloudflare services are implemented.
 For our most popular Core Application Layer Services, Cloudflare does not store customer content, nor do we have any control of the data our customers choose to transmit, route, switch, and cache through our Global Network.
 In a limited number of cases, Cloudflare products can be used for storage of content.
@@ -40,7 +40,7 @@ here
 To view the security measures Cloudflare offers for the protection of personal data, including personal data transferred from the European Economic Area ("EEA") to the U.S., please see Annex 2 of our standard
 DPA
 How does Cloudflare address the requirements of Art. 44 of the GDPR regarding personal data transfers to the U.S.?
-The EU General Data Protection Regulation ("GDPR") provides a number of legal mechanisms to ensure that appropriate safeguards, enforceable rights, and effective legal remedies are available for European data subjects whose personal data is transferred from the EEA to a third country — a country not covered by the GDPR or deemed to have adequate data protection laws in place.
+The EU General Data Protection Regulation ("GDPR") provides a number of legal mechanisms to ensure that appropriate safeguards, enforceable rights, and effective legal remedies are available for European data subjects whose personal data is transferred from the EEA to a third country â a country not covered by the GDPR or deemed to have adequate data protection laws in place.
 Those mechanisms include:
 Where the EU Commission has decided that a third country ensures an adequate level of protection after assessing that country's rule of law, respect for human rights and fundamental freedoms, and a number of other factors;
 Where a data controller or processor has put in place binding corporate rules;
@@ -68,7 +68,7 @@ President Biden signed Executive Order 14086 ("EO14086"), which introduced new s
 Data Privacy Framework possible.
 Based on the protections afforded by EO14086, the European Commission made an adequacy finding for the EU-U.S.
 DPF.
-Importantly, these protections apply equally to all transfers – those made pursuant to one of the DPFs or those made under the EU Standard Contractual Clauses (see the
+Importantly, these protections apply equally to all transfers â those made pursuant to one of the DPFs or those made under the EU Standard Contractual Clauses (see the
 EDPB's "Information note on data transfers under the GDPR to the United States after the adoption of the adequacy decision on 10 July 2023"
 The protections introduced by EO14086 include safeguards to ensure that privacy and civil liberties are integral considerations such that (i) signals intelligence activities shall be conducted only where "necessary" to advance a validated intelligence priority, and (ii) be conducted only to the extent and in a manner that is "proportionate" to the validated intelligence priority.
 EO14086 also provides a multi-layer redress mechanism for individuals to obtain independent and binding review and redress of claims that their personal information collected through U.S. signals intelligence was processed in a way that violates their privacy rights.
@@ -130,7 +130,7 @@ We therefore would not comply with voluntary requests for data under Executive O
 In addition, Cloudflare has been a leader in encouraging additional security for data in transit, for both content and metadata, to prevent personal data from any type of prying eyes.
 In 2014, for example, we launched
 Universal SSL
-, making encryption — something that had been expensive and difficult — free for all Cloudflare customers.
+, making encryption â something that had been expensive and difficult â free for all Cloudflare customers.
 The week we launched it, we doubled the size of the encrypted web.
 Because of an increasing number of laws attempting to target encryption, we have even
 committed
@@ -194,7 +194,7 @@ Except in the case of an emergency involving danger of death or serious physical
 To ensure that our customers have the opportunity to enforce their rights, it is Cloudflare's policy to notify our customers of a subpoena or other legal process requesting their information before disclosure of that information, whether the legal process comes from the government or private parties involved in civil litigation, unless legally prohibited.
 Specifically, our
 DPA
-commits that unless legally prohibited, we will notify Customers if we are able to identify that third-party legal process requesting personal data we process on behalf of that Customer raises a conflict of law — such as where the personal data is governed by the GDPR.
+commits that unless legally prohibited, we will notify Customers if we are able to identify that third-party legal process requesting personal data we process on behalf of that Customer raises a conflict of law â such as where the personal data is governed by the GDPR.
 Customers notified of a pending legal request for their personal data can seek to intervene to prevent the disclosure of personal data.
 In addition, U.S. law provides mechanisms for companies to challenge orders that pose potential conflicts of law, such as a legal request for data subject to GDPR.
 The CLOUD Act, for example, provides mechanisms for a provider to petition a court to quash or modify a legal request that poses such a conflict of law.
@@ -222,7 +222,6 @@ Currently, the EU GDPR has been saved into United Kingdom law by virtue of secti
 Pursuant to the International Data Transfer Addendum (Version B1.0) issued by the UK Information Commissioner's Office under s.119(A) of the UK Data Protection Act 2018 (the "UK Addendum"), Cloudflare may transfer UK personal data outside the UK in reliance on the EU SCCs mechanism coupled with the UK Addendum.
 Depending on our agreements with our customers, Cloudflare relies on the EU SCCs mechanism coupled with the UK Addendum, plus supplementary measures, or Cloudflare will rely on the UK extension to the EU-U.S.
 Data Privacy Framework once it is approved.
-Resources on the GDPR
 Whitepaper
 Cloudflare's policies around data privacy and law enforcement requests
 Download PDF
@@ -236,11 +235,11 @@ Download PDF
 Cloudflare Data Processing Addendum:
 Standard Contractual Clauses for Customers
 Learn More
-Cloudflare features that support data protection
+Item 1 of 5
 Encryption
-Cloudflare’s network can encrypt data throughout its journey from origin servers to end-users, using the very latest protocols.
+Cloudflareâs network can encrypt data throughout its journey from origin servers to end-users, using the very latest protocols.
 Privacy-first analytics
-Cloudflare’s Web Analytics does not use any client-side state, such as cookies or localStorage, to collect usage metrics — and never ‘fingerprints’ individual users.
+Cloudflareâs Web Analytics does not use any client-side state, such as cookies or localStorage, to collect usage metrics â and never âfingerprintsâ individual users.
 Data localization
 In many regions Cloudflare lets organizations control which regional data centers their traffic is inspected in and where logs are sent.
 Access management

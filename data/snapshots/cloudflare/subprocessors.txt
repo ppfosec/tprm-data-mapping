@@ -1,9 +1,9 @@
 # source: https://www.cloudflare.com/gdpr/subprocessors/
-# collected: 2026-12-13
+# collected: 2026-12-14
 
 Cloudflare Sub-Processors
 Cloudflare relies on sub-processors to deliver its services.
-Any sub-processor that processes our customers’ personal data undergoes a thorough information security and privacy review process.
+Any sub-processor that processes our customersâ personal data undergoes a thorough information security and privacy review process.
 For Cloudflare services
 For professional services
 Legal

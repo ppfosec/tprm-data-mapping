@@ -1,5 +1,125 @@
 [
   {
+    "id": "cloudflare-privacy-2026-12-14",
+    "vendor_id": "cloudflare",
+    "vendor_name": "Cloudflare",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/privacypolicy/",
+    "hunks": [
+      {
+        "before": "Privacy Policy",
+        "after": null
+      },
+      {
+        "before": "Overview",
+        "after": null
+      },
+      {
+        "before": "Policy application",
+        "after": null
+      },
+      {
+        "before": "Information we collect",
+        "after": null
+      },
+      {
+        "before": "How we use information we collect",
+        "after": null
+      },
+      {
+        "before": "Data aggregation",
+        "after": null
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-dpa-2026-12-14",
+    "vendor_id": "cloudflare",
+    "vendor_name": "Cloudflare",
+    "document": "dpa",
+    "document_label": "Data processing agreement",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/cloudflare-customer-dpa/",
+    "hunks": [
+      {
+        "before": "Data Processing Addendum",
+        "after": null
+      },
+      {
+        "before": "Overview",
+        "after": null
+      },
+      {
+        "before": "Definitions",
+        "after": null
+      },
+      {
+        "before": "Status of the parties",
+        "after": null
+      },
+      {
+        "before": "Cloudflare obligations",
+        "after": null
+      },
+      {
+        "before": "Sub-processing",
+        "after": null
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-subprocessors-2026-12-14",
+    "vendor_id": "cloudflare",
+    "vendor_name": "Cloudflare",
+    "document": "subprocessors",
+    "document_label": "Sub-processor list",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/gdpr/subprocessors/",
+    "hunks": [
+      {
+        "before": "Any sub-processor that processes our customers’ personal data undergoes a thorough information security and privacy review process.",
+        "after": "Any sub-processor that processes our customersâ personal data undergoes a thorough information security and privacy review process."
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-other-2026-12-14",
+    "vendor_id": "cloudflare",
+    "vendor_name": "Cloudflare",
+    "document": "other",
+    "document_label": "Other legal page",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/trust-hub/gdpr/",
+    "hunks": [
+      {
+        "before": "To learn more, explore our GDPR FAQ below, or check out Cloudflare’s overall privacy policy.",
+        "after": "To learn more, explore our GDPR FAQ below, or check out Cloudflareâs overall privacy policy."
+      },
+      {
+        "before": "Cloudflare's Global Network – which is powered by Edge servers in more than 330 cities around the world, as described",
+        "after": "Cloudflare's Global Network â which is powered by Edge servers in more than 330 cities around the world, as described"
+      },
+      {
+        "before": "– serves as the foundation on which we can rapidly develop and deploy our products for our customers.",
+        "after": "â serves as the foundation on which we can rapidly develop and deploy our products for our customers."
+      },
+      {
+        "before": "The EU General Data Protection Regulation (\"GDPR\") provides a number of legal mechanisms to ensure that appropriate safeguards, enforceable rights, and effective legal remedies are available for European data subjects whose personal data is transferred from the EEA to a third country — a country not covered by the GDPR or deemed to have adequate data protection laws in place.",
+        "after": "The EU General Data Protection Regulation (\"GDPR\") provides a number of legal mechanisms to ensure that appropriate safeguards, enforceable rights, and effective legal remedies are available for European data subjects whose personal data is transferred from the EEA to a third country â a country not covered by the GDPR or deemed to have adequate data protection laws in place."
+      },
+      {
+        "before": "Importantly, these protections apply equally to all transfers – those made pursuant to one of the DPFs or those made under the EU Standard Contractual Clauses (see the",
+        "after": "Importantly, these protections apply equally to all transfers â those made pursuant to one of the DPFs or those made under the EU Standard Contractual Clauses (see the"
+      },
+      {
+        "before": ", making encryption — something that had been expensive and difficult — free for all Cloudflare customers.",
+        "after": ", making encryption â something that had been expensive and difficult â free for all Cloudflare customers."
+      }
+    ]
+  },
+  {
     "id": "anthropic-privacy-2026-12-11",
     "vendor_id": "anthropic",
     "vendor_name": "Anthropic",

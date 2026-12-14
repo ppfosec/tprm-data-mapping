@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:57:29+00:00",
+  "generated_at": "2026-12-14T19:32:13+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -180,20 +180,20 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 718,
-        "placeable": 716,
-        "unplaceable": 2,
-        "eea": 38,
-        "non_eea": 678,
+        "total": 716,
+        "placeable": 715,
+        "unplaceable": 1,
+        "eea": 35,
+        "non_eea": 680,
         "countries": {
           "United States": 555,
-          "United Kingdom": 53,
-          "Australia": 20,
-          "Japan": 16,
-          "Germany": 16,
-          "South Korea": 13,
+          "United Kingdom": 52,
+          "Australia": 21,
+          "Japan": 17,
+          "Germany": 15,
+          "South Korea": 14,
           "Singapore": 12,
-          "Ireland": 11,
+          "Ireland": 9,
           "India": 8,
           "France": 8,
           "Switzerland": 4,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Mumbai, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Sydney, Australia",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Mumbai, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "678 of 716 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "680 of 715 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -301,15 +301,15 @@
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 53 open roles"
+              "excerpt": "United Kingdom: 52 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Australia: 20 open roles"
+              "excerpt": "Australia: 21 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Japan: 16 open roles"
+              "excerpt": "Japan: 17 open roles"
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Sydney, Australia",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -577,9 +577,9 @@
           "kind": "privacy",
           "url": "https://www.cloudflare.com/privacypolicy/",
           "path": "data/snapshots/cloudflare/privacy.txt",
-          "lines": 648,
-          "chars": 47103,
-          "sha256": "cb4e75ad4a9122d5",
+          "lines": 582,
+          "chars": 46346,
+          "sha256": "76102dd46500a60e",
           "note": null,
           "archive": {
             "ok": true,
@@ -593,9 +593,9 @@
           "kind": "dpa",
           "url": "https://www.cloudflare.com/cloudflare-customer-dpa/",
           "path": "data/snapshots/cloudflare/dpa.txt",
-          "lines": 490,
-          "chars": 55209,
-          "sha256": "d999aff5712a68aa",
+          "lines": 471,
+          "chars": 55300,
+          "sha256": "e645d1c1902b0db3",
           "note": null,
           "archive": {
             "ok": true,
@@ -610,8 +610,8 @@
           "url": "https://www.cloudflare.com/gdpr/subprocessors/",
           "path": "data/snapshots/cloudflare/subprocessors.txt",
           "lines": 14,
-          "chars": 462,
-          "sha256": "3669d59798194699",
+          "chars": 464,
+          "sha256": "3f6814f070840cdb",
           "note": null,
           "archive": {
             "ok": true,
@@ -625,9 +625,9 @@
           "kind": "other",
           "url": "https://www.cloudflare.com/trust-hub/gdpr/",
           "path": "data/snapshots/cloudflare/other.txt",
-          "lines": 250,
-          "chars": 26670,
-          "sha256": "fda89740a70cbf21",
+          "lines": 249,
+          "chars": 26637,
+          "sha256": "9167147252f6af79",
           "note": null,
           "archive": {
             "ok": true,
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 553,
+        "total": 555,
         "placeable": 2,
-        "unplaceable": 551,
+        "unplaceable": 553,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -899,7 +899,7 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "score": {
         "total": 50,
@@ -909,6 +909,126 @@
         "record": 0
       },
       "drift": [
+        {
+          "id": "cloudflare-privacy-2026-12-14",
+          "vendor_id": "cloudflare",
+          "vendor_name": "Cloudflare",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-14",
+          "url": "https://www.cloudflare.com/privacypolicy/",
+          "hunks": [
+            {
+              "before": "Privacy Policy",
+              "after": null
+            },
+            {
+              "before": "Overview",
+              "after": null
+            },
+            {
+              "before": "Policy application",
+              "after": null
+            },
+            {
+              "before": "Information we collect",
+              "after": null
+            },
+            {
+              "before": "How we use information we collect",
+              "after": null
+            },
+            {
+              "before": "Data aggregation",
+              "after": null
+            }
+          ]
+        },
+        {
+          "id": "cloudflare-dpa-2026-12-14",
+          "vendor_id": "cloudflare",
+          "vendor_name": "Cloudflare",
+          "document": "dpa",
+          "document_label": "Data processing agreement",
+          "date": "2026-12-14",
+          "url": "https://www.cloudflare.com/cloudflare-customer-dpa/",
+          "hunks": [
+            {
+              "before": "Data Processing Addendum",
+              "after": null
+            },
+            {
+              "before": "Overview",
+              "after": null
+            },
+            {
+              "before": "Definitions",
+              "after": null
+            },
+            {
+              "before": "Status of the parties",
+              "after": null
+            },
+            {
+              "before": "Cloudflare obligations",
+              "after": null
+            },
+            {
+              "before": "Sub-processing",
+              "after": null
+            }
+          ]
+        },
+        {
+          "id": "cloudflare-subprocessors-2026-12-14",
+          "vendor_id": "cloudflare",
+          "vendor_name": "Cloudflare",
+          "document": "subprocessors",
+          "document_label": "Sub-processor list",
+          "date": "2026-12-14",
+          "url": "https://www.cloudflare.com/gdpr/subprocessors/",
+          "hunks": [
+            {
+              "before": "Any sub-processor that processes our customers’ personal data undergoes a thorough information security and privacy review process.",
+              "after": "Any sub-processor that processes our customersâ personal data undergoes a thorough information security and privacy review process."
+            }
+          ]
+        },
+        {
+          "id": "cloudflare-other-2026-12-14",
+          "vendor_id": "cloudflare",
+          "vendor_name": "Cloudflare",
+          "document": "other",
+          "document_label": "Other legal page",
+          "date": "2026-12-14",
+          "url": "https://www.cloudflare.com/trust-hub/gdpr/",
+          "hunks": [
+            {
+              "before": "To learn more, explore our GDPR FAQ below, or check out Cloudflare’s overall privacy policy.",
+              "after": "To learn more, explore our GDPR FAQ below, or check out Cloudflareâs overall privacy policy."
+            },
+            {
+              "before": "Cloudflare's Global Network – which is powered by Edge servers in more than 330 cities around the world, as described",
+              "after": "Cloudflare's Global Network â which is powered by Edge servers in more than 330 cities around the world, as described"
+            },
+            {
+              "before": "– serves as the foundation on which we can rapidly develop and deploy our products for our customers.",
+              "after": "â serves as the foundation on which we can rapidly develop and deploy our products for our customers."
+            },
+            {
+              "before": "The EU General Data Protection Regulation (\"GDPR\") provides a number of legal mechanisms to ensure that appropriate safeguards, enforceable rights, and effective legal remedies are available for European data subjects whose personal data is transferred from the EEA to a third country — a country not covered by the GDPR or deemed to have adequate data protection laws in place.",
+              "after": "The EU General Data Protection Regulation (\"GDPR\") provides a number of legal mechanisms to ensure that appropriate safeguards, enforceable rights, and effective legal remedies are available for European data subjects whose personal data is transferred from the EEA to a third country â a country not covered by the GDPR or deemed to have adequate data protection laws in place."
+            },
+            {
+              "before": "Importantly, these protections apply equally to all transfers – those made pursuant to one of the DPFs or those made under the EU Standard Contractual Clauses (see the",
+              "after": "Importantly, these protections apply equally to all transfers â those made pursuant to one of the DPFs or those made under the EU Standard Contractual Clauses (see the"
+            },
+            {
+              "before": ", making encryption — something that had been expensive and difficult — free for all Cloudflare customers.",
+              "after": ", making encryption â something that had been expensive and difficult â free for all Cloudflare customers."
+            }
+          ]
+        },
         {
           "id": "cloudflare-privacy-2026-12-10",
           "vendor_id": "cloudflare",
@@ -936,66 +1056,6 @@
             {
               "before": "(\u0000\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
               "after": "(“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
-            }
-          ]
-        },
-        {
-          "id": "cloudflare-privacy-2026-12-06",
-          "vendor_id": "cloudflare",
-          "vendor_name": "Cloudflare",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-12-06",
-          "url": "https://www.cloudflare.com/privacypolicy/",
-          "hunks": [
-            {
-              "before": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
-              "after": "(\u0000\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
-            }
-          ]
-        },
-        {
-          "id": "cloudflare-privacy-2026-12-05",
-          "vendor_id": "cloudflare",
-          "vendor_name": "Cloudflare",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-12-05",
-          "url": "https://www.cloudflare.com/privacypolicy/",
-          "hunks": [
-            {
-              "before": "(“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
-              "after": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
-            }
-          ]
-        },
-        {
-          "id": "cloudflare-privacy-2026-11-17",
-          "vendor_id": "cloudflare",
-          "vendor_name": "Cloudflare",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-11-17",
-          "url": "https://www.cloudflare.com/privacypolicy/",
-          "hunks": [
-            {
-              "before": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
-              "after": "(“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
-            }
-          ]
-        },
-        {
-          "id": "cloudflare-privacy-2026-11-16",
-          "vendor_id": "cloudflare",
-          "vendor_name": "Cloudflare",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-11-16",
-          "url": "https://www.cloudflare.com/privacypolicy/",
-          "hunks": [
-            {
-              "before": "(\u0000\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.",
-              "after": "(\u0000“Cloudflare”, “we”, “us” or “our”) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information."
             }
           ]
         }
@@ -1060,21 +1120,21 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 405,
-        "placeable": 405,
+        "total": 400,
+        "placeable": 400,
         "unplaceable": 0,
         "eea": 70,
-        "non_eea": 335,
+        "non_eea": 330,
         "countries": {
-          "United States": 215,
+          "United States": 210,
           "Japan": 40,
-          "France": 32,
-          "Ireland": 24,
+          "France": 31,
+          "Ireland": 23,
           "United Kingdom": 20,
           "Netherlands": 18,
           "Singapore": 18,
-          "Australia": 11,
           "South Korea": 11,
+          "Australia": 11,
           "India": 6,
           "Brazil": 6,
           "Mexico": 6,
@@ -1083,9 +1143,9 @@
           "United Arab Emirates": 4,
           "Israel": 3,
           "Saudi Arabia": 3,
+          "Italy": 3,
           "Sweden": 3,
           "Colombia": 2,
-          "Italy": 2,
           "Denmark": 2,
           "Thailand": 1,
           "Portugal": 1,
@@ -1549,22 +1609,22 @@
       "jobs": {
         "ok": true,
         "total": 731,
-        "placeable": 653,
-        "unplaceable": 78,
-        "eea": 117,
-        "non_eea": 536,
+        "placeable": 654,
+        "unplaceable": 77,
+        "eea": 116,
+        "non_eea": 538,
         "countries": {
-          "United States": 316,
-          "Ireland": 80,
-          "Canada": 61,
+          "United States": 319,
+          "Ireland": 79,
+          "Canada": 59,
           "Singapore": 52,
           "India": 48,
           "United Kingdom": 38,
           "Mexico": 24,
           "Japan": 12,
           "Germany": 10,
-          "Spain": 10,
           "Australia": 9,
+          "Spain": 9,
           "France": 7,
           "Taiwan": 4,
           "Romania": 4,
@@ -1572,6 +1632,7 @@
           "Luxembourg": 3,
           "Brazil": 2,
           "Malaysia": 2,
+          "Italy": 1,
           "Sweden": 1,
           "Belgium": 1,
           "Netherlands": 1
@@ -1994,22 +2055,23 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 147,
-        "placeable": 147,
+        "total": 150,
+        "placeable": 150,
         "unplaceable": 0,
-        "eea": 10,
-        "non_eea": 137,
+        "eea": 11,
+        "non_eea": 139,
         "countries": {
-          "United States": 98,
+          "United States": 100,
           "United Kingdom": 17,
           "Germany": 7,
           "Brazil": 5,
           "South Korea": 5,
-          "Japan": 4,
+          "Japan": 5,
           "Israel": 4,
-          "India": 3,
           "France": 3,
-          "Singapore": 1
+          "India": 2,
+          "Singapore": 1,
+          "Ireland": 1
         },
         "scanned": 26,
         "signals": [
@@ -2064,7 +2126,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 6,
+            "count": 5,
             "examples": [
               {
                 "title": "Customer Support Specialist",
@@ -2081,11 +2143,11 @@
                 "excerpt": "h teams across Finance, GTM, People, and Engineering to build reliable integrations and data pipelines across Salesforce, NetSuite, Workday, Snowflake, and other core applications. We’re looking for a Data &amp; Integration Engine"
               },
               {
-                "title": "Product Support Specialist (Bengaluru, India)",
-                "location": "Bengaluru, India",
-                "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004",
-                "matched": "Zendesk",
-                "excerpt": "our Bengaluru office (in Koramangala) on a hybrid basis. What you'll do at Figma Resolve customer tickets in Zendesk, mostly by email, such as helping a designer get back into a locked account or sorting out who can view and e"
+                "title": "Sales Operations Manager",
+                "location": "New York, NY • United States",
+                "url": "https://boards.greenhouse.io/figma/jobs/6235320004?gh_jid=6235320004",
+                "matched": "segment",
+                "excerpt": "nal processes: from pipeline analysis and forecasting accuracy to identifying patterns in rep performance and segment health that would be impossible to surface manually Partner cross-functionally with Sales Systems, Finance, a"
               }
             ]
           },
@@ -2112,7 +2174,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "137 of 147 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "139 of 150 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2121,7 +2183,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 98 open roles"
+              "excerpt": "United States: 100 open roles"
             },
             {
               "kind": "stat",
@@ -2447,26 +2509,26 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 229,
-        "placeable": 220,
+        "total": 227,
+        "placeable": 218,
         "unplaceable": 9,
-        "eea": 40,
-        "non_eea": 180,
+        "eea": 39,
+        "non_eea": 179,
         "countries": {
-          "United States": 102,
-          "Canada": 39,
+          "United States": 99,
           "United Kingdom": 37,
-          "Poland": 16,
-          "India": 16,
+          "Canada": 36,
+          "Poland": 15,
+          "India": 15,
           "Germany": 10,
+          "Australia": 9,
           "France": 9,
           "Singapore": 9,
           "Spain": 8,
-          "Australia": 8,
           "Netherlands": 7,
           "Brazil": 7,
           "Ireland": 6,
-          "Israel": 6,
+          "Israel": 5,
           "South Korea": 4,
           "Japan": 4,
           "Mexico": 2,
@@ -2846,8 +2908,8 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 49,
-        "footprint": 20,
+        "total": 50,
+        "footprint": 21,
         "access": 25,
         "transparency": 4,
         "record": 0
@@ -3041,23 +3103,23 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 341,
-        "placeable": 341,
+        "total": 335,
+        "placeable": 335,
         "unplaceable": 0,
-        "eea": 143,
-        "non_eea": 198,
+        "eea": 140,
+        "non_eea": 195,
         "countries": {
           "United States": 96,
           "Spain": 40,
-          "Canada": 29,
-          "United Kingdom": 27,
-          "Greece": 25,
-          "Poland": 22,
+          "Canada": 28,
+          "United Kingdom": 25,
+          "Greece": 24,
+          "Poland": 21,
           "Portugal": 21,
-          "Ireland": 20,
+          "Ireland": 19,
           "India": 11,
-          "Romania": 9,
           "Norway": 9,
+          "Romania": 9,
           "Switzerland": 8,
           "Germany": 7,
           "Japan": 6,
@@ -3086,7 +3148,7 @@
             "label": "Travel expected",
             "severity": "high",
             "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 9,
+            "count": 11,
             "examples": [
               {
                 "title": "Consulting Architect - Observability",
@@ -3103,9 +3165,9 @@
                 "excerpt": "a corporate environment like Python, Javascript, Go or Chef/Puppet etc. Understanding of databasesAbility and willingness to travel from time to time as required Comfortable working remotely in a highly distributed team Bonus Points BS or Ma"
               },
               {
-                "title": "Consulting Architect (Public Sector)",
-                "location": "Paris, France",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
+                "title": "Consulting Architect (Public sector)",
+                "location": "Germany",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579",
                 "matched": "Willingness to travel",
                 "excerpt": "with senior and C-level stakeholders, and the ability to explain the business value of outcome-based delivery Willingness to travel and to work at customer sites (up to 60%), as well as comfort working in a distributed remote team Bonus Poin"
               }
@@ -3116,7 +3178,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 9,
+            "count": 8,
             "examples": [
               {
                 "title": "Consulting Architect - Observability",
@@ -3199,7 +3261,7 @@
             "label": "Nationality restriction",
             "severity": "low",
             "why": "Some roles are nationality-gated, which means the rest are deliberately not.",
-            "count": 4,
+            "count": 5,
             "examples": [
               {
                 "title": "Consulting Architect - Observability (Canberra)",
@@ -3209,18 +3271,18 @@
                 "excerpt": "unicate to a variety of stakeholders up to the C-suite level What You Bring Based in Canberra, with a current Security Clearance (NV1 or NV2) Minimum of 5 years as a Consulting Architect or senior IT functional leadership experience Histo"
               },
               {
+                "title": "Consulting Architect (Public sector)",
+                "location": "Germany",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579",
+                "matched": "security clearance",
+                "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a German security clearance up to SÜ2. If you don't already hold one, you must be eligible to be cleared. &nbsp; What will you be doing:"
+              },
+              {
                 "title": "Consulting Architect (Public Sector)",
                 "location": "Paris, France",
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
                 "matched": "security clearance",
                 "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
-              },
-              {
-                "title": "Consulting Architect - Security (EMEA / Public Sector eligible ) ",
-                "location": "Germany",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8153274&gh_jid=8153274",
-                "matched": "security clearance",
-                "excerpt": "s, with the ability to pivot easily between delivery and strategic engagements Eligibility to obtain national security clearance in your country of employment (screening sponsored by Elastic where required) Willingness to travel and work"
               }
             ]
           },
