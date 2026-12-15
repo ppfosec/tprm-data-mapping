@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:32:13+00:00",
+  "generated_at": "2026-12-15T23:21:53+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,8 +155,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 192,
-            "revisions": 191,
+            "captures": 193,
+            "revisions": 192,
             "first": "2024-09-26",
             "last": "2026-12-09"
           }
@@ -180,16 +180,16 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 716,
-        "placeable": 715,
+        "total": 720,
+        "placeable": 719,
         "unplaceable": 1,
         "eea": 35,
-        "non_eea": 680,
+        "non_eea": 684,
         "countries": {
-          "United States": 555,
-          "United Kingdom": 52,
+          "United States": 564,
+          "United Kingdom": 48,
           "Australia": 21,
-          "Japan": 17,
+          "Japan": 16,
           "Germany": 15,
           "South Korea": 14,
           "Singapore": 12,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Sydney, Australia",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Mumbai, India",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Sydney, Australia",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "680 of 715 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "684 of 719 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,11 +297,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 555 open roles"
+              "excerpt": "United States: 564 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 52 open roles"
+              "excerpt": "United Kingdom: 48 open roles"
             },
             {
               "kind": "stat",
@@ -309,7 +309,7 @@
             },
             {
               "kind": "stat",
-              "excerpt": "Japan: 17 open roles"
+              "excerpt": "Japan: 16 open roles"
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Sydney, Australia",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Mumbai, India",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Sydney, Australia",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -599,10 +599,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 347,
-            "revisions": 346,
+            "captures": 349,
+            "revisions": 348,
             "first": "2021-09-03",
-            "last": "2026-12-11"
+            "last": "2026-12-13"
           }
         },
         {
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 555,
+        "total": 554,
         "placeable": 2,
-        "unplaceable": 553,
+        "unplaceable": 552,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -778,15 +778,8 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 4,
+            "count": 3,
             "examples": [
-              {
-                "title": "Data Analyst, Data Intelligence & Analytics (DIA)",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8431131?gh_jid=8431131",
-                "matched": "Salesforce",
-                "excerpt": "automated monitoring and alerting to identify errors proactively. Manage CRM &amp; Usage Datasets: Transform Salesforce and product telemetry into structured, reliable datasets while gracefully handling complex edge cases. Perfor"
-              },
               {
                 "title": "GTM Data Specialist, Consumption & Revenue Operations",
                 "location": "Hybrid",
@@ -798,6 +791,13 @@
                 "title": "HR Operations Specialist, APAC (Full-time)",
                 "location": "Hybrid",
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/8404717?gh_jid=8404717",
+                "matched": "Zendesk",
+                "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
+              },
+              {
+                "title": "HR Operations Specialist, Japanese Speaker (12-months contract)",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8354678?gh_jid=8354678",
                 "matched": "Zendesk",
                 "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
               }
@@ -899,7 +899,7 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "score": {
         "total": 50,
@@ -1120,38 +1120,38 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 400,
-        "placeable": 400,
+        "total": 403,
+        "placeable": 403,
         "unplaceable": 0,
-        "eea": 70,
-        "non_eea": 330,
+        "eea": 68,
+        "non_eea": 335,
         "countries": {
-          "United States": 210,
-          "Japan": 40,
-          "France": 31,
+          "United States": 214,
+          "Japan": 38,
+          "France": 30,
           "Ireland": 23,
-          "United Kingdom": 20,
-          "Netherlands": 18,
+          "United Kingdom": 21,
           "Singapore": 18,
-          "South Korea": 11,
+          "Netherlands": 17,
           "Australia": 11,
+          "South Korea": 11,
+          "Brazil": 7,
           "India": 6,
-          "Brazil": 6,
           "Mexico": 6,
           "Spain": 5,
           "Germany": 5,
+          "Israel": 4,
           "United Arab Emirates": 4,
-          "Israel": 3,
           "Saudi Arabia": 3,
+          "Colombia": 3,
           "Italy": 3,
           "Sweden": 3,
-          "Colombia": 2,
           "Denmark": 2,
+          "Indonesia": 2,
           "Thailand": 1,
           "Portugal": 1,
           "Canada": 1,
           "Chile": 1,
-          "Indonesia": 1,
           "Poland": 1,
           "Austria": 1
         },
@@ -1162,7 +1162,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 2,
+            "count": 3,
             "examples": [
               {
                 "title": "Manager, Corporate Security",
@@ -1177,6 +1177,13 @@
                 "url": "https://careers.datadoghq.com/detail/8102794/?gh_jid=8102794",
                 "matched": "on-call",
                 "excerpt": "ustomer needs and business impact Stay hands-on: contribute to design decisions and participate in the team’s on-call rotation Recruit, mentor, and develop engineers as the team grows beyond its initial size Help build a strong"
+              },
+              {
+                "title": "Senior AI Research Engineer - LLM Training & Inference Infrastructure",
+                "location": "Paris, France",
+                "url": "https://careers.datadoghq.com/detail/8364908/?gh_jid=8364908",
+                "matched": "on-call",
+                "excerpt": "duling, and stragglers You have strong debugging, profiling, and incident-diagnosis skills, ideally including on-call experience&nbsp; You can explain design and performance trade-offs clearly to both technical and non-technica"
               }
             ]
           },
@@ -1233,7 +1240,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 4,
+            "count": 3,
             "examples": [
               {
                 "title": "FP&A Analyst, Cloud Finance",
@@ -1243,18 +1250,18 @@
                 "excerpt": "e close process. Become proficient with financial planning, cost monitoring, and BI tools, including Pigment, Snowflake, Metabase, and Datadog's own Cloud Cost Management (CCM) product. Who You Are: 2+ years of professional exper"
               },
               {
-                "title": "Legal Operations Manager",
-                "location": "New York, New York, USA",
-                "url": "https://careers.datadoghq.com/detail/8189660/?gh_jid=8189660",
-                "matched": "Salesforce",
-                "excerpt": "leadership and other stakeholders Manage technology used by the legal team (current tools include Brightflag, Salesforce, ChatGPT, Claude, Perplexity) and become a superuser of new tools Champion new systems and emerging AI capabi"
-              },
-              {
                 "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
                 "location": "Singapore, Singapore",
                 "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250",
                 "matched": "segment",
                 "excerpt": "o Datadog’s Head of Partner Solutions APAC and Japan, and is aligned to our Channels &amp; Alliances business segment. The Partner SA is responsible for supporting a variety of technical initiatives and activities for our partn"
+              },
+              {
+                "title": "Program Manager - Technical Solutions Enablement",
+                "location": "New York, New York, USA",
+                "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
+                "matched": "Salesforce",
+                "excerpt": "to shape decisions, tell a story, and make the case for where to invest. Comfortable pulling and interpreting Salesforce and LMS data to track program performance. Strong presentation skills — builds well-structured, visually clea"
               }
             ]
           },
@@ -1430,9 +1437,9 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 44,
+        "total": 46,
         "footprint": 21,
-        "access": 23,
+        "access": 25,
         "transparency": 0,
         "record": 0
       },
@@ -1608,24 +1615,24 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 731,
-        "placeable": 654,
+        "total": 734,
+        "placeable": 657,
         "unplaceable": 77,
-        "eea": 116,
-        "non_eea": 538,
+        "eea": 120,
+        "non_eea": 537,
         "countries": {
-          "United States": 319,
-          "Ireland": 79,
-          "Canada": 59,
-          "Singapore": 52,
+          "United States": 314,
+          "Ireland": 84,
+          "Canada": 60,
+          "Singapore": 53,
           "India": 48,
           "United Kingdom": 38,
-          "Mexico": 24,
-          "Japan": 12,
+          "Mexico": 27,
+          "Japan": 13,
           "Germany": 10,
-          "Australia": 9,
+          "Australia": 10,
           "Spain": 9,
-          "France": 7,
+          "France": 6,
           "Taiwan": 4,
           "Romania": 4,
           "New Zealand": 3,
@@ -1644,7 +1651,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 7,
+            "count": 6,
             "examples": [
               {
                 "title": "Account Executive, Platforms Hunter (German fluency)",
@@ -1789,8 +1796,8 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 26,
-        "footprint": 21,
+        "total": 25,
+        "footprint": 20,
         "access": 5,
         "transparency": 0,
         "record": 0
@@ -2014,10 +2021,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 484,
-            "revisions": 483,
+            "captures": 486,
+            "revisions": 485,
             "first": "2024-01-18",
-            "last": "2026-12-10"
+            "last": "2026-12-12"
           }
         },
         {
@@ -2055,22 +2062,22 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 150,
-        "placeable": 150,
+        "total": 153,
+        "placeable": 153,
         "unplaceable": 0,
         "eea": 11,
-        "non_eea": 139,
+        "non_eea": 142,
         "countries": {
-          "United States": 100,
+          "United States": 102,
           "United Kingdom": 17,
           "Germany": 7,
-          "Brazil": 5,
-          "South Korea": 5,
-          "Japan": 5,
+          "Brazil": 6,
+          "South Korea": 6,
+          "Japan": 4,
           "Israel": 4,
           "France": 3,
-          "India": 2,
-          "Singapore": 1,
+          "Singapore": 2,
+          "India": 1,
           "Ireland": 1
         },
         "scanned": 26,
@@ -2174,7 +2181,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "139 of 150 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "142 of 153 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2183,7 +2190,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 100 open roles"
+              "excerpt": "United States: 102 open roles"
             },
             {
               "kind": "stat",
@@ -2191,7 +2198,7 @@
             },
             {
               "kind": "stat",
-              "excerpt": "Brazil: 5 open roles"
+              "excerpt": "Brazil: 6 open roles"
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
@@ -2509,25 +2516,25 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 227,
-        "placeable": 218,
-        "unplaceable": 9,
-        "eea": 39,
-        "non_eea": 179,
+        "total": 235,
+        "placeable": 223,
+        "unplaceable": 12,
+        "eea": 42,
+        "non_eea": 181,
         "countries": {
           "United States": 99,
-          "United Kingdom": 37,
-          "Canada": 36,
+          "United Kingdom": 40,
+          "Canada": 34,
           "Poland": 15,
           "India": 15,
-          "Germany": 10,
+          "Germany": 12,
+          "Spain": 11,
+          "France": 11,
           "Australia": 9,
-          "France": 9,
           "Singapore": 9,
-          "Spain": 8,
+          "Ireland": 8,
+          "Brazil": 8,
           "Netherlands": 7,
-          "Brazil": 7,
-          "Ireland": 6,
           "Israel": 5,
           "South Korea": 4,
           "Japan": 4,
@@ -2544,7 +2551,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 17,
+            "count": 16,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -2683,16 +2690,16 @@
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               },
               {
-                "title": "Customer Success Architect",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
+                "title": "Counsel, Senior Compliance Specialist ",
+                "location": "Remote",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               },
               {
-                "title": "Customer Success Architect, Australia",
-                "location": "Remote, Australia",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002",
+                "title": "Customer Success Architect",
+                "location": "Remote, United States",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               }
@@ -2703,7 +2710,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 6,
+            "count": 5,
             "examples": [
               {
                 "title": "Data Scientist, Enterprise Analytics",
@@ -2908,8 +2915,8 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 50,
-        "footprint": 21,
+        "total": 49,
+        "footprint": 20,
         "access": 25,
         "transparency": 4,
         "record": 0
@@ -3103,27 +3110,27 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 335,
-        "placeable": 335,
+        "total": 302,
+        "placeable": 302,
         "unplaceable": 0,
-        "eea": 140,
-        "non_eea": 195,
+        "eea": 117,
+        "non_eea": 185,
         "countries": {
-          "United States": 96,
-          "Spain": 40,
-          "Canada": 28,
+          "United States": 95,
+          "Spain": 37,
           "United Kingdom": 25,
-          "Greece": 24,
-          "Poland": 21,
-          "Portugal": 21,
-          "Ireland": 19,
+          "Canada": 25,
+          "Greece": 23,
+          "Portugal": 20,
+          "Poland": 19,
+          "Ireland": 17,
           "India": 11,
-          "Norway": 9,
-          "Romania": 9,
+          "Romania": 8,
+          "Norway": 8,
           "Switzerland": 8,
           "Germany": 7,
+          "Australia": 6,
           "Japan": 6,
-          "Australia": 5,
           "Singapore": 5,
           "Hungary": 5,
           "Mexico": 4,
@@ -3131,11 +3138,11 @@
           "Israel": 4,
           "Belgium": 3,
           "Italy": 3,
-          "Indonesia": 3,
           "France": 2,
           "South Korea": 2,
           "Sweden": 2,
           "Costa Rica": 2,
+          "Indonesia": 2,
           "Brazil": 2,
           "Austria": 1,
           "Denmark": 1,
@@ -3496,13 +3503,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 77,
-        "placeable": 72,
+        "total": 76,
+        "placeable": 71,
         "unplaceable": 5,
         "eea": 5,
-        "non_eea": 67,
+        "non_eea": 66,
         "countries": {
-          "United States": 59,
+          "United States": 58,
           "United Kingdom": 10,
           "Germany": 5,
           "Australia": 3
