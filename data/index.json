@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:21:53+00:00",
+  "generated_at": "2026-12-16T14:33:10+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,8 +155,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 193,
-            "revisions": 192,
+            "captures": 192,
+            "revisions": 191,
             "first": "2024-09-26",
             "last": "2026-12-09"
           }
@@ -180,22 +180,22 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 720,
-        "placeable": 719,
+        "total": 715,
+        "placeable": 714,
         "unplaceable": 1,
-        "eea": 35,
-        "non_eea": 684,
+        "eea": 33,
+        "non_eea": 681,
         "countries": {
           "United States": 564,
-          "United Kingdom": 48,
+          "United Kingdom": 45,
           "Australia": 21,
           "Japan": 16,
           "Germany": 15,
           "South Korea": 14,
           "Singapore": 12,
-          "Ireland": 9,
           "India": 8,
           "France": 8,
+          "Ireland": 7,
           "Switzerland": 4,
           "Canada": 3,
           "Italy": 2,
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "684 of 719 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "681 of 714 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -301,7 +301,7 @@
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 48 open roles"
+              "excerpt": "United Kingdom: 45 open roles"
             },
             {
               "kind": "stat",
@@ -652,6 +652,36 @@
         "scanned": 26,
         "signals": [
           {
+            "key": "oncall",
+            "label": "On-call access",
+            "severity": "high",
+            "why": "Out-of-hours production access, granted broadly and audited thinly.",
+            "count": 7,
+            "examples": [
+              {
+                "title": "AI Security Research & Red Team Engineer",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+                "matched": "on-call",
+                "excerpt": "ring partner\" for SIRT. By conducting unannounced exercises, you help them refine their playbooks, test their on-call rotations, and ensure their forensic tooling is effective under pressure. Threat Detection &amp; Threat Engin"
+              },
+              {
+                "title": "Data Center Operations Engineer",
+                "location": "In-Office",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
+                "matched": "On-Call",
+                "excerpt": "om the command line, inspect and clean optics, check light levels, and test fiber with a light meter or OTDR. On-Call and Incidents Take part in an on-call rotation and respond on site to incidents affecting hardware at your da"
+              },
+              {
+                "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
+                "matched": "on-call",
+                "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
+              }
+            ]
+          },
+          {
             "key": "travel",
             "label": "Travel expected",
             "severity": "high",
@@ -678,36 +708,6 @@
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/8227832?gh_jid=8227832",
                 "matched": "Travel up to 25%",
                 "excerpt": "s and fulfil ad-hoc reporting requests Research new and innovative power efficiency technologies and programs Travel up to 25% to perform infrastructure audits, validate data center construction work and buildouts, and participate in co"
-              }
-            ]
-          },
-          {
-            "key": "oncall",
-            "label": "On-call access",
-            "severity": "high",
-            "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 6,
-            "examples": [
-              {
-                "title": "AI Security Research & Red Team Engineer",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
-                "matched": "on-call",
-                "excerpt": "ring partner\" for SIRT. By conducting unannounced exercises, you help them refine their playbooks, test their on-call rotations, and ensure their forensic tooling is effective under pressure. Threat Detection &amp; Threat Engin"
-              },
-              {
-                "title": "Data Center Operations Engineer",
-                "location": "In-Office",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
-                "matched": "On-Call",
-                "excerpt": "om the command line, inspect and clean optics, check light levels, and test fiber with a light meter or OTDR. On-Call and Incidents Take part in an on-call rotation and respond on site to incidents affecting hardware at your da"
-              },
-              {
-                "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
-                "matched": "on-call",
-                "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
               }
             ]
           },
@@ -788,18 +788,18 @@
                 "excerpt": "k their output against the data, and can show examples of work you made faster or better with AI Bonus points Salesforce: Experience with reports, SQL, account hierarchies, and ownership rules Building with AI: Experience building"
               },
               {
-                "title": "HR Operations Specialist, APAC (Full-time)",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8404717?gh_jid=8404717",
-                "matched": "Zendesk",
-                "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
-              },
-              {
                 "title": "HR Operations Specialist, Japanese Speaker (12-months contract)",
                 "location": "Hybrid",
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/8354678?gh_jid=8354678",
                 "matched": "Zendesk",
                 "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
+              },
+              {
+                "title": "IT Operations Specialist II",
+                "location": "In-Office",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074",
+                "matched": "Zendesk",
+                "excerpt": "ience managing tickets, queues, and workflows in corporate ITSM platforms (such as Jira Service Management or Zendesk). Practical experience supporting conference room AV systems (such as Google Meet Hardware or Zoom Rooms) and"
               }
             ]
           }
@@ -1120,21 +1120,21 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 403,
-        "placeable": 403,
+        "total": 402,
+        "placeable": 402,
         "unplaceable": 0,
-        "eea": 68,
-        "non_eea": 335,
+        "eea": 70,
+        "non_eea": 332,
         "countries": {
-          "United States": 214,
+          "United States": 211,
           "Japan": 38,
           "France": 30,
-          "Ireland": 23,
+          "Ireland": 25,
           "United Kingdom": 21,
           "Singapore": 18,
           "Netherlands": 17,
-          "Australia": 11,
           "South Korea": 11,
+          "Australia": 11,
           "Brazil": 7,
           "India": 6,
           "Mexico": 6,
@@ -1615,13 +1615,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 734,
-        "placeable": 657,
+        "total": 735,
+        "placeable": 658,
         "unplaceable": 77,
-        "eea": 120,
-        "non_eea": 537,
+        "eea": 118,
+        "non_eea": 540,
         "countries": {
-          "United States": 314,
+          "United States": 316,
           "Ireland": 84,
           "Canada": 60,
           "Singapore": 53,
@@ -1629,11 +1629,11 @@
           "United Kingdom": 38,
           "Mexico": 27,
           "Japan": 13,
+          "Australia": 11,
           "Germany": 10,
-          "Australia": 10,
           "Spain": 9,
-          "France": 6,
           "Taiwan": 4,
+          "France": 4,
           "Romania": 4,
           "New Zealand": 3,
           "Luxembourg": 3,
@@ -1796,8 +1796,8 @@
         "source_documents_changed": false
       },
       "score": {
-        "total": 25,
-        "footprint": 20,
+        "total": 26,
+        "footprint": 21,
         "access": 5,
         "transparency": 0,
         "record": 0
@@ -2021,10 +2021,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 486,
-            "revisions": 485,
+            "captures": 487,
+            "revisions": 486,
             "first": "2024-01-18",
-            "last": "2026-12-12"
+            "last": "2026-12-15"
           }
         },
         {
@@ -2516,28 +2516,28 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 235,
-        "placeable": 223,
-        "unplaceable": 12,
-        "eea": 42,
-        "non_eea": 181,
+        "total": 237,
+        "placeable": 228,
+        "unplaceable": 9,
+        "eea": 45,
+        "non_eea": 183,
         "countries": {
           "United States": 99,
-          "United Kingdom": 40,
+          "United Kingdom": 42,
           "Canada": 34,
-          "Poland": 15,
-          "India": 15,
+          "Poland": 16,
+          "India": 14,
+          "France": 12,
           "Germany": 12,
           "Spain": 11,
-          "France": 11,
+          "Singapore": 10,
+          "Netherlands": 9,
+          "Ireland": 9,
           "Australia": 9,
-          "Singapore": 9,
-          "Ireland": 8,
           "Brazil": 8,
-          "Netherlands": 7,
+          "South Korea": 5,
+          "Japan": 5,
           "Israel": 5,
-          "South Korea": 4,
-          "Japan": 4,
           "Mexico": 2,
           "Sweden": 2,
           "Austria": 2,
@@ -3113,17 +3113,17 @@
         "total": 302,
         "placeable": 302,
         "unplaceable": 0,
-        "eea": 117,
-        "non_eea": 185,
+        "eea": 118,
+        "non_eea": 184,
         "countries": {
           "United States": 95,
-          "Spain": 37,
-          "United Kingdom": 25,
-          "Canada": 25,
-          "Greece": 23,
+          "Spain": 38,
+          "United Kingdom": 24,
+          "Canada": 24,
+          "Greece": 22,
           "Portugal": 20,
-          "Poland": 19,
-          "Ireland": 17,
+          "Poland": 18,
+          "Ireland": 16,
           "India": 11,
           "Romania": 8,
           "Norway": 8,
@@ -3503,18 +3503,19 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 76,
-        "placeable": 71,
+        "total": 77,
+        "placeable": 72,
         "unplaceable": 5,
         "eea": 5,
-        "non_eea": 66,
+        "non_eea": 67,
         "countries": {
           "United States": 58,
           "United Kingdom": 10,
           "Germany": 5,
-          "Australia": 3
+          "Australia": 3,
+          "Japan": 1
         },
-        "scanned": 19,
+        "scanned": 20,
         "signals": [
           {
             "key": "oncall",
