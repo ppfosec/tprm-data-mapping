@@ -1,11 +1,16 @@
 # source: https://www.figma.com/legal/dpa/
-# collected: 2026-12-16
+# collected: 2026-12-17
 
 Figma Legal
 The information provided here is for Figma customers and users who have questions about our terms, policies, intellectual property, and compliance.
 Data Processing Addendum
+Effective Date
+December 16, 2026
+See all versions
+December 16, 2026
+March 27, 2026
 Last updated:
-March 30, 2026
+December 16, 2026
 This Data Processing Addendum (“
 Addendum
 ”) forms part of the agreement(s) between Customer and Figma covering Customer’s use of the Figma Platform to which this Addendum is incorporated (“
@@ -37,16 +42,18 @@ Security and Security Incidents.
 Security Measures
 .
 Figma has implemented and will maintain appropriate technical and organizational measures designed to protect the security, confidentiality, integrity, and availability of Customer Content.
-2.2 Security Incidents
+2.2.
+Security Incidents
 .
 Figma must notify Customer without undue delay
-and, where feasible, within 72 hours after becoming aware of a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to Customer Content processed by Figma and/or its Sub-processors (“
+and, where feasible, within 72 hours after becoming aware of a breach of Figma’s security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to Customer Content processed by Figma and/or its Sub-processors (“
 Security Incident
 ”).
 Figma will use commercially reasonable efforts to investigate and identify the root cause of the Security Incident, and, to the extent within Figma's reasonable control, take reasonable and appropriate steps to mitigate and remediate the effects of the Security Incidents.
 3.
 Sub-processors.
-3.1 General Authorization.
+3.1.
+General Authorization.
 Customer generally authorizes Figma to engage third-party service providers to process Customer Content (each, a “
 Sub-processor
 ”).
@@ -55,8 +62,7 @@ Customer further agrees that Figma may engage its affiliates as Sub-processors.
 Written Agreement.
 Figma will:
 (i) enter into written agreements with each Sub-processor that impose data protection obligations consistent with this Addendum; and (ii) remain liable to Customer where a Sub-processor fails to fulfill its data protection obligations.
-3.3.
-Sub-processor List.
+3.3 Sub-processor List.
 Figma maintains an up-to-date list of Sub-processors, available at
 https://www.figma.com/sub-processors
 which contains details about Sub-processor functions, the location of processing, and a mechanism for Customers to subscribe to notification of new Sub-processors or replacement of existing Sub-processors.
@@ -108,8 +114,7 @@ Where Customer instructs Figma to process Customer Content originating in a regi
 Schedule 2
 (Region Specific Terms), the applicable regional terms will apply, including those governing international transfers of Customer Content.
 8.
-Order of Precedence
-.
+Order of Precedence.
 If there is any conflict or inconsistency among the following documents, the order of precedence from highest to lowest will be:
 (1) the applicable terms stated in
 Schedule 2
@@ -123,7 +128,7 @@ The following capitalized terms will have the meanings set forth below:
 Business
 ” under applicable Data Protection Law) means the natural or legal person, public authority, agency, or other body which, alone or jointly with others, determines the purposes and means of the processing of Personal Data.
 9.2. “Customer Content”
-means applications and materials that are developed by Customer or its Authorized Users on the Figma Platform or uploaded to the Figma Platform by Customer or its Authorized Users.
+means all data, content, and materials that are uploaded or otherwise provided to the Figma Platform by Customer or its Authorized Users, or developed by Customer or its Authorized Users using the Figma Platform..
 9.3.
 Customer Instructions
 mean:
@@ -132,49 +137,43 @@ The parties agree that the Agreement and Customer’s use of the features and fu
 9.4.
 Data Protection Law
 ” means laws and regulations applicable to a party’s respective processing of Personal Data under this Addendum.
-9.5. “Figma Platform
-” means the Figma offerings, products and services.
-9.6.
+9.5.
 Personal Data
 ” means information about an identified or identifiable natural person, or which otherwise constitutes “personal information,” “personally identifiable information” or similar terms as defined in applicable Data Protection Law.
-9.7.
-Processor
+9.6. “Processor
 ” (also referred to as “
 Service Provider
 ” under applicable Data Protection Law) means the entity which processes Personal Data on behalf of the Controller.
 Schedule 1 – Description of Processing
 1.
-Categories of Data Subjects
+Categories of Data Subjects:
 1.1.
 Authorized Users
 ” - employees, contractors, and other persons associated with the Customer or its Affiliates who access or use the Figma Platform through the Customer’s account.
-1.2
-.
+1.2.
 Other individuals whose Personal Data is included in Customer Content.
 1.3.
 Visitors
-” - visitors to Customer’s publicly available Sites and Figma Make files.
+” - visitors who access or use Customer Content that Customer publishes or makes publicly available such as apps, files, websites or pages created using the Figma Platform.
 2.
-Categories of Personal Data Processed
+Categories of Personal Data Processed:
 2.1.
 Personal data contained in Customer Content, which includes:
 2.1.1.
 Personal Data pertaining to Customer’s logged-in Authorized Users (such as names and email addresses); and
 2.1.2.
-Personal data of Visitors to Customer websites or pages created using the Figma Platform.
+Personal Data pertaining to Customer’s Visitors.
 3.
-Sensitive Data or Special Categories of Data
-:
+Sensitive Data or Special Categories of Data:
 Figma does not intend to receive or process sensitive or special categories of data.
 4.
 The frequency of the transfer:
 Continuous.
 5.
 Nature and Purpose of the Processing:
-Processing necessary to provide the Figma Platform in accordance with the Agreement.
+Processing necessary to provide the Figma Platform in accordance with Customer Instructions, including hosting and storing Customer Content, authenticating and administering Authorized Users, enabling collaboration, delivering published apps, websites or pages to Visitors, diagnostics, quality control, debugging and support, and security or incident investigation.
 6.
-Duration of the Processing
-:
+Duration of the Processing:
 Prior to the termination of the Agreement, Figma will process Customer Content until Customer elects to delete such Customer Content via the self-service tools within the Figma Platform.
 Unless instructed to delete Customer Content, Figma will process Customer Content for the term of the Agreement and will then delete such data in accordance with Section 5 (Deletion and Return of Customer Personal Data)
 of the Addendum.
@@ -242,8 +241,7 @@ In Clause 9 of the EU SCCs,
 Option 2 will apply, and the time period for prior notice of Sub-processor changes shall be as set out in Section 3 (Sub-processors).
 (iii)
 In Clause 11 of the EU SCCs, the optional language does not apply.
-(iv)
-In Clause 17 of the EU SCCs, Option 1 applies, and the EU SCCs are governed by the law of Ireland.
+(iv) In Clause 17 of the EU SCCs, Option 1 applies, and the EU SCCs are governed by the law of Ireland.
 (v)
 Clause 18(b) of the EU SCCs, disputes shall be resolved before the courts of Ireland.
 (vi)
@@ -282,7 +280,7 @@ References to
 “EU”, “Union”, “Member State”
 or similar terms shall be interpreted to include Switzerland.
 (c)
-In Clause 13 and Annex I(C) of the EU SCCs, the competent supervisory authority shall be the Swiss Federal Data Protection and Information Commissioner (FDPIC).\
+In Clause 13 and Annex I(C) of the EU SCCs, the competent supervisory authority shall be the Swiss Federal Data Protection and Information Commissioner (FDPIC).
 (d)
 In Clause 17 of the EU SCCs, the laws of Switzerland are the governing law.
 (e)
@@ -363,9 +361,11 @@ Annex I – List of Parties
 A.
 LIST OF PARTIES
 Controller(s) / Data exporter(s)
-Name:
+Name
+:
 Customer.
-Address:
+Address
+:
 Customer address provided in the Agreement.
 Contact person’s name, position and contact details:
 As set out in the Agreement
@@ -411,5 +411,3 @@ Customer can access, correct, return, or delete Customer Personal Data using the
 Measures for Sub-processor oversight
 Written agreements with Sub-processors that impose data protection obligations no less protective than this Addendum (as detailed in Section 3 (Sub-processors)).
 The current list of Sub-processors is available at https://www.figma.com/sub-processors/
-Previous versions
-September 15, 2025

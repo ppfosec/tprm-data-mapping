@@ -612,8 +612,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 192,
-            "revisions": 191,
+            "captures": 193,
+            "revisions": 192,
             "first": "2024-09-26",
             "last": "2026-12-09"
           }
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "681 of 714 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "684 of 718 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,11 +649,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 564 open roles"
+              "excerpt": "United States: 572 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 45 open roles"
+              "excerpt": "United Kingdom: 41 open roles"
             },
             {
               "kind": "stat",
@@ -680,18 +680,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Sydney, Australia",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -783,25 +783,25 @@
       },
       "jobs": {
         "ok": true,
-        "total": 715,
-        "placeable": 714,
+        "total": 719,
+        "placeable": 718,
         "unplaceable": 1,
-        "eea": 33,
-        "non_eea": 681,
+        "eea": 34,
+        "non_eea": 684,
         "countries": {
-          "United States": 564,
-          "United Kingdom": 45,
+          "United States": 572,
+          "United Kingdom": 41,
           "Australia": 21,
           "Japan": 16,
           "Germany": 15,
           "South Korea": 14,
           "Singapore": 12,
           "India": 8,
+          "Ireland": 8,
           "France": 8,
-          "Ireland": 7,
           "Switzerland": 4,
-          "Canada": 3,
           "Italy": 2,
+          "Canada": 2,
           "Spain": 1
         },
         "scanned": 26,
@@ -815,17 +815,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Mumbai, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Sydney, Australia",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Mumbai, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -1053,8 +1053,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 349,
-            "revisions": 348,
+            "captures": 350,
+            "revisions": 349,
             "first": "2021-09-03",
             "last": "2026-12-13"
           }
@@ -1069,8 +1069,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 163,
-            "revisions": 162,
+            "captures": 164,
+            "revisions": 163,
             "first": "2018-11-17",
             "last": "2026-12-12"
           }
@@ -1727,37 +1727,37 @@
         "total": 402,
         "placeable": 402,
         "unplaceable": 0,
-        "eea": 70,
-        "non_eea": 332,
+        "eea": 71,
+        "non_eea": 331,
         "countries": {
-          "United States": 211,
+          "United States": 209,
           "Japan": 38,
           "France": 30,
           "Ireland": 25,
-          "United Kingdom": 21,
+          "United Kingdom": 22,
           "Singapore": 18,
           "Netherlands": 17,
+          "Australia": 12,
           "South Korea": 11,
-          "Australia": 11,
-          "Brazil": 7,
           "India": 6,
+          "Spain": 6,
+          "Germany": 6,
           "Mexico": 6,
-          "Spain": 5,
-          "Germany": 5,
+          "Brazil": 5,
           "Israel": 4,
           "United Arab Emirates": 4,
           "Saudi Arabia": 3,
           "Colombia": 3,
           "Italy": 3,
-          "Sweden": 3,
+          "Thailand": 2,
           "Denmark": 2,
+          "Sweden": 2,
           "Indonesia": 2,
-          "Thailand": 1,
           "Portugal": 1,
           "Canada": 1,
           "Chile": 1,
-          "Poland": 1,
-          "Austria": 1
+          "Austria": 1,
+          "Poland": 1
         },
         "scanned": 26,
         "signals": [
@@ -2180,25 +2180,25 @@
       },
       "jobs": {
         "ok": true,
-        "total": 735,
-        "placeable": 658,
-        "unplaceable": 77,
-        "eea": 118,
-        "non_eea": 540,
+        "total": 738,
+        "placeable": 662,
+        "unplaceable": 76,
+        "eea": 115,
+        "non_eea": 547,
         "countries": {
-          "United States": 316,
-          "Ireland": 84,
+          "United States": 318,
+          "Ireland": 80,
           "Canada": 60,
-          "Singapore": 53,
+          "Singapore": 55,
           "India": 48,
-          "United Kingdom": 38,
+          "United Kingdom": 40,
           "Mexico": 27,
           "Japan": 13,
           "Australia": 11,
           "Germany": 10,
           "Spain": 9,
+          "France": 5,
           "Taiwan": 4,
-          "France": 4,
           "Romania": 4,
           "New Zealand": 3,
           "Luxembourg": 3,
@@ -2466,19 +2466,19 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 487,
-            "revisions": 486,
+            "captures": 488,
+            "revisions": 487,
             "first": "2024-01-18",
-            "last": "2026-12-15"
+            "last": "2026-12-16"
           }
         },
         {
           "kind": "dpa",
           "url": "https://www.figma.com/legal/dpa/",
           "path": "data/snapshots/figma/dpa.txt",
-          "lines": 412,
-          "chars": 24080,
-          "sha256": "4bde694018c282cd",
+          "lines": 410,
+          "chars": 24438,
+          "sha256": "0f03e454a0c6fd95",
           "note": null,
           "archive": {
             "ok": true,
@@ -2510,7 +2510,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "142 of 153 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "144 of 155 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2519,7 +2519,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 102 open roles"
+              "excerpt": "United States: 103 open roles"
             },
             {
               "kind": "stat",
@@ -2618,17 +2618,17 @@
         "sensitivity_score": 30,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "jobs": {
         "ok": true,
-        "total": 153,
-        "placeable": 153,
+        "total": 155,
+        "placeable": 155,
         "unplaceable": 0,
         "eea": 11,
-        "non_eea": 142,
+        "non_eea": 144,
         "countries": {
-          "United States": 102,
+          "United States": 103,
           "United Kingdom": 17,
           "Germany": 7,
           "Brazil": 6,
@@ -2636,8 +2636,8 @@
           "Japan": 4,
           "Israel": 4,
           "France": 3,
+          "India": 2,
           "Singapore": 2,
-          "India": 1,
           "Ireland": 1
         },
         "scanned": 26,
@@ -2693,7 +2693,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 5,
+            "count": 6,
             "examples": [
               {
                 "title": "Customer Support Specialist",
@@ -2710,11 +2710,11 @@
                 "excerpt": "h teams across Finance, GTM, People, and Engineering to build reliable integrations and data pipelines across Salesforce, NetSuite, Workday, Snowflake, and other core applications. We’re looking for a Data &amp; Integration Engine"
               },
               {
-                "title": "Sales Operations Manager",
-                "location": "New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6235320004?gh_jid=6235320004",
-                "matched": "segment",
-                "excerpt": "nal processes: from pipeline analysis and forecasting accuracy to identifying patterns in rep performance and segment health that would be impossible to surface manually Partner cross-functionally with Sales Systems, Finance, a"
+                "title": "Product Support Specialist (Bengaluru, India)",
+                "location": "Bengaluru, India",
+                "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004",
+                "matched": "Zendesk",
+                "excerpt": "st of the US workday, and we're flexible on exact timing. What you'll do at Figma Resolve customer tickets in Zendesk, mostly by email, such as helping a designer get back into a locked account or sorting out who can view and e"
               }
             ]
           },
@@ -2737,6 +2737,41 @@
         ]
       },
       "drift": [
+        {
+          "id": "figma-dpa-2026-12-17",
+          "vendor_id": "figma",
+          "vendor_name": "Figma",
+          "document": "dpa",
+          "document_label": "Data processing agreement",
+          "date": "2026-12-17",
+          "url": "https://www.figma.com/legal/dpa/",
+          "hunks": [
+            {
+              "before": null,
+              "after": "Effective Date"
+            },
+            {
+              "before": null,
+              "after": "December 16, 2026"
+            },
+            {
+              "before": null,
+              "after": "See all versions"
+            },
+            {
+              "before": null,
+              "after": "December 16, 2026"
+            },
+            {
+              "before": null,
+              "after": "March 27, 2026"
+            },
+            {
+              "before": "March 30, 2026",
+              "after": "December 16, 2026"
+            }
+          ]
+        },
         {
           "id": "figma-subprocessors-2026-12-03",
           "vendor_id": "figma",
@@ -2873,25 +2908,6 @@
             {
               "before": null,
               "after": "United States"
-            }
-          ]
-        },
-        {
-          "id": "figma-privacy-2026-09-02",
-          "vendor_id": "figma",
-          "vendor_name": "Figma",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-09-02",
-          "url": "https://www.figma.com/legal/privacy/",
-          "hunks": [
-            {
-              "before": "June 2, 2026",
-              "after": "September 1, 2026"
-            },
-            {
-              "before": null,
-              "after": "September 1, 2026"
             }
           ]
         }
@@ -3103,27 +3119,27 @@
       },
       "jobs": {
         "ok": true,
-        "total": 237,
-        "placeable": 228,
-        "unplaceable": 9,
-        "eea": 45,
-        "non_eea": 183,
+        "total": 239,
+        "placeable": 234,
+        "unplaceable": 5,
+        "eea": 48,
+        "non_eea": 186,
         "countries": {
-          "United States": 99,
-          "United Kingdom": 42,
-          "Canada": 34,
-          "Poland": 16,
-          "India": 14,
-          "France": 12,
+          "United States": 101,
+          "United Kingdom": 43,
+          "Canada": 35,
+          "Poland": 17,
+          "India": 13,
+          "France": 13,
           "Germany": 12,
           "Spain": 11,
+          "Netherlands": 10,
           "Singapore": 10,
-          "Netherlands": 9,
           "Ireland": 9,
           "Australia": 9,
           "Brazil": 8,
+          "Japan": 6,
           "South Korea": 5,
-          "Japan": 5,
           "Israel": 5,
           "Mexico": 2,
           "Sweden": 2,
@@ -3278,7 +3294,7 @@
               },
               {
                 "title": "Counsel, Senior Compliance Specialist ",
-                "location": "Remote",
+                "location": "Remote, Netherlands",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
@@ -3527,7 +3543,7 @@
       "category": "Search and data",
       "public_evidence_only": true,
       "surface": {
-        "grade": "82",
+        "grade": "83",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "1 public documents · 1 open reconciliations"
@@ -3537,9 +3553,9 @@
           "kind": "privacy",
           "url": "https://www.elastic.co/legal/privacy-statement",
           "path": "data/snapshots/elastic/privacy.txt",
-          "lines": 342,
-          "chars": 31369,
-          "sha256": "2b4ba1b47e64f285",
+          "lines": 362,
+          "chars": 35979,
+          "sha256": "73ac7a7b052ddf7b",
           "note": null,
           "archive": {
             "ok": false,
@@ -3605,42 +3621,42 @@
         "sensitivity_score": 20,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "jobs": {
         "ok": true,
-        "total": 302,
-        "placeable": 302,
+        "total": 310,
+        "placeable": 310,
         "unplaceable": 0,
-        "eea": 118,
-        "non_eea": 184,
+        "eea": 117,
+        "non_eea": 193,
         "countries": {
-          "United States": 95,
+          "United States": 97,
           "Spain": 38,
-          "United Kingdom": 24,
-          "Canada": 24,
-          "Greece": 22,
-          "Portugal": 20,
-          "Poland": 18,
-          "Ireland": 16,
+          "Canada": 26,
+          "United Kingdom": 25,
+          "Greece": 21,
+          "Portugal": 19,
+          "Poland": 16,
+          "Ireland": 14,
           "India": 11,
           "Romania": 8,
           "Norway": 8,
           "Switzerland": 8,
           "Germany": 7,
           "Australia": 6,
+          "Singapore": 6,
           "Japan": 6,
-          "Singapore": 5,
+          "Costa Rica": 5,
           "Hungary": 5,
           "Mexico": 4,
           "Netherlands": 4,
           "Israel": 4,
           "Belgium": 3,
           "Italy": 3,
+          "Sweden": 3,
           "France": 2,
           "South Korea": 2,
-          "Sweden": 2,
-          "Costa Rica": 2,
           "Indonesia": 2,
           "Brazil": 2,
           "Austria": 1,
@@ -3791,26 +3807,45 @@
                 "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
               }
             ]
-          },
-          {
-            "key": "gov_enclave",
-            "label": "Government enclave",
-            "severity": "low",
-            "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Principal Software Developer (Java) - Security - Elasticsearch",
-                "location": "Canada",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
-                "matched": "FedRAMP",
-                "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
-              }
-            ]
           }
         ]
       },
       "drift": [
+        {
+          "id": "elastic-privacy-2026-12-17",
+          "vendor_id": "elastic",
+          "vendor_name": "Elastic",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-17",
+          "url": "https://www.elastic.co/legal/privacy-statement",
+          "hunks": [
+            {
+              "before": "Effective Date:",
+              "after": "Last Updated:"
+            },
+            {
+              "before": "September 7, 2026",
+              "after": "December 2026"
+            },
+            {
+              "before": "This General Privacy Statement (also referred to as our \"Privacy Statement\" or \"Statement\") explains how Elastic N.V. and its subsidiaries and affiliated companies (\"Elastic,\" \"we,\" \"our,\" or \"us\") collect, use, share, and otherwise process information that identifies or could be identifiable to you (\"personal data\" or \"personal information\").",
+              "after": "This General Privacy Statement (also referred to as our \"Privacy Statement\" or \"Statement\") explains how Elastic N.V. and its subsidiaries and affiliated companies (\"Elastic,\" \"we,\" \"our,\" or \"us\") collect, use, disclose, and otherwise process information that identifies or could be identifiable to you (\"personal data\" or \"personal information\")."
+            },
+            {
+              "before": "Residents of the EEA, United Kingdom, or Switzerland",
+              "after": "Residents of the EEA, United Kingdom, Switzerland, and certain US states"
+            },
+            {
+              "before": "If EEA, UK, or Swiss data protection law applies to the processing of your personal data, you can review the \"Your privacy rights\" section below to learn more about your rights and Elastic's compliance with applicable laws.",
+              "after": "If EEA, UK, Swiss, or certain US states' data protection laws apply to the processing of your personal data, you can review the \"Your privacy rights\" section below to learn more about your rights."
+            },
+            {
+              "before": "supplements this General Privacy Statement and provides an explanation of how Elastic \"discloses\" for \"business purposes,\" but does not \"sell\" or \"share\" your \"personal information,\" as those terms are defined under California law.",
+              "after": "supplements this General Privacy Statement and provides additional information required under applicable law."
+            }
+          ]
+        },
         {
           "id": "elastic-privacy-2026-09-17",
           "vendor_id": "elastic",
@@ -4029,13 +4064,13 @@
       },
       "jobs": {
         "ok": true,
-        "total": 77,
-        "placeable": 72,
+        "total": 78,
+        "placeable": 73,
         "unplaceable": 5,
         "eea": 5,
-        "non_eea": 67,
+        "non_eea": 68,
         "countries": {
-          "United States": 58,
+          "United States": 59,
           "United Kingdom": 10,
           "Germany": 5,
           "Australia": 3,
