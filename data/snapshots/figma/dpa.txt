@@ -1,5 +1,5 @@
 # source: https://www.figma.com/legal/dpa/
-# collected: 2026-12-17
+# collected: 2026-12-18
 
 Figma Legal
 The information provided here is for Figma customers and users who have questions about our terms, policies, intellectual property, and compliance.
@@ -80,7 +80,7 @@ If Figma and Customer cannot reach a resolution within the Sub-processor Notice 
 Assistance and Cooperation.
 4.1.
 Data Subject Rights.
-Taking into account the nature of the processing, Figma will provide reasonable and timely assistance to Customer to enable Customer to respond to requests from individuals exercising their rights, provided that Customer cannot reasonably fulfill such requests independently by using the self-service functionality of the Figm Platform
+Taking into account the nature of the processing, Figma will provide reasonable and timely assistance to Customer to enable Customer to respond to requests from individuals exercising their rights, provided that Customer cannot reasonably fulfill such requests independently by using the self-service functionality of the Figma Platform
 4.2.
 Impact Assessments and Consultations.
 Taking into account the nature of the processing, Figma will provide reasonable assistance to Customer in connection with any data protection impact assessment or consultation with any regulatory authority that may be required under Data Protection Law.

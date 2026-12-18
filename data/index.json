@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:01:26+00:00",
+  "generated_at": "2026-12-18T09:48:23+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,10 +155,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 193,
-            "revisions": 192,
+            "captures": 194,
+            "revisions": 193,
             "first": "2024-09-26",
-            "last": "2026-12-09"
+            "last": "2026-12-17"
           }
         },
         {
@@ -171,30 +171,30 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 103,
-            "revisions": 102,
+            "captures": 104,
+            "revisions": 103,
             "first": "2025-03-11",
-            "last": "2026-12-12"
+            "last": "2026-12-17"
           }
         }
       ],
       "jobs": {
         "ok": true,
-        "total": 719,
-        "placeable": 718,
+        "total": 720,
+        "placeable": 719,
         "unplaceable": 1,
-        "eea": 34,
+        "eea": 35,
         "non_eea": 684,
         "countries": {
-          "United States": 572,
-          "United Kingdom": 41,
+          "United States": 573,
+          "United Kingdom": 40,
           "Australia": 21,
           "Japan": 16,
           "Germany": 15,
           "South Korea": 14,
           "Singapore": 12,
+          "Ireland": 9,
           "India": 8,
-          "Ireland": 8,
           "France": 8,
           "Switzerland": 4,
           "Italy": 2,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Sydney, Australia",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Mumbai, India",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Sydney, Australia",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "684 of 718 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "684 of 719 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,11 +297,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 572 open roles"
+              "excerpt": "United States: 573 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 41 open roles"
+              "excerpt": "United Kingdom: 40 open roles"
             },
             {
               "kind": "stat",
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Sydney, Australia",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Mumbai, India",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Sydney, Australia",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 554,
+        "total": 558,
         "placeable": 2,
-        "unplaceable": 552,
+        "unplaceable": 556,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1126,34 +1126,34 @@
         "eea": 71,
         "non_eea": 331,
         "countries": {
-          "United States": 209,
-          "Japan": 38,
+          "United States": 211,
+          "Japan": 37,
           "France": 30,
-          "Ireland": 25,
+          "Ireland": 24,
           "United Kingdom": 22,
+          "Netherlands": 18,
           "Singapore": 18,
-          "Netherlands": 17,
-          "Australia": 12,
-          "South Korea": 11,
+          "Australia": 11,
+          "South Korea": 10,
+          "Spain": 7,
+          "Germany": 7,
           "India": 6,
-          "Spain": 6,
-          "Germany": 6,
           "Mexico": 6,
-          "Brazil": 5,
           "Israel": 4,
           "United Arab Emirates": 4,
+          "Brazil": 4,
           "Saudi Arabia": 3,
           "Colombia": 3,
           "Italy": 3,
           "Thailand": 2,
           "Denmark": 2,
           "Sweden": 2,
+          "Poland": 2,
           "Indonesia": 2,
           "Portugal": 1,
           "Canada": 1,
           "Chile": 1,
-          "Austria": 1,
-          "Poland": 1
+          "Austria": 1
         },
         "scanned": 26,
         "signals": [
@@ -1240,7 +1240,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 3,
+            "count": 4,
             "examples": [
               {
                 "title": "FP&A Analyst, Cloud Finance",
@@ -1250,18 +1250,18 @@
                 "excerpt": "e close process. Become proficient with financial planning, cost monitoring, and BI tools, including Pigment, Snowflake, Metabase, and Datadog's own Cloud Cost Management (CCM) product. Who You Are: 2+ years of professional exper"
               },
               {
+                "title": "Legal Operations Analyst",
+                "location": "New York, New York, USA",
+                "url": "https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463",
+                "matched": "Salesforce",
+                "excerpt": "nagement or project management experience Proficiency with tools e.g. Google Workspace, Brightflag, Docusign, Salesforce, Confluence, Jira and Office365 Passionate about exploring technology Able to move forward in times of ambigu"
+              },
+              {
                 "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
                 "location": "Singapore, Singapore",
                 "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250",
                 "matched": "segment",
                 "excerpt": "o Datadog’s Head of Partner Solutions APAC and Japan, and is aligned to our Channels &amp; Alliances business segment. The Partner SA is responsible for supporting a variety of technical initiatives and activities for our partn"
-              },
-              {
-                "title": "Program Manager - Technical Solutions Enablement",
-                "location": "New York, New York, USA",
-                "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
-                "matched": "Salesforce",
-                "excerpt": "to shape decisions, tell a story, and make the case for where to invest. Comfortable pulling and interpreting Salesforce and LMS data to track program performance. Strong presentation skills — builds well-structured, visually clea"
               }
             ]
           },
@@ -1615,18 +1615,18 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 738,
-        "placeable": 662,
+        "total": 742,
+        "placeable": 666,
         "unplaceable": 76,
-        "eea": 115,
-        "non_eea": 547,
+        "eea": 112,
+        "non_eea": 554,
         "countries": {
-          "United States": 318,
-          "Ireland": 80,
-          "Canada": 60,
+          "United States": 322,
+          "Ireland": 78,
+          "Canada": 63,
           "Singapore": 55,
           "India": 48,
-          "United Kingdom": 40,
+          "United Kingdom": 41,
           "Mexico": 27,
           "Japan": 13,
           "Australia": 11,
@@ -1641,7 +1641,6 @@
           "Malaysia": 2,
           "Italy": 1,
           "Sweden": 1,
-          "Belgium": 1,
           "Netherlands": 1
         },
         "scanned": 26,
@@ -1651,7 +1650,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 6,
+            "count": 5,
             "examples": [
               {
                 "title": "Account Executive, Platforms Hunter (German fluency)",
@@ -1668,11 +1667,11 @@
                 "excerpt": "re a curious, well-rounded strategic seller who builds strong relationships with Stripe’s clients in this key segment. You’re comfortable owning your territory and balancing a mix of high-value, strategic deals with smaller, hi"
               },
               {
-                "title": "Account Executive - Startup SaaS Platforms, Scaled UK Hunter",
+                "title": "Account Executive, Startups Platforms Scaled Grower (French fluency)",
                 "location": "Dublin",
-                "url": "https://stripe.com/jobs/search?gh_jid=8288876",
+                "url": "https://stripe.com/jobs/search?gh_jid=8119498",
                 "matched": "segment",
-                "excerpt": "he team’s dedicated hunter for the earliest stage of the market. You’ll own the pre-revenue and early-revenue segment end to end, from generating pipeline and handling inbound demand to closing deals and getting each new platfo"
+                "excerpt": "re a curious, well-rounded strategic seller who builds strong relationships with Stripe’s clients in this key segment. You’re comfortable owning your territory and balancing a mix of high-value, strategic deals with smaller, hi"
               }
             ]
           }
@@ -2021,10 +2020,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 488,
-            "revisions": 487,
+            "captures": 493,
+            "revisions": 492,
             "first": "2024-01-18",
-            "last": "2026-12-16"
+            "last": "2026-12-17"
           }
         },
         {
@@ -2032,15 +2031,15 @@
           "url": "https://www.figma.com/legal/dpa/",
           "path": "data/snapshots/figma/dpa.txt",
           "lines": 410,
-          "chars": 24438,
-          "sha256": "0f03e454a0c6fd95",
+          "chars": 24439,
+          "sha256": "feb3ed471a4d4334",
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 18,
-            "revisions": 17,
+            "captures": 19,
+            "revisions": 18,
             "first": "2025-04-01",
-            "last": "2026-12-11"
+            "last": "2026-12-18"
           }
         },
         {
@@ -2068,8 +2067,8 @@
         "eea": 11,
         "non_eea": 144,
         "countries": {
-          "United States": 103,
-          "United Kingdom": 17,
+          "United States": 102,
+          "United Kingdom": 18,
           "Germany": 7,
           "Brazil": 6,
           "South Korea": 6,
@@ -2190,11 +2189,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 103 open roles"
+              "excerpt": "United States: 102 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 17 open roles"
+              "excerpt": "United Kingdom: 18 open roles"
             },
             {
               "kind": "stat",
@@ -2299,6 +2298,21 @@
         "record": 0
       },
       "drift": [
+        {
+          "id": "figma-dpa-2026-12-18",
+          "vendor_id": "figma",
+          "vendor_name": "Figma",
+          "document": "dpa",
+          "document_label": "Data processing agreement",
+          "date": "2026-12-18",
+          "url": "https://www.figma.com/legal/dpa/",
+          "hunks": [
+            {
+              "before": "Taking into account the nature of the processing, Figma will provide reasonable and timely assistance to Customer to enable Customer to respond to requests from individuals exercising their rights, provided that Customer cannot reasonably fulfill such requests independently by using the self-service functionality of the Figm Platform",
+              "after": "Taking into account the nature of the processing, Figma will provide reasonable and timely assistance to Customer to enable Customer to respond to requests from individuals exercising their rights, provided that Customer cannot reasonably fulfill such requests independently by using the self-service functionality of the Figma Platform"
+            }
+          ]
+        },
         {
           "id": "figma-dpa-2026-12-17",
           "vendor_id": "figma",
@@ -2437,41 +2451,6 @@
               "after": "Figma Weave AI Sub-Processors*"
             }
           ]
-        },
-        {
-          "id": "figma-subprocessors-2026-09-23",
-          "vendor_id": "figma",
-          "vendor_name": "Figma",
-          "document": "subprocessors",
-          "document_label": "Sub-processor list",
-          "date": "2026-09-23",
-          "url": "https://www.figma.com/sub-processors/",
-          "hunks": [
-            {
-              "before": "August 7, 2026",
-              "after": "September 22, 2026"
-            },
-            {
-              "before": null,
-              "after": "Automattic Inc."
-            },
-            {
-              "before": null,
-              "after": "(Akismet)"
-            },
-            {
-              "before": null,
-              "after": "Community, Figma AI, Figma Weave"
-            },
-            {
-              "before": null,
-              "after": "Content moderation and safety filtering"
-            },
-            {
-              "before": null,
-              "after": "United States"
-            }
-          ]
         }
       ]
     },
@@ -2532,28 +2511,28 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 239,
-        "placeable": 234,
+        "total": 234,
+        "placeable": 229,
         "unplaceable": 5,
-        "eea": 48,
-        "non_eea": 186,
+        "eea": 46,
+        "non_eea": 183,
         "countries": {
-          "United States": 101,
-          "United Kingdom": 43,
+          "United States": 98,
+          "United Kingdom": 39,
           "Canada": 35,
-          "Poland": 17,
-          "India": 13,
-          "France": 13,
-          "Germany": 12,
+          "Poland": 15,
+          "India": 14,
+          "France": 12,
           "Spain": 11,
+          "Germany": 11,
           "Netherlands": 10,
           "Singapore": 10,
-          "Ireland": 9,
           "Australia": 9,
+          "Ireland": 8,
           "Brazil": 8,
           "Japan": 6,
           "South Korea": 5,
-          "Israel": 5,
+          "Israel": 4,
           "Mexico": 2,
           "Sweden": 2,
           "Austria": 2,
@@ -2567,7 +2546,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 16,
+            "count": 15,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -2607,18 +2586,18 @@
                 "excerpt": "e in code and design reviews, explain implementation trade-offs, and seek feedback on your work. Take part in on-call or operational support where your team's ownership model requires it. What you’ll bring Hands-on experience b"
               },
               {
+                "title": "Engineering Manager, Architecture Engineering ",
+                "location": "Remote, United Kingdom",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976624002",
+                "matched": "on-call",
+                "excerpt": "ience taking a new backend service from proof of concept to production, including rollout, observability, and on-call support. Ability to reason from first principles about how events flow through a system, how data is preserve"
+              },
+              {
                 "title": "Engineering Manager, Architecture Engineering: Async",
                 "location": "Remote, Poland; Remote, United Kingdom",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002",
                 "matched": "on-call",
                 "excerpt": "admap projects and rescoping work when deadlines can't be met. Run the team's part of GitLab.com's first-tier on-call rotation, including shift coverage, onboarding, and handovers, and serve as incident commander for high-sever"
-              },
-              {
-                "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
-                "location": "Remote, Israel; Remote, United Kingdom",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
-                "matched": "on-call",
-                "excerpt": "ze impediments to our efficiency as a team (\"technical debt\"), propose and implement solutions Participate in on-call rotations to assist troubleshooting product operations, security operations, and urgent engineering issues. T"
               }
             ]
           },
@@ -2627,15 +2606,8 @@
             "label": "Travel expected",
             "severity": "high",
             "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 3,
+            "count": 2,
             "examples": [
-              {
-                "title": "Demo Architect, EMEA",
-                "location": "Remote, Germany; Remote, Poland; Remote, United Kingdom",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860273002",
-                "matched": "willingness to travel",
-                "excerpt": "a seller or Solutions Architect. Ability to operate independently in a remote, asynchronous environment, with willingness to travel periodically for team offsites and occasional in-person planning/whiteboarding sessions. Exposure to technica"
-              },
               {
                 "title": "Director of Success Architects",
                 "location": "Remote, Singapore",
@@ -2726,7 +2698,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 5,
+            "count": 7,
             "examples": [
               {
                 "title": "Data Scientist, Enterprise Analytics",
@@ -3129,25 +3101,25 @@
         "total": 310,
         "placeable": 310,
         "unplaceable": 0,
-        "eea": 117,
-        "non_eea": 193,
+        "eea": 118,
+        "non_eea": 192,
         "countries": {
-          "United States": 97,
-          "Spain": 38,
+          "United States": 100,
+          "Spain": 39,
           "Canada": 26,
-          "United Kingdom": 25,
+          "United Kingdom": 24,
           "Greece": 21,
           "Portugal": 19,
-          "Poland": 16,
+          "Poland": 15,
           "Ireland": 14,
-          "India": 11,
+          "India": 9,
+          "Germany": 8,
           "Romania": 8,
           "Norway": 8,
           "Switzerland": 8,
-          "Germany": 7,
           "Australia": 6,
-          "Singapore": 6,
           "Japan": 6,
+          "Singapore": 5,
           "Costa Rica": 5,
           "Hungary": 5,
           "Mexico": 4,
@@ -3171,7 +3143,7 @@
             "label": "Travel expected",
             "severity": "high",
             "why": "Access travels with the person. A laptop holding production credentials crossing a border is an unlogged transfer.",
-            "count": 11,
+            "count": 10,
             "examples": [
               {
                 "title": "Consulting Architect - Observability",
@@ -3218,11 +3190,11 @@
                 "excerpt": "basesAbility and willingness to travel from time to time as required Comfortable working remotely in a highly distributed team Bonus Points BS or Master in Computer Science Certifications and specialization in IT Ops, Infrastructure, AP"
               },
               {
-                "title": "Consulting Architect - Search",
-                "location": "India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=7447236&gh_jid=7447236",
-                "matched": "across time zones",
-                "excerpt": "ires a blend of deep technical expertise, senior-level consulting acumen, and the ability to work effectively across time zones, with both remote support and required on-site client engagement. What You Will Be Doing As a member of our p"
+                "title": "Consulting Architect - Security",
+                "location": "Singapore",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8442528&gh_jid=8442528",
+                "matched": "distributed team",
+                "excerpt": "ases Ability and willingness to travel from time to time as required Comfortable working remotely in a highly distributed team Bonus Points BS in Computer Science or related Information Security / Cybersecurity field Certifications and"
               }
             ]
           },
@@ -3231,15 +3203,8 @@
             "label": "Cross-region replication",
             "severity": "high",
             "why": "Resilience design moves copies by default, and failover does not ask permission.",
-            "count": 2,
+            "count": 1,
             "examples": [
-              {
-                "title": "Consulting Architect - Platform",
-                "location": "India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426",
-                "matched": "disaster recovery",
-                "excerpt": "ping and index strategies where the original design no longer holds Lead major-version upgrades, snapshot and disaster recovery strategy, and multi-cluster architectures Diagnose performance problems across the full stack — Elastic, the"
-              },
               {
                 "title": "Customer Architect Observability ",
                 "location": "Barcelona, Spain",
@@ -3254,7 +3219,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 6,
+            "count": 7,
             "examples": [
               {
                 "title": "Associate, Marketing Operations",
@@ -3306,6 +3271,22 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
                 "matched": "security clearance",
                 "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
+              }
+            ]
+          },
+          {
+            "key": "gov_enclave",
+            "label": "Government enclave",
+            "severity": "low",
+            "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
+            "count": 1,
+            "examples": [
+              {
+                "title": "Principal Software Developer (Java) - Security - Elasticsearch",
+                "location": "Canada",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
+                "matched": "FedRAMP",
+                "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
               }
             ]
           }
@@ -3369,11 +3350,11 @@
         "sensitivity_score": 20,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "score": {
-        "total": 83,
-        "footprint": 16,
+        "total": 82,
+        "footprint": 15,
         "access": 25,
         "transparency": 17,
         "record": 25
@@ -3538,19 +3519,19 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 78,
-        "placeable": 73,
-        "unplaceable": 5,
-        "eea": 5,
-        "non_eea": 68,
+        "total": 83,
+        "placeable": 79,
+        "unplaceable": 4,
+        "eea": 6,
+        "non_eea": 73,
         "countries": {
-          "United States": 59,
-          "United Kingdom": 10,
-          "Germany": 5,
+          "United States": 63,
+          "United Kingdom": 11,
+          "Germany": 6,
           "Australia": 3,
           "Japan": 1
         },
-        "scanned": 20,
+        "scanned": 21,
         "signals": [
           {
             "key": "oncall",

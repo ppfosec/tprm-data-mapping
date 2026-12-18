@@ -1,5 +1,20 @@
 [
   {
+    "id": "figma-dpa-2026-12-18",
+    "vendor_id": "figma",
+    "vendor_name": "Figma",
+    "document": "dpa",
+    "document_label": "Data processing agreement",
+    "date": "2026-12-18",
+    "url": "https://www.figma.com/legal/dpa/",
+    "hunks": [
+      {
+        "before": "Taking into account the nature of the processing, Figma will provide reasonable and timely assistance to Customer to enable Customer to respond to requests from individuals exercising their rights, provided that Customer cannot reasonably fulfill such requests independently by using the self-service functionality of the Figm Platform",
+        "after": "Taking into account the nature of the processing, Figma will provide reasonable and timely assistance to Customer to enable Customer to respond to requests from individuals exercising their rights, provided that Customer cannot reasonably fulfill such requests independently by using the self-service functionality of the Figma Platform"
+      }
+    ]
+  },
+  {
     "id": "figma-dpa-2026-12-17",
     "vendor_id": "figma",
     "vendor_name": "Figma",
