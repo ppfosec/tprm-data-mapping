@@ -1,5 +1,5 @@
 # source: https://www.datadoghq.com/legal/subprocessors/
-# collected: 2026-12-18
+# collected: 2026-12-19
 
 Product
 Infrastructure
@@ -28,7 +28,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Sensitive Data Scanner
 Security
 Overview

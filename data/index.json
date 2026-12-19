@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:48:23+00:00",
+  "generated_at": "2026-12-19T09:23:30+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -180,21 +180,21 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 720,
-        "placeable": 719,
+        "total": 726,
+        "placeable": 725,
         "unplaceable": 1,
-        "eea": 35,
-        "non_eea": 684,
+        "eea": 34,
+        "non_eea": 691,
         "countries": {
-          "United States": 573,
-          "United Kingdom": 40,
-          "Australia": 21,
+          "United States": 583,
+          "United Kingdom": 39,
+          "Australia": 20,
           "Japan": 16,
           "Germany": 15,
-          "South Korea": 14,
+          "South Korea": 13,
           "Singapore": 12,
-          "Ireland": 9,
           "India": 8,
+          "Ireland": 8,
           "France": 8,
           "Switzerland": 4,
           "Italy": 2,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Mumbai, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Sydney, Australia",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Mumbai, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "684 of 719 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "691 of 725 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,15 +297,15 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 573 open roles"
+              "excerpt": "United States: 583 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 40 open roles"
+              "excerpt": "United Kingdom: 39 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "Australia: 21 open roles"
+              "excerpt": "Australia: 20 open roles"
             },
             {
               "kind": "stat",
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Sydney, Australia",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -599,10 +599,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 350,
-            "revisions": 349,
+            "captures": 352,
+            "revisions": 351,
             "first": "2021-09-03",
-            "last": "2026-12-13"
+            "last": "2026-12-18"
           }
         },
         {
@@ -615,10 +615,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 164,
-            "revisions": 163,
+            "captures": 165,
+            "revisions": 164,
             "first": "2018-11-17",
-            "last": "2026-12-12"
+            "last": "2026-12-17"
           }
         },
         {
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 558,
+        "total": 561,
         "placeable": 2,
-        "unplaceable": 556,
+        "unplaceable": 559,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -651,36 +651,6 @@
         },
         "scanned": 26,
         "signals": [
-          {
-            "key": "oncall",
-            "label": "On-call access",
-            "severity": "high",
-            "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 7,
-            "examples": [
-              {
-                "title": "AI Security Research & Red Team Engineer",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
-                "matched": "on-call",
-                "excerpt": "ring partner\" for SIRT. By conducting unannounced exercises, you help them refine their playbooks, test their on-call rotations, and ensure their forensic tooling is effective under pressure. Threat Detection &amp; Threat Engin"
-              },
-              {
-                "title": "Data Center Operations Engineer",
-                "location": "In-Office",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
-                "matched": "On-Call",
-                "excerpt": "om the command line, inspect and clean optics, check light levels, and test fiber with a light meter or OTDR. On-Call and Incidents Take part in an on-call rotation and respond on site to incidents affecting hardware at your da"
-              },
-              {
-                "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
-                "matched": "on-call",
-                "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
-              }
-            ]
-          },
           {
             "key": "travel",
             "label": "Travel expected",
@@ -712,11 +682,41 @@
             ]
           },
           {
+            "key": "oncall",
+            "label": "On-call access",
+            "severity": "high",
+            "why": "Out-of-hours production access, granted broadly and audited thinly.",
+            "count": 6,
+            "examples": [
+              {
+                "title": "AI Security Research & Red Team Engineer",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+                "matched": "on-call",
+                "excerpt": "ring partner\" for SIRT. By conducting unannounced exercises, you help them refine their playbooks, test their on-call rotations, and ensure their forensic tooling is effective under pressure. Threat Detection &amp; Threat Engin"
+              },
+              {
+                "title": "Data Center Operations Engineer",
+                "location": "In-Office",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
+                "matched": "On-Call",
+                "excerpt": "om the command line, inspect and clean optics, check light levels, and test fiber with a light meter or OTDR. On-Call and Incidents Take part in an on-call rotation and respond on site to incidents affecting hardware at your da"
+              },
+              {
+                "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
+                "matched": "on-call",
+                "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
+              }
+            ]
+          },
+          {
             "key": "distributed",
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 4,
+            "count": 5,
             "examples": [
               {
                 "title": "Data Center Site Selection - Hyperscale",
@@ -733,11 +733,11 @@
                 "excerpt": "to understand the business and product challenges and goals and address them using predictive analytics in a globally distributed environment. Understand data landscape i.e tooling, tech stack, source systems etc. and work closely with the"
               },
               {
-                "title": "Engineering Manager, Data Center Operations",
+                "title": "Data Scientist, Web Security",
                 "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8293647?gh_jid=8293647",
-                "matched": "distributed team",
-                "excerpt": "and run the team that brings these new sites online and keeps them running around the clock. You will build a distributed team of Data Center Engineers from the ground up. You'll own sites across their full lifecycle: delivering greenfi"
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455",
+                "matched": "globally distributed",
+                "excerpt": "ars &nbsp;of Data Science experience with proven industry experience in a large scale environment (PBs scale, globally distributed teams).&nbsp; Proficient in Python and R for commercial software development, and experience working with dat"
               }
             ]
           },
@@ -778,7 +778,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 3,
+            "count": 2,
             "examples": [
               {
                 "title": "GTM Data Specialist, Consumption & Revenue Operations",
@@ -793,13 +793,6 @@
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/8354678?gh_jid=8354678",
                 "matched": "Zendesk",
                 "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
-              },
-              {
-                "title": "IT Operations Specialist II",
-                "location": "In-Office",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074",
-                "matched": "Zendesk",
-                "excerpt": "ience managing tickets, queues, and workflows in corporate ITSM platforms (such as Jira Service Management or Zendesk). Practical experience supporting conference room AV systems (such as Google Meet Hardware or Zoom Rooms) and"
               }
             ]
           }
@@ -1074,8 +1067,8 @@
           "url": "https://www.datadoghq.com/legal/privacy/",
           "path": "data/snapshots/datadog/privacy.txt",
           "lines": 458,
-          "chars": 26314,
-          "sha256": "5863394b000f97a0",
+          "chars": 26308,
+          "sha256": "6ea25b923b81acfe",
           "note": null,
           "archive": {
             "ok": true,
@@ -1090,8 +1083,8 @@
           "url": "https://www.datadoghq.com/legal/data-processing-addendum/",
           "path": "data/snapshots/datadog/dpa.txt",
           "lines": 474,
-          "chars": 29964,
-          "sha256": "a8b32ae4c27acdbc",
+          "chars": 29958,
+          "sha256": "d0f396d71b731456",
           "note": null,
           "archive": {
             "ok": true,
@@ -1106,8 +1099,8 @@
           "url": "https://www.datadoghq.com/legal/subprocessors/",
           "path": "data/snapshots/datadog/subprocessors.txt",
           "lines": 284,
-          "chars": 5309,
-          "sha256": "914e60553ce4c0ed",
+          "chars": 5303,
+          "sha256": "b3b50c9d2f5c78c7",
           "note": null,
           "archive": {
             "ok": true,
@@ -1120,29 +1113,29 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 402,
-        "placeable": 402,
+        "total": 392,
+        "placeable": 392,
         "unplaceable": 0,
-        "eea": 71,
-        "non_eea": 331,
+        "eea": 70,
+        "non_eea": 322,
         "countries": {
-          "United States": 211,
+          "United States": 202,
           "Japan": 37,
-          "France": 30,
+          "France": 28,
           "Ireland": 24,
-          "United Kingdom": 22,
+          "United Kingdom": 23,
           "Netherlands": 18,
           "Singapore": 18,
           "Australia": 11,
           "South Korea": 10,
-          "Spain": 7,
           "Germany": 7,
           "India": 6,
+          "Spain": 6,
           "Mexico": 6,
           "Israel": 4,
           "United Arab Emirates": 4,
-          "Brazil": 4,
           "Saudi Arabia": 3,
+          "Brazil": 3,
           "Colombia": 3,
           "Italy": 3,
           "Thailand": 2,
@@ -1434,7 +1427,7 @@
         "sensitivity_score": 20,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "score": {
         "total": 46,
@@ -1444,6 +1437,51 @@
         "record": 0
       },
       "drift": [
+        {
+          "id": "datadog-privacy-2026-12-19",
+          "vendor_id": "datadog",
+          "vendor_name": "Datadog",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-19",
+          "url": "https://www.datadoghq.com/legal/privacy/",
+          "hunks": [
+            {
+              "before": "Bring Your Own Cloud Log Management",
+              "after": "Bring Your Own Cloud for Logs"
+            }
+          ]
+        },
+        {
+          "id": "datadog-dpa-2026-12-19",
+          "vendor_id": "datadog",
+          "vendor_name": "Datadog",
+          "document": "dpa",
+          "document_label": "Data processing agreement",
+          "date": "2026-12-19",
+          "url": "https://www.datadoghq.com/legal/data-processing-addendum/",
+          "hunks": [
+            {
+              "before": "Bring Your Own Cloud Log Management",
+              "after": "Bring Your Own Cloud for Logs"
+            }
+          ]
+        },
+        {
+          "id": "datadog-subprocessors-2026-12-19",
+          "vendor_id": "datadog",
+          "vendor_name": "Datadog",
+          "document": "subprocessors",
+          "document_label": "Sub-processor list",
+          "date": "2026-12-19",
+          "url": "https://www.datadoghq.com/legal/subprocessors/",
+          "hunks": [
+            {
+              "before": "Bring Your Own Cloud Log Management",
+              "after": "Bring Your Own Cloud for Logs"
+            }
+          ]
+        },
         {
           "id": "datadog-privacy-2026-11-25",
           "vendor_id": "datadog",
@@ -1486,71 +1524,6 @@
             {
               "before": null,
               "after": "Overview"
-            }
-          ]
-        },
-        {
-          "id": "datadog-subprocessors-2026-11-21",
-          "vendor_id": "datadog",
-          "vendor_name": "Datadog",
-          "document": "subprocessors",
-          "document_label": "Sub-processor list",
-          "date": "2026-11-21",
-          "url": "https://www.datadoghq.com/legal/subprocessors/",
-          "hunks": [
-            {
-              "before": "October 16, 2026",
-              "after": "November 20, 2026"
-            },
-            {
-              "before": "United States",
-              "after": null
-            },
-            {
-              "before": "AI services",
-              "after": null
-            },
-            {
-              "before": "Fireworks.ai, Inc.",
-              "after": null
-            },
-            {
-              "before": "Snowflake, Inc.",
-              "after": null
-            },
-            {
-              "before": "United States",
-              "after": null
-            }
-          ]
-        },
-        {
-          "id": "datadog-privacy-2026-11-14",
-          "vendor_id": "datadog",
-          "vendor_name": "Datadog",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-11-14",
-          "url": "https://www.datadoghq.com/legal/privacy/",
-          "hunks": [
-            {
-              "before": null,
-              "after": "End User Device Monitoring"
-            }
-          ]
-        },
-        {
-          "id": "datadog-dpa-2026-11-14",
-          "vendor_id": "datadog",
-          "vendor_name": "Datadog",
-          "document": "dpa",
-          "document_label": "Data processing agreement",
-          "date": "2026-11-14",
-          "url": "https://www.datadoghq.com/legal/data-processing-addendum/",
-          "hunks": [
-            {
-              "before": null,
-              "after": "End User Device Monitoring"
             }
           ]
         }
@@ -1615,32 +1588,32 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 742,
-        "placeable": 666,
+        "total": 741,
+        "placeable": 665,
         "unplaceable": 76,
-        "eea": 112,
-        "non_eea": 554,
+        "eea": 113,
+        "non_eea": 552,
         "countries": {
-          "United States": 322,
-          "Ireland": 78,
-          "Canada": 63,
+          "United States": 320,
+          "Ireland": 79,
+          "Canada": 62,
           "Singapore": 55,
-          "India": 48,
-          "United Kingdom": 41,
+          "India": 47,
+          "United Kingdom": 44,
           "Mexico": 27,
           "Japan": 13,
+          "Germany": 11,
           "Australia": 11,
-          "Germany": 10,
           "Spain": 9,
-          "France": 5,
+          "France": 6,
           "Taiwan": 4,
           "Romania": 4,
           "New Zealand": 3,
           "Luxembourg": 3,
+          "Sweden": 2,
           "Brazil": 2,
           "Malaysia": 2,
           "Italy": 1,
-          "Sweden": 1,
           "Netherlands": 1
         },
         "scanned": 26,
@@ -1650,7 +1623,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 5,
+            "count": 4,
             "examples": [
               {
                 "title": "Account Executive, Platforms Hunter (German fluency)",
@@ -2014,16 +1987,16 @@
           "kind": "privacy",
           "url": "https://www.figma.com/legal/privacy/",
           "path": "data/snapshots/figma/privacy.txt",
-          "lines": 592,
-          "chars": 54803,
-          "sha256": "e40f9faea21f2605",
+          "lines": 566,
+          "chars": 54786,
+          "sha256": "d4a343aeb9f27ac1",
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 493,
-            "revisions": 492,
+            "captures": 495,
+            "revisions": 494,
             "first": "2024-01-18",
-            "last": "2026-12-17"
+            "last": "2026-12-19"
           }
         },
         {
@@ -2061,15 +2034,15 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 155,
-        "placeable": 155,
+        "total": 152,
+        "placeable": 152,
         "unplaceable": 0,
-        "eea": 11,
-        "non_eea": 144,
+        "eea": 10,
+        "non_eea": 142,
         "countries": {
-          "United States": 102,
+          "United States": 100,
           "United Kingdom": 18,
-          "Germany": 7,
+          "Germany": 6,
           "Brazil": 6,
           "South Korea": 6,
           "Japan": 4,
@@ -2096,18 +2069,18 @@
                 "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! We’re hiring Applied Data Resear"
               },
               {
-                "title": "Business Systems Architect",
-                "location": "San Francisco, CA • New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6232410004?gh_jid=6232410004",
-                "matched": "from anywhere in the world",
-                "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As a Business Systems Architect"
-              },
-              {
                 "title": "Customer Support Specialist",
                 "location": "San Francisco, CA • New York, NY • United States",
                 "url": "https://boards.greenhouse.io/figma/jobs/6277975004?gh_jid=6277975004",
                 "matched": "from anywhere in the world",
                 "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As a Customer Support Specialist"
+              },
+              {
+                "title": "Data Scientist, Marketing",
+                "location": "San Francisco, CA • New York, NY • United States",
+                "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004",
+                "matched": "from anywhere in the world",
+                "excerpt": "om idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! We’re looking for a Marketing Da"
               }
             ]
           },
@@ -2142,18 +2115,18 @@
                 "excerpt": "rom one of our US hubs or remotely in the United States. What you'll do at Figma: Resolve customer tickets in Zendesk, mostly by email, and troubleshoot technical issues across the Figma product suite — help a designer get back"
               },
               {
-                "title": "Data & Integration Engineer, Business Systems",
-                "location": "San Francisco, CA • New York, NY • United States",
-                "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004",
-                "matched": "Salesforce",
-                "excerpt": "h teams across Finance, GTM, People, and Engineering to build reliable integrations and data pipelines across Salesforce, NetSuite, Workday, Snowflake, and other core applications. We’re looking for a Data &amp; Integration Engine"
-              },
-              {
                 "title": "Product Support Specialist (Bengaluru, India)",
                 "location": "Bengaluru, India",
                 "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004",
                 "matched": "Zendesk",
                 "excerpt": "st of the US workday, and we're flexible on exact timing. What you'll do at Figma Resolve customer tickets in Zendesk, mostly by email, such as helping a designer get back into a locked account or sorting out who can view and e"
+              },
+              {
+                "title": "Sales Operations Manager",
+                "location": "New York, NY • United States",
+                "url": "https://boards.greenhouse.io/figma/jobs/6235320004?gh_jid=6235320004",
+                "matched": "segment",
+                "excerpt": "nal processes: from pipeline analysis and forecasting accuracy to identifying patterns in rep performance and segment health that would be impossible to surface manually Partner cross-functionally with Sales Systems, Finance, a"
               }
             ]
           },
@@ -2180,7 +2153,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "144 of 155 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "142 of 152 placeable roles name no EEA site — most prominently United States, United Kingdom, Brazil. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "dpa",
             "text": "”) will apply to Personal Data in Customer Content that is transferred from the European Economic Area (EEA), including Iceland, Liechtenstein, and Norway, either directly or via onward transfer, to any country or recipient outside of the EEA that is not recognized by the relevant competent authority as providing an adequate level of protection for Personal Data.",
@@ -2189,7 +2162,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 102 open roles"
+              "excerpt": "United States: 100 open roles"
             },
             {
               "kind": "stat",
@@ -2201,24 +2174,6 @@
             }
           ],
           "question": "Which roles can access production data, and from which countries? Does the residency commitment cover support and engineering access, or only data at rest?"
-        },
-        {
-          "rule": "subprocessor_gap",
-          "severity": "medium",
-          "headline": "Salesforce appears in hiring, not in the published documents",
-          "detail": "Engineering job descriptions name Salesforce, but it does not appear anywhere in the legal documents collected including the sub-processor list at https://www.figma.com/sub-processors/.",
-          "claim": null,
-          "evidence": [
-            {
-              "kind": "job",
-              "title": "Data & Integration Engineer, Business Systems",
-              "location": "San Francisco, CA • New York, NY • United States",
-              "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004",
-              "matched": "Salesforce",
-              "excerpt": "h teams across Finance, GTM, People, and Engineering to build reliable integrations and data pipelines across Salesforce, NetSuite, Workday, Snowflake, and other core applications. We’re looking for a Data &amp; Integration Engine"
-            }
-          ],
-          "question": "Is Salesforce a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
         }
       ],
       "data_classification": {
@@ -2298,6 +2253,41 @@
         "record": 0
       },
       "drift": [
+        {
+          "id": "figma-privacy-2026-12-19",
+          "vendor_id": "figma",
+          "vendor_name": "Figma",
+          "document": "privacy",
+          "document_label": "Privacy policy",
+          "date": "2026-12-19",
+          "url": "https://www.figma.com/legal/privacy/",
+          "hunks": [
+            {
+              "before": "Figma, Inc. and its affiliates’ (“",
+              "after": "Figma, Inc. and its affiliates’ (“Figma,” “we,” “us,” and “our”) goal is to make design accessible to all."
+            },
+            {
+              "before": "Figma",
+              "after": null
+            },
+            {
+              "before": ",” “",
+              "after": null
+            },
+            {
+              "before": ",” and “",
+              "after": null
+            },
+            {
+              "before": "our",
+              "after": null
+            },
+            {
+              "before": "”) goal is to make design accessible to all.",
+              "after": null
+            }
+          ]
+        },
         {
           "id": "figma-dpa-2026-12-18",
           "vendor_id": "figma",
@@ -2436,21 +2426,6 @@
               "after": "Prompt Inputs and Outputs"
             }
           ]
-        },
-        {
-          "id": "figma-subprocessors-2026-10-06",
-          "vendor_id": "figma",
-          "vendor_name": "Figma",
-          "document": "subprocessors",
-          "document_label": "Sub-processor list",
-          "date": "2026-10-06",
-          "url": "https://www.figma.com/sub-processors/",
-          "hunks": [
-            {
-              "before": "Figma Weave AI Sub-Processors",
-              "after": "Figma Weave AI Sub-Processors*"
-            }
-          ]
         }
       ]
     },
@@ -2511,31 +2486,31 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 234,
-        "placeable": 229,
-        "unplaceable": 5,
-        "eea": 46,
-        "non_eea": 183,
+        "total": 228,
+        "placeable": 220,
+        "unplaceable": 8,
+        "eea": 45,
+        "non_eea": 175,
         "countries": {
-          "United States": 98,
-          "United Kingdom": 39,
-          "Canada": 35,
-          "Poland": 15,
-          "India": 14,
-          "France": 12,
-          "Spain": 11,
-          "Germany": 11,
-          "Netherlands": 10,
+          "United States": 94,
+          "United Kingdom": 37,
+          "Canada": 32,
+          "India": 15,
+          "Poland": 14,
+          "Netherlands": 11,
           "Singapore": 10,
+          "Spain": 9,
           "Australia": 9,
-          "Ireland": 8,
+          "France": 8,
           "Brazil": 8,
+          "Germany": 8,
+          "Ireland": 7,
           "Japan": 6,
           "South Korea": 5,
-          "Israel": 4,
+          "Israel": 5,
           "Mexico": 2,
           "Sweden": 2,
-          "Austria": 2,
+          "Austria": 1,
           "Switzerland": 1,
           "United Arab Emirates": 1
         },
@@ -2546,7 +2521,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 15,
+            "count": 13,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -2576,7 +2551,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 3,
+            "count": 7,
             "examples": [
               {
                 "title": "Backend Engineer, Trusted Agentic Development",
@@ -2586,18 +2561,18 @@
                 "excerpt": "e in code and design reviews, explain implementation trade-offs, and seek feedback on your work. Take part in on-call or operational support where your team's ownership model requires it. What you’ll bring Hands-on experience b"
               },
               {
-                "title": "Engineering Manager, Architecture Engineering ",
-                "location": "Remote, United Kingdom",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976624002",
-                "matched": "on-call",
-                "excerpt": "ience taking a new backend service from proof of concept to production, including rollout, observability, and on-call support. Ability to reason from first principles about how events flow through a system, how data is preserve"
-              },
-              {
                 "title": "Engineering Manager, Architecture Engineering: Async",
                 "location": "Remote, Poland; Remote, United Kingdom",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002",
                 "matched": "on-call",
                 "excerpt": "admap projects and rescoping work when deadlines can't be met. Run the team's part of GitLab.com's first-tier on-call rotation, including shift coverage, onboarding, and handovers, and serve as incident commander for high-sever"
+              },
+              {
+                "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+                "location": "Remote, Canada; Remote, United States",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+                "matched": "on-call",
+                "excerpt": "eams, and other engineers to agree on evaluation criteria and ship improvements in small iterations. Join the on-call rotation for GitLab Duo Agent Platform and related AI features. Help restore service, investigate root causes"
               }
             ]
           },
@@ -3098,40 +3073,40 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 310,
-        "placeable": 310,
+        "total": 324,
+        "placeable": 324,
         "unplaceable": 0,
-        "eea": 118,
-        "non_eea": 192,
+        "eea": 126,
+        "non_eea": 198,
         "countries": {
-          "United States": 100,
-          "Spain": 39,
+          "United States": 103,
+          "Spain": 42,
           "Canada": 26,
-          "United Kingdom": 24,
-          "Greece": 21,
-          "Portugal": 19,
+          "United Kingdom": 25,
+          "Greece": 23,
+          "Portugal": 21,
           "Poland": 15,
           "Ireland": 14,
-          "India": 9,
+          "India": 10,
           "Germany": 8,
+          "Switzerland": 8,
           "Romania": 8,
           "Norway": 8,
-          "Switzerland": 8,
+          "Japan": 7,
           "Australia": 6,
-          "Japan": 6,
           "Singapore": 5,
+          "Netherlands": 5,
           "Costa Rica": 5,
           "Hungary": 5,
           "Mexico": 4,
-          "Netherlands": 4,
           "Israel": 4,
           "Belgium": 3,
           "Italy": 3,
           "Sweden": 3,
+          "Brazil": 3,
           "France": 2,
           "South Korea": 2,
           "Indonesia": 2,
-          "Brazil": 2,
           "Austria": 1,
           "Denmark": 1,
           "South Africa": 1
@@ -3173,7 +3148,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 8,
+            "count": 7,
             "examples": [
               {
                 "title": "Consulting Architect - Observability",
@@ -3271,22 +3246,6 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
                 "matched": "security clearance",
                 "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
-              }
-            ]
-          },
-          {
-            "key": "gov_enclave",
-            "label": "Government enclave",
-            "severity": "low",
-            "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Principal Software Developer (Java) - Security - Elasticsearch",
-                "location": "Canada",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
-                "matched": "FedRAMP",
-                "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
               }
             ]
           }
@@ -3519,13 +3478,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 83,
-        "placeable": 79,
+        "total": 82,
+        "placeable": 78,
         "unplaceable": 4,
         "eea": 6,
-        "non_eea": 73,
+        "non_eea": 72,
         "countries": {
-          "United States": 63,
+          "United States": 62,
           "United Kingdom": 11,
           "Germany": 6,
           "Australia": 3,

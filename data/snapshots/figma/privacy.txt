@@ -1,5 +1,5 @@
 # source: https://www.figma.com/legal/privacy/
-# collected: 2026-12-18
+# collected: 2026-12-19
 
 Figma Legal
 The information provided here is for Figma customers and users who have questions about our terms, policies, intellectual property, and compliance.
@@ -34,20 +34,13 @@ June 23, 2020
 November 5, 2018
 1.
 ABOUT
-Figma, Inc. and its affiliates’ (“
-Figma
-,” “
-,” and “
-our
-”) goal is to make design accessible to all.
+Figma, Inc. and its affiliates’ (“Figma,” “we,” “us,” and “our”) goal is to make design accessible to all.
 This Privacy Policy will help you understand how we collect, use and disclose your personal information and assist you in exercising the privacy rights available to you.
 Capitalized terms not defined in this Privacy Policy have the meanings set forth in our
 Terms of Service
 2.
 SCOPE
-This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the “
-Services
-”).
+This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the “Services”).
 This Privacy Policy does not apply to any third-party websites, services or applications, even if they are accessible through our Services.
 In addition, a separate privacy notice, available upon request if it applies to you, governs processing relating to our current employees and contractors.
 3.
@@ -66,15 +59,11 @@ We collect personal information from you such as email address, phone number, ma
 Candidate Information.
 We may post job openings and opportunities on the Services.
 If you reply to one of these postings or otherwise provide us with your candidacy information, we will collect and process the information you provide to us.
-Customer Content
-.
+Customer Content.
 We collect applications and materials that are developed by you on the Services or uploaded to the Services by you or by third parties acting on your behalf.
 Customer Content may include personal information such as any names you use in your designs or your voice if you use any Figma voice features.
-Usage Data
-.
-We collect and analyze data and other information relating to the access, use, and performance of the Services (“
-Usage Data
-”).
+Usage Data.
+We collect and analyze data and other information relating to the access, use, and performance of the Services (“Usage Data”).
 Examples of Usage Data include technical logs, metadata, telemetry data, Technical Data, as defined below, and usage information about Customer Content, such as how many times it is accessed.
 For clarity, Usage Data excludes Customer Content itself.
 Usage Data may include personal information such as information about your interactions with other users.
@@ -90,9 +79,7 @@ Automatic Data Collection.
 We collect certain information automatically when you use the Services.
 This information may include your Internet protocol (IP) address, user settings, MAC address, cookie identifiers, mobile advertising and other unique identifiers, details about your browser, operating system or device, location information (inferred from your IP address), internet service provider, pages that you visit, information about the links you click, and information about how you interact with and use the Services.
 With your permission, we may also collect information about your operating system’s installed fonts in connection with providing the Services to you.
-We, as well as third parties that may provide content, advertising, or other functionality on or in connection with the Services, may use cookies, pixel tags, local storage, and other technologies (“
-Technologies
-”) to automatically collect information through the Services.
+We, as well as third parties that may provide content, advertising, or other functionality on or in connection with the Services, may use cookies, pixel tags, local storage, and other technologies (“Technologies”) to automatically collect information through the Services.
 Technologies are essentially small data files placed on your device that allow us and our partners to record certain pieces of information whenever you visit or interact with our Services.
 Pixel Tags/Web Beacons.
 A pixel tag (also known as a web beacon) is a piece of code embedded in the Services that collects information about engagement on the Services.
@@ -121,8 +108,7 @@ To exercise your rights, see the Contact Us section of this Privacy Policy.
 We use your personal information for a variety of business purposes, including: as enumerated below.
 Each section starts by describing how we use the data, followed by which of your data we may use for such purpose, and ending with the legal basis for such data use.
 1.
-Providing and managing the Services or information requested
-, such as:
+Providing and managing the Services or information requested, such as:
 account creation;
 managing your information and account;
 responding to questions, comments, and other requests;
@@ -138,15 +124,13 @@ Necessary for our legitimate interests to recover debts due to us.
 Necessary for our legitimate interests to respond to and communicate with you (where we do not have a contractual relationship or legal obligation to do so).
 Necessary to comply with a legal obligation (including national data protection and consumer protection laws, for example to respond to requests in relation to personal information processed about the individual)
 2.
-Communicating with you
-about your account, activities on our Services and Privacy Policy or terms of service changes.
+Communicating with you about your account, activities on our Services and Privacy Policy or terms of service changes.
 This includes: the processing of your Account Information Communication Information, Customer Content, Student Account Information, Sweepstakes, Contests, Surveys and Events Information and Customer Service Information.
 Legal Basis:
 Performance of the contract with you.
 Necessary to comply with a legal obligation (including national data protection and consumer protection laws).
 3.
-Administering and protecting our business and Services
-(including troubleshooting, data analysis, testing, system maintenance, support, reporting, internal quality control and safety and hosting of data).
+Administering and protecting our business and Services (including troubleshooting, data analysis, testing, system maintenance, support, reporting, internal quality control and safety and hosting of data).
 This includes: the processing of your Account Information, Communication Information, Technical Information, Customer Content, Usage Data, Student Account Information and Customer Service Information
 Legal Basis:
 Performance of the contract with you.
@@ -237,8 +221,7 @@ The Public.
 Content can be made publicly available by you or others collaborating on it, and in such cases any information about you included in such content is also publicly available and can be indexed by search engines.
 You can check at any time whether particular content is public or private by viewing the content’s settings.
 In addition, in connection with your posting of content on Figma Community, we will publicly disclose your profile picture, name, user handle, and Twitter (or other social networking site) handle (to the extent you have provided us with this information).
-Service Providers
-.
+Service Providers.
 We may disclose personal information we collect about you to our service providers.
 The categories of service providers to whom we entrust personal information include service providers for:
 (i) the provision of the Services;
@@ -266,8 +249,7 @@ If you access the Services on behalf of an organization (such as with your organ
 For example, your organization may request that we provide extra security controls around your account to protect information about your organization or your organization may request that we link your Figma account with your organization’s account to enhance collaboration.
 If you are the administrator of a team, organization or other account holder within the Services, we may disclose your contact information to current or past Service users related to you, for the purpose of facilitating Service-related requests.
 Please note that your information may also be subject to your organization’s privacy policy, and we are not responsible for the privacy or security practices of our customers.
-Community Creators
-.
+Community Creators.
 If you acquire any resources from third-party creators on Figma Community (available at
 www.figma.com/community
 ), in connection with the transaction we will disclose your relevant personal information to such creators, including your name and any other information reasonably related to the transaction.
@@ -290,10 +272,12 @@ Disclosure in the Event of Merger, Sale, or Other Asset Transfer.
 If we are involved in a merger, acquisition, financing due diligence, reorganization, bankruptcy, receivership, purchase or sale of assets, or transition of service to another provider, then your information may be sold or transferred in accordance with our legitimate interests in administering our business as part of such a transaction, as permitted by law and/or contract.
 6.
 INTERNATIONAL DATA TRANSFERS
-The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those ‎jurisdictions according to applicable laws.
+The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those jurisdictions according to applicable laws.
 We endeavor to safeguard your personal information in accordance with the requirements of applicable laws.
 Specifically, all personal information we process is transferred to, processed and stored in the United States, where our headquarters and our main servers are located.
-Our group affiliates and our third party service providers and partners operate in the geographies identified on https://www.figma.com/sub-processors/.
+Our group affiliates and our third party service providers and partners operate in the geographies identified on
+https://www.figma.com/sub-processors/
+.
 This means that when we collect your personal information, we will process it in any of these countries.
 Where we transfer your personal information to countries and territories outside of the European Economic Area (“EEA”), Switzerland and the UK which have been formally recognized as providing an adequate level of protection for personal information, we rely on the relevant “adequacy decisions” and “adequacy regulations” from the European Commission, Swiss and UK authorities.
 Where the transfer is not subject to an adequacy decision or derogation under the applicable law, we take appropriate safeguards to ensure that your personal information will remain protected in accordance with this Privacy Policy and applicable laws.
@@ -370,7 +354,7 @@ We may also send you certain non-promotional communications regarding us and our
 Mobile Devices.
 We may send you push notifications through our mobile application.
 You may at any time opt out from receiving these types of communications by changing the settings on your mobile device.
-.
+AI.
 Learn more about how you can manage your AI features and content training
 here
 You have the right to decide whether to accept or reject cookies.
@@ -440,7 +424,7 @@ Visiting these other websites or applications is at your own risk.
 13.
 SUPPLEMENTAL NOTICE FOR CALIFORNIA RESIDENTS
 This Supplemental Notice for California Residents supplements our Privacy Policy and only applies to our processing of personal information that is subject to the California Consumer Privacy Act of 2018 (as amended from time to time) (“CCPA”).
-The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them,whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma “sold” that personal information, and whether Figma “shared” that personal information for “cross-context behavioral advertising” in the preceding 12 months.
+The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them, whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma “sold” that personal information, and whether Figma “shared” that personal information for “cross-context behavioral advertising” in the preceding 12 months.
 California residents can find this information above, in the respective sections of this Privacy Policy, and below:
 Figma collects the following Categories of Personal Information:
 Identifiers:
@@ -485,14 +469,12 @@ Identifiers disclosed to advertising networks.
 Internet or other electronic network activity disclosed to advertising networks.
 Inferences drawn from other personal information to create a profile about a consumer disclosed to advertising networks.
 Additional Disclosures for California Residents
-Notice of Right to Opt-Out of “Sale” of Personal Information and/or “Sharing” for “Cross-Context Behavioral Advertising”
-.
+Notice of Right to Opt-Out of “Sale” of Personal Information and/or “Sharing” for “Cross-Context Behavioral Advertising”.
 California residents have the right to opt out of the “sale” of personal information and the “sharing” of personal information for “cross-context behavioral advertising.” California residents may exercise these rights by clicking on the “Manage Cookies” link in the footer of figma.com (users may need to log out of their Figma account to access the footer) and following the instructions on that page.
 Disclosure Regarding Individuals Under the Age of 16.
 Figma does not have actual knowledge of any “sale” of personal information of minors under 16 years of age.
 Figma does not have actual knowledge of any “sharing” of personal information of minors under 16 years of age for “cross-context behavioral advertising.”
-Disclosure Regarding Sensitive Personal Information
-.
+Disclosure Regarding Sensitive Personal Information.
 Figma only uses and discloses “sensitive personal information” as defined by the CCPA for the following purposes:
 To perform the services or provide the goods reasonably expected by an average consumer who requests those goods or services.
 To prevent, detect, and investigate security incidents that compromise the availability, authenticity, integrity, and or confidentiality of stored or transmitted personal information.
@@ -536,14 +518,8 @@ Figma UK Ltd., with registered address 9 Devonshire Square, London, United Kingd
 EU GDPR Representative:
 Figma GmbH, with registered address Kurfürstendamm 15, 10719 Berlin
 Exhibit A – Supplemental Privacy Policy for Children
-This Supplemental Privacy Policy for Children governs Figma’s collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma’s educational institution customers (each a “
-Child
-” and collectively “
-Children
-”).
-This Supplemental Privacy Policy for Children supplements Figma’s Privacy Policy to notify parents, guardians, schools, and/or school districts (each a “
-Responsible Parent
-”) of:
+This Supplemental Privacy Policy for Children governs Figma’s collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma’s educational institution customers (each a “Child” and collectively “Children”).
+This Supplemental Privacy Policy for Children supplements Figma’s Privacy Policy to notify parents, guardians, schools, and/or school districts (each a “Responsible Parent”) of:
 The types of personal information Figma may collect from Children;
 How Figma uses the personal information it collects from Children;
 Figma’s practices for disclosing that Child’s personal information; and
@@ -559,14 +535,12 @@ Figma may also automatically collect personal information regarding a Child’s 
 How Figma Uses Children’s Personal Information
 Figma only uses personal information collected from Children to provide the Services.
 In particular:
-Where artificial intelligence-enabled functionality (“
-AI services
-”) are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models.
+Where artificial intelligence-enabled functionality (“AI services”) are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models.
 Figma does not use Children’s personal information for marketing purposes, including to serve targeted or interest-based advertisements to Children or measure advertising effectiveness.
 Figma does not enable third-party advertising partners to set tracking technologies or otherwise collect Children's personal information through the Services.
 Figma’s Practices for Disclosing Children’s Personal Information
 Figma may disclose a Child’s personal information:
-To the general public., if link sharing or posting to Figma Community is turned on .
+To the general public, if link sharing or posting to Figma Community is turned on.
 Content can be made publicly available by a Child or others collaborating on it, and in such cases any information about a Child included in such content is also publicly available and can be indexed by search engines.
 A Child can check at any time whether particular content is public or private by viewing the content’s settings.
 In addition, in connection with a Child’s posting of content on Figma Community, Figma will publicly disclose the Child’s profile picture, name, user handle, and other online handle(s) (to the extent a Child has provided us with this information).

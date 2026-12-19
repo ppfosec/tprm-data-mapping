@@ -1,5 +1,85 @@
 [
   {
+    "id": "datadog-privacy-2026-12-19",
+    "vendor_id": "datadog",
+    "vendor_name": "Datadog",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-19",
+    "url": "https://www.datadoghq.com/legal/privacy/",
+    "hunks": [
+      {
+        "before": "Bring Your Own Cloud Log Management",
+        "after": "Bring Your Own Cloud for Logs"
+      }
+    ]
+  },
+  {
+    "id": "datadog-dpa-2026-12-19",
+    "vendor_id": "datadog",
+    "vendor_name": "Datadog",
+    "document": "dpa",
+    "document_label": "Data processing agreement",
+    "date": "2026-12-19",
+    "url": "https://www.datadoghq.com/legal/data-processing-addendum/",
+    "hunks": [
+      {
+        "before": "Bring Your Own Cloud Log Management",
+        "after": "Bring Your Own Cloud for Logs"
+      }
+    ]
+  },
+  {
+    "id": "datadog-subprocessors-2026-12-19",
+    "vendor_id": "datadog",
+    "vendor_name": "Datadog",
+    "document": "subprocessors",
+    "document_label": "Sub-processor list",
+    "date": "2026-12-19",
+    "url": "https://www.datadoghq.com/legal/subprocessors/",
+    "hunks": [
+      {
+        "before": "Bring Your Own Cloud Log Management",
+        "after": "Bring Your Own Cloud for Logs"
+      }
+    ]
+  },
+  {
+    "id": "figma-privacy-2026-12-19",
+    "vendor_id": "figma",
+    "vendor_name": "Figma",
+    "document": "privacy",
+    "document_label": "Privacy policy",
+    "date": "2026-12-19",
+    "url": "https://www.figma.com/legal/privacy/",
+    "hunks": [
+      {
+        "before": "Figma, Inc. and its affiliates’ (“",
+        "after": "Figma, Inc. and its affiliates’ (“Figma,” “we,” “us,” and “our”) goal is to make design accessible to all."
+      },
+      {
+        "before": "Figma",
+        "after": null
+      },
+      {
+        "before": ",” “",
+        "after": null
+      },
+      {
+        "before": ",” and “",
+        "after": null
+      },
+      {
+        "before": "our",
+        "after": null
+      },
+      {
+        "before": "”) goal is to make design accessible to all.",
+        "after": null
+      }
+    ]
+  },
+  {
     "id": "figma-dpa-2026-12-18",
     "vendor_id": "figma",
     "vendor_name": "Figma",
