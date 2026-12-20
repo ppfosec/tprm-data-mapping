@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:23:30+00:00",
+  "generated_at": "2026-12-20T09:31:45+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -180,13 +180,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 726,
-        "placeable": 725,
+        "total": 727,
+        "placeable": 726,
         "unplaceable": 1,
         "eea": 34,
-        "non_eea": 691,
+        "non_eea": 692,
         "countries": {
-          "United States": 583,
+          "United States": 584,
           "United Kingdom": 39,
           "Australia": 20,
           "Japan": 16,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Sydney, Australia",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Mumbai, India",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Sydney, Australia",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "691 of 725 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "692 of 726 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,7 +297,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 583 open roles"
+              "excerpt": "United States: 584 open roles"
             },
             {
               "kind": "stat",
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Sydney, Australia",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Mumbai, India",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Sydney, Australia",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -599,10 +599,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 352,
-            "revisions": 351,
+            "captures": 354,
+            "revisions": 353,
             "first": "2021-09-03",
-            "last": "2026-12-18"
+            "last": "2026-12-20"
           }
         },
         {
@@ -615,10 +615,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 165,
-            "revisions": 164,
+            "captures": 166,
+            "revisions": 165,
             "first": "2018-11-17",
-            "last": "2026-12-17"
+            "last": "2026-12-18"
           }
         },
         {
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 561,
+        "total": 560,
         "placeable": 2,
-        "unplaceable": 559,
+        "unplaceable": 558,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1427,7 +1427,7 @@
         "sensitivity_score": 20,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "score": {
         "total": 46,
@@ -1993,8 +1993,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 495,
-            "revisions": 494,
+            "captures": 497,
+            "revisions": 496,
             "first": "2024-01-18",
             "last": "2026-12-19"
           }
@@ -2243,7 +2243,7 @@
         "sensitivity_score": 30,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "score": {
         "total": 47,
@@ -2463,10 +2463,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 90,
-            "revisions": 89,
+            "captures": 91,
+            "revisions": 90,
             "first": "2020-11-27",
-            "last": "2026-12-06"
+            "last": "2026-12-18"
           }
         },
         {
@@ -3073,13 +3073,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 324,
-        "placeable": 324,
+        "total": 323,
+        "placeable": 323,
         "unplaceable": 0,
         "eea": 126,
-        "non_eea": 198,
+        "non_eea": 197,
         "countries": {
-          "United States": 103,
+          "United States": 102,
           "Spain": 42,
           "Canada": 26,
           "United Kingdom": 25,
