@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:31:45+00:00",
+  "generated_at": "2026-12-21T10:49:15+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -180,21 +180,21 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 727,
-        "placeable": 726,
+        "total": 724,
+        "placeable": 723,
         "unplaceable": 1,
-        "eea": 34,
-        "non_eea": 692,
+        "eea": 36,
+        "non_eea": 687,
         "countries": {
-          "United States": 584,
-          "United Kingdom": 39,
+          "United States": 581,
+          "United Kingdom": 37,
           "Australia": 20,
           "Japan": 16,
           "Germany": 15,
           "South Korea": 13,
           "Singapore": 12,
+          "Ireland": 10,
           "India": 8,
-          "Ireland": 8,
           "France": 8,
           "Switzerland": 4,
           "Italy": 2,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Mumbai, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Sydney, Australia",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Mumbai, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "692 of 726 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "687 of 723 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,11 +297,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 584 open roles"
+              "excerpt": "United States: 581 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 39 open roles"
+              "excerpt": "United Kingdom: 37 open roles"
             },
             {
               "kind": "stat",
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Sydney, Australia",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -640,14 +640,14 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 560,
-        "placeable": 2,
-        "unplaceable": 558,
+        "total": 562,
+        "placeable": 3,
+        "unplaceable": 559,
         "eea": 0,
-        "non_eea": 2,
+        "non_eea": 3,
         "countries": {
-          "Mexico": 1,
-          "Singapore": 1
+          "Singapore": 2,
+          "Mexico": 1
         },
         "scanned": 26,
         "signals": [
@@ -1113,16 +1113,16 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 392,
-        "placeable": 392,
+        "total": 395,
+        "placeable": 395,
         "unplaceable": 0,
-        "eea": 70,
-        "non_eea": 322,
+        "eea": 69,
+        "non_eea": 326,
         "countries": {
           "United States": 202,
-          "Japan": 37,
+          "Japan": 41,
           "France": 28,
-          "Ireland": 24,
+          "Ireland": 23,
           "United Kingdom": 23,
           "Netherlands": 18,
           "Singapore": 18,
@@ -1588,17 +1588,17 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 741,
-        "placeable": 665,
+        "total": 735,
+        "placeable": 659,
         "unplaceable": 76,
         "eea": 113,
-        "non_eea": 552,
+        "non_eea": 546,
         "countries": {
-          "United States": 320,
+          "United States": 317,
           "Ireland": 79,
-          "Canada": 62,
+          "Canada": 60,
           "Singapore": 55,
-          "India": 47,
+          "India": 46,
           "United Kingdom": 44,
           "Mexico": 27,
           "Japan": 13,
@@ -1993,8 +1993,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 497,
-            "revisions": 496,
+            "captures": 499,
+            "revisions": 498,
             "first": "2024-01-18",
             "last": "2026-12-19"
           }
@@ -2486,18 +2486,18 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 228,
-        "placeable": 220,
+        "total": 229,
+        "placeable": 221,
         "unplaceable": 8,
-        "eea": 45,
+        "eea": 46,
         "non_eea": 175,
         "countries": {
           "United States": 94,
-          "United Kingdom": 37,
+          "United Kingdom": 38,
           "Canada": 32,
           "India": 15,
           "Poland": 14,
-          "Netherlands": 11,
+          "Netherlands": 12,
           "Singapore": 10,
           "Spain": 9,
           "Australia": 9,
@@ -2505,7 +2505,7 @@
           "Brazil": 8,
           "Germany": 8,
           "Ireland": 7,
-          "Japan": 6,
+          "Japan": 5,
           "South Korea": 5,
           "Israel": 5,
           "Mexico": 2,
@@ -3073,11 +3073,11 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 323,
-        "placeable": 323,
+        "total": 322,
+        "placeable": 322,
         "unplaceable": 0,
         "eea": 126,
-        "non_eea": 197,
+        "non_eea": 196,
         "countries": {
           "United States": 102,
           "Spain": 42,
@@ -3087,11 +3087,11 @@
           "Portugal": 21,
           "Poland": 15,
           "Ireland": 14,
-          "India": 10,
+          "India": 9,
           "Germany": 8,
-          "Switzerland": 8,
           "Romania": 8,
           "Norway": 8,
+          "Switzerland": 8,
           "Japan": 7,
           "Australia": 6,
           "Singapore": 5,
@@ -3148,7 +3148,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 7,
+            "count": 8,
             "examples": [
               {
                 "title": "Consulting Architect - Observability",
@@ -3194,15 +3194,8 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 7,
+            "count": 6,
             "examples": [
-              {
-                "title": "Associate, Marketing Operations",
-                "location": "Bangalore, India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432",
-                "matched": "Salesforce",
-                "excerpt": "ation. Advanced Marketo experience, including program and campaign architecture, scoring, lead lifecycle, and Salesforce sync. Demonstrated experience delivering marketing automation projects using Zapier, Workfront Fusion, or sim"
-              },
               {
                 "title": "Consulting Architect - Search",
                 "location": "United States",
@@ -3216,6 +3209,13 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8372380&gh_jid=8372380",
                 "matched": "Snowflake",
                 "excerpt": "peline orchestration (Airflow or similar), transformation frameworks (dbt or similar), cloud data warehouses (Snowflake, BigQuery, or similar), and BI tools (Looker, Tableau, or similar) Experience with product and web analytics"
+              },
+              {
+                "title": "Manager, Salesforce Revenue Cloud",
+                "location": "India",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
+                "matched": "Salesforce",
+                "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
             ]
           },
@@ -3246,6 +3246,22 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
                 "matched": "security clearance",
                 "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
+              }
+            ]
+          },
+          {
+            "key": "gov_enclave",
+            "label": "Government enclave",
+            "severity": "low",
+            "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
+            "count": 1,
+            "examples": [
+              {
+                "title": "Principal Software Developer (Java) - Security - Elasticsearch",
+                "location": "Canada",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
+                "matched": "FedRAMP",
+                "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
               }
             ]
           }
@@ -3478,13 +3494,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 82,
-        "placeable": 78,
+        "total": 81,
+        "placeable": 77,
         "unplaceable": 4,
         "eea": 6,
-        "non_eea": 72,
+        "non_eea": 71,
         "countries": {
-          "United States": 62,
+          "United States": 61,
           "United Kingdom": 11,
           "Germany": 6,
           "Australia": 3,
@@ -3507,18 +3523,18 @@
                 "excerpt": "ot causes and improving the customer experience through engineering. This role includes evening, weekend, and on-call work on a rota. For candidates based in Sydney, the role requires a hybrid schedule, three days per week in o"
               },
               {
+                "title": "Security Engineer, IAM",
+                "location": "Hybrid - San Francisco, New York City",
+                "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004",
+                "matched": "on-call",
+                "excerpt": "M (employee identity, SaaS access, devices) and production IAM (service accounts, infrastructure permissions, on-call access) into one identity plane, and enforce least-privilege access across cloud, SaaS, and production infras"
+              },
+              {
                 "title": "Security Software Engineer, Detection & Response",
                 "location": "Remote - United States",
                 "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
                 "matched": "on-call",
                 "excerpt": "solation, and credential revocation, and help evolve Vector, Vercel's AI-powered triage system Participate in on-call and incident response, and turn what you learn into better detections, tooling, and preventative controls Wha"
-              },
-              {
-                "title": "Security Software Engineer, IAM",
-                "location": "Hybrid - San Francisco, New York City",
-                "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004",
-                "matched": "on-call",
-                "excerpt": "M (employee identity, SaaS access, devices) and production IAM (service accounts, infrastructure permissions, on-call access) into one identity plane, and enforce least-privilege access across cloud, SaaS, and production infras"
               }
             ]
           },
@@ -3608,11 +3624,11 @@
             },
             {
               "kind": "job",
-              "title": "Security Software Engineer, Detection & Response",
-              "location": "Remote - United States",
-              "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+              "title": "Security Engineer, IAM",
+              "location": "Hybrid - San Francisco, New York City",
+              "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004",
               "matched": "on-call",
-              "excerpt": "solation, and credential revocation, and help evolve Vector, Vercel's AI-powered triage system Participate in on-call and incident response, and turn what you learn into better detections, tooling, and preventative controls Wha"
+              "excerpt": "M (employee identity, SaaS access, devices) and production IAM (service accounts, infrastructure permissions, on-call access) into one identity plane, and enforce least-privilege access across cloud, SaaS, and production infras"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
