@@ -612,8 +612,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 194,
-            "revisions": 193,
+            "captures": 193,
+            "revisions": 192,
             "first": "2024-09-26",
             "last": "2026-12-17"
           }
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "687 of 723 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "693 of 731 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,11 +649,11 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 581 open roles"
+              "excerpt": "United States: 591 open roles"
             },
             {
               "kind": "stat",
-              "excerpt": "United Kingdom: 37 open roles"
+              "excerpt": "United Kingdom: 33 open roles"
             },
             {
               "kind": "stat",
@@ -783,20 +783,20 @@
       },
       "jobs": {
         "ok": true,
-        "total": 724,
-        "placeable": 723,
+        "total": 732,
+        "placeable": 731,
         "unplaceable": 1,
-        "eea": 36,
-        "non_eea": 687,
+        "eea": 38,
+        "non_eea": 693,
         "countries": {
-          "United States": 581,
-          "United Kingdom": 37,
+          "United States": 591,
+          "United Kingdom": 33,
           "Australia": 20,
           "Japan": 16,
           "Germany": 15,
           "South Korea": 13,
           "Singapore": 12,
-          "Ireland": 10,
+          "Ireland": 12,
           "India": 8,
           "France": 8,
           "Switzerland": 4,
@@ -1190,9 +1190,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 562,
+        "total": 557,
         "placeable": 3,
-        "unplaceable": 559,
+        "unplaceable": 554,
         "eea": 0,
         "non_eea": 3,
         "countries": {
@@ -1201,6 +1201,36 @@
         },
         "scanned": 26,
         "signals": [
+          {
+            "key": "oncall",
+            "label": "On-call access",
+            "severity": "high",
+            "why": "Out-of-hours production access, granted broadly and audited thinly.",
+            "count": 7,
+            "examples": [
+              {
+                "title": "AI Security Research & Red Team Engineer",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+                "matched": "on-call",
+                "excerpt": "ring partner\" for SIRT. By conducting unannounced exercises, you help them refine their playbooks, test their on-call rotations, and ensure their forensic tooling is effective under pressure. Threat Detection &amp; Threat Engin"
+              },
+              {
+                "title": "Data Center Operations Engineer",
+                "location": "In-Office",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
+                "matched": "On-Call",
+                "excerpt": "om the command line, inspect and clean optics, check light levels, and test fiber with a light meter or OTDR. On-Call and Incidents Take part in an on-call rotation and respond on site to incidents affecting hardware at your da"
+              },
+              {
+                "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
+                "location": "Hybrid",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
+                "matched": "on-call",
+                "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
+              }
+            ]
+          },
           {
             "key": "travel",
             "label": "Travel expected",
@@ -1228,36 +1258,6 @@
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/8227832?gh_jid=8227832",
                 "matched": "Travel up to 25%",
                 "excerpt": "s and fulfil ad-hoc reporting requests Research new and innovative power efficiency technologies and programs Travel up to 25% to perform infrastructure audits, validate data center construction work and buildouts, and participate in co"
-              }
-            ]
-          },
-          {
-            "key": "oncall",
-            "label": "On-call access",
-            "severity": "high",
-            "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 6,
-            "examples": [
-              {
-                "title": "AI Security Research & Red Team Engineer",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
-                "matched": "on-call",
-                "excerpt": "ring partner\" for SIRT. By conducting unannounced exercises, you help them refine their playbooks, test their on-call rotations, and ensure their forensic tooling is effective under pressure. Threat Detection &amp; Threat Engin"
-              },
-              {
-                "title": "Data Center Operations Engineer",
-                "location": "In-Office",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/8369401?gh_jid=8369401",
-                "matched": "On-Call",
-                "excerpt": "om the command line, inspect and clean optics, check light levels, and test fiber with a light meter or OTDR. On-Call and Incidents Take part in an on-call rotation and respond on site to incidents affecting hardware at your da"
-              },
-              {
-                "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
-                "location": "Hybrid",
-                "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
-                "matched": "on-call",
-                "excerpt": "Evaluate technologies and contribute to the next generation of Cloudflare’s data platform. Participate in an on-call rotation for the production systems owned by your team. What We’re Looking For At least three years of profes"
               }
             ]
           },
@@ -1328,7 +1328,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 2,
+            "count": 4,
             "examples": [
               {
                 "title": "GTM Data Specialist, Consumption & Revenue Operations",
@@ -1343,6 +1343,13 @@
                 "url": "https://boards.greenhouse.io/cloudflare/jobs/8354678?gh_jid=8354678",
                 "matched": "Zendesk",
                 "excerpt": "ject-matter expert for employee inquiries: Provide timely, high-quality support to employee inquiries through Zendesk. Act as a trusted liaison between employees and People/Payroll teams, resolving issues efficiently with empat"
+              },
+              {
+                "title": "IT Operations Specialist II",
+                "location": "In-Office",
+                "url": "https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074",
+                "matched": "Zendesk",
+                "excerpt": "ience managing tickets, queues, and workflows in corporate ITSM platforms (such as Jira Service Management or Zendesk). Practical experience supporting conference room AV systems (such as Google Meet Hardware or Zoom Rooms) and"
               }
             ]
           }
@@ -1717,25 +1724,25 @@
       },
       "jobs": {
         "ok": true,
-        "total": 395,
-        "placeable": 395,
+        "total": 396,
+        "placeable": 396,
         "unplaceable": 0,
-        "eea": 69,
-        "non_eea": 326,
+        "eea": 71,
+        "non_eea": 325,
         "countries": {
-          "United States": 202,
+          "United States": 199,
           "Japan": 41,
           "France": 28,
           "Ireland": 23,
           "United Kingdom": 23,
-          "Netherlands": 18,
+          "Netherlands": 20,
           "Singapore": 18,
           "Australia": 11,
           "South Korea": 10,
+          "Mexico": 8,
           "Germany": 7,
           "India": 6,
           "Spain": 6,
-          "Mexico": 6,
           "Israel": 4,
           "United Arab Emirates": 4,
           "Saudi Arabia": 3,
@@ -2153,23 +2160,23 @@
       },
       "jobs": {
         "ok": true,
-        "total": 735,
+        "total": 731,
         "placeable": 659,
-        "unplaceable": 76,
+        "unplaceable": 72,
         "eea": 113,
         "non_eea": 546,
         "countries": {
-          "United States": 317,
-          "Ireland": 79,
+          "United States": 318,
+          "Ireland": 78,
           "Canada": 60,
-          "Singapore": 55,
+          "Singapore": 57,
           "India": 46,
           "United Kingdom": 44,
           "Mexico": 27,
-          "Japan": 13,
+          "Japan": 12,
           "Germany": 11,
-          "Australia": 11,
-          "Spain": 9,
+          "Spain": 10,
+          "Australia": 9,
           "France": 6,
           "Taiwan": 4,
           "Romania": 4,
@@ -2438,8 +2445,8 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 499,
-            "revisions": 498,
+            "captures": 500,
+            "revisions": 499,
             "first": "2024-01-18",
             "last": "2026-12-19"
           }
@@ -2873,7 +2880,7 @@
       "category": "DevOps platform",
       "public_evidence_only": true,
       "surface": {
-        "grade": "49",
+        "grade": "48",
         "posture": "public evidence index",
         "confidence": "bounded",
         "summary": "3 public documents · 4 open reconciliations"
@@ -2936,11 +2943,11 @@
           "evidence": [
             {
               "kind": "job",
-              "title": "Director, Ecosystem Operations",
+              "title": "Regional Sales Director, National Security Group",
               "location": "Remote, United States",
-              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002",
+              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8858174002",
               "matched": "Salesforce",
-              "excerpt": "as they launch. Be the business owner of the partner technology stack, including the partner portal and PRM, Salesforce partner objects, the marketplace platform, and the integrations to CPQ, billing, and finance systems. Partner"
+              "excerpt": "terprise technology sales. A process- and data-driven approach to sales operations, including advanced use of Salesforce and other customer relationship management (CRM) and marketing automation tools. Experience selling or leadin"
             }
           ],
           "question": "Is Salesforce a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
@@ -3073,25 +3080,25 @@
       },
       "jobs": {
         "ok": true,
-        "total": 229,
-        "placeable": 221,
+        "total": 230,
+        "placeable": 222,
         "unplaceable": 8,
-        "eea": 46,
-        "non_eea": 175,
+        "eea": 50,
+        "non_eea": 172,
         "countries": {
-          "United States": 94,
-          "United Kingdom": 38,
-          "Canada": 32,
-          "India": 15,
-          "Poland": 14,
+          "United States": 91,
+          "United Kingdom": 37,
+          "Canada": 30,
+          "Poland": 17,
+          "India": 17,
           "Netherlands": 12,
           "Singapore": 10,
           "Spain": 9,
           "Australia": 9,
+          "Ireland": 8,
           "France": 8,
           "Brazil": 8,
           "Germany": 8,
-          "Ireland": 7,
           "Japan": 5,
           "South Korea": 5,
           "Israel": 5,
@@ -3108,7 +3115,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 13,
+            "count": 11,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -3270,18 +3277,18 @@
                 "excerpt": "ication, clustering, and survival analysis Deep, hands-on understanding of SQL in cloud data warehouses (like Snowflake SQL), including working with product usage and event data, and in business intelligence tools (Looker, Tablea"
               },
               {
-                "title": "Director, Ecosystem Operations",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002",
-                "matched": "Salesforce",
-                "excerpt": "as they launch. Be the business owner of the partner technology stack, including the partner portal and PRM, Salesforce partner objects, the marketplace platform, and the integrations to CPQ, billing, and finance systems. Partner"
-              },
-              {
                 "title": "Manager, Solutions Architects LATAM ",
                 "location": "Remote, Brazil",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002",
                 "matched": "segment",
                 "excerpt": "AM Team: 1 to 3 Managers, or a larger group of SAs across Latin America The role Leads Managers or a large SA segment across Latin America. Owns regional standards for technical win rate, forecast quality, adoption, expansion i"
+              },
+              {
+                "title": "Regional Sales Director, National Security Group",
+                "location": "Remote, United States",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8858174002",
+                "matched": "Salesforce",
+                "excerpt": "terprise technology sales. A process- and data-driven approach to sales operations, including advanced use of Salesforce and other customer relationship management (CRM) and marketing automation tools. Experience selling or leadin"
               }
             ]
           },
@@ -3572,40 +3579,40 @@
       },
       "jobs": {
         "ok": true,
-        "total": 322,
-        "placeable": 322,
+        "total": 329,
+        "placeable": 329,
         "unplaceable": 0,
-        "eea": 126,
-        "non_eea": 196,
+        "eea": 130,
+        "non_eea": 199,
         "countries": {
           "United States": 102,
           "Spain": 42,
-          "Canada": 26,
+          "Canada": 27,
           "United Kingdom": 25,
           "Greece": 23,
           "Portugal": 21,
-          "Poland": 15,
+          "Poland": 16,
           "Ireland": 14,
           "India": 9,
-          "Germany": 8,
+          "Germany": 9,
+          "Switzerland": 9,
           "Romania": 8,
           "Norway": 8,
-          "Switzerland": 8,
-          "Japan": 7,
           "Australia": 6,
+          "Japan": 6,
           "Singapore": 5,
-          "Netherlands": 5,
           "Costa Rica": 5,
           "Hungary": 5,
+          "Netherlands": 4,
           "Mexico": 4,
           "Israel": 4,
-          "Belgium": 3,
+          "Brazil": 4,
           "Italy": 3,
           "Sweden": 3,
-          "Brazil": 3,
           "France": 2,
           "South Korea": 2,
           "Indonesia": 2,
+          "Belgium": 2,
           "Austria": 1,
           "Denmark": 1,
           "South Africa": 1
@@ -3711,8 +3718,8 @@
               },
               {
                 "title": "Manager, Salesforce Revenue Cloud",
-                "location": "India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
+                "location": "United States",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
                 "matched": "Salesforce",
                 "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
