@@ -1,5 +1,40 @@
 [
   {
+    "id": "gitlab-subprocessors-2026-12-23",
+    "vendor_id": "gitlab",
+    "vendor_name": "GitLab",
+    "document": "subprocessors",
+    "document_label": "Sub-processor list",
+    "date": "2026-12-23",
+    "url": "https://about.gitlab.com/privacy/subprocessors/",
+    "hunks": [
+      {
+        "before": null,
+        "after": "ZEAL Corporation"
+      },
+      {
+        "before": null,
+        "after": "Japan"
+      },
+      {
+        "before": null,
+        "after": "Professional Services"
+      },
+      {
+        "before": null,
+        "after": "Shelbourne Technology Solutions Inc."
+      },
+      {
+        "before": null,
+        "after": "United States and Canada"
+      },
+      {
+        "before": null,
+        "after": "Professional Services"
+      }
+    ]
+  },
+  {
     "id": "datadog-privacy-2026-12-19",
     "vendor_id": "datadog",
     "vendor_name": "Datadog",

@@ -1,5 +1,5 @@
 # source: https://about.gitlab.com/privacy/subprocessors/
-# collected: 2026-12-22
+# collected: 2026-12-23
 
 GitLab Legal
 Sub-processors of GitLab
@@ -237,6 +237,12 @@ Japan
 Professional Services
 Integra Technologies FZE
 United Arab Emirates, Saudi Arabia, and India
+Professional Services
+ZEAL Corporation
+Japan
+Professional Services
+Shelbourne Technology Solutions Inc.
+United States and Canada
 Professional Services
 Complete this form to be notified of changes to our sub-processors.
 All fields required

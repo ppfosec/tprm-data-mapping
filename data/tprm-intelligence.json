@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "693 of 731 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "698 of 736 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,7 +649,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 591 open roles"
+              "excerpt": "United States: 597 open roles"
             },
             {
               "kind": "stat",
@@ -657,7 +657,7 @@
             },
             {
               "kind": "stat",
-              "excerpt": "Australia: 20 open roles"
+              "excerpt": "Australia: 19 open roles"
             },
             {
               "kind": "stat",
@@ -680,18 +680,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Sydney, Australia",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Mumbai, India",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Sydney, Australia",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -783,15 +783,15 @@
       },
       "jobs": {
         "ok": true,
-        "total": 732,
-        "placeable": 731,
+        "total": 737,
+        "placeable": 736,
         "unplaceable": 1,
         "eea": 38,
-        "non_eea": 693,
+        "non_eea": 698,
         "countries": {
-          "United States": 591,
+          "United States": 597,
           "United Kingdom": 33,
-          "Australia": 20,
+          "Australia": 19,
           "Japan": 16,
           "Germany": 15,
           "South Korea": 13,
@@ -815,17 +815,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Sydney, Australia",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Mumbai, India",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Sydney, Australia",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -1190,14 +1190,14 @@
       },
       "jobs": {
         "ok": true,
-        "total": 557,
-        "placeable": 3,
-        "unplaceable": 554,
+        "total": 549,
+        "placeable": 2,
+        "unplaceable": 547,
         "eea": 0,
-        "non_eea": 3,
+        "non_eea": 2,
         "countries": {
-          "Singapore": 2,
-          "Mexico": 1
+          "Mexico": 1,
+          "Singapore": 1
         },
         "scanned": 26,
         "signals": [
@@ -1328,7 +1328,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 4,
+            "count": 3,
             "examples": [
               {
                 "title": "GTM Data Specialist, Consumption & Revenue Operations",
@@ -1517,7 +1517,7 @@
         "grade": "46",
         "posture": "public evidence index",
         "confidence": "bounded",
-        "summary": "3 public documents · 5 open reconciliations"
+        "summary": "3 public documents · 4 open reconciliations"
       },
       "documents": [
         {
@@ -1605,24 +1605,6 @@
             }
           ],
           "question": "Is Google Vertex AI a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
-        },
-        {
-          "rule": "subprocessor_gap",
-          "severity": "medium",
-          "headline": "Snowflake appears in hiring, not in the published documents",
-          "detail": "Engineering job descriptions name Snowflake, but it does not appear anywhere in the legal documents collected including the sub-processor list at https://www.datadoghq.com/legal/subprocessors/.",
-          "claim": null,
-          "evidence": [
-            {
-              "kind": "job",
-              "title": "FP&A Analyst, Cloud Finance",
-              "location": "New York, New York, USA",
-              "url": "https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437",
-              "matched": "Snowflake",
-              "excerpt": "e close process. Become proficient with financial planning, cost monitoring, and BI tools, including Pigment, Snowflake, Metabase, and Datadog's own Cloud Cost Management (CCM) product. Who You Are: 2+ years of professional exper"
-            }
-          ],
-          "question": "Is Snowflake a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
         },
         {
           "rule": "access_vs_rotation",
@@ -1724,18 +1706,18 @@
       },
       "jobs": {
         "ok": true,
-        "total": 396,
-        "placeable": 396,
+        "total": 387,
+        "placeable": 387,
         "unplaceable": 0,
-        "eea": 71,
-        "non_eea": 325,
+        "eea": 66,
+        "non_eea": 321,
         "countries": {
-          "United States": 199,
+          "United States": 194,
           "Japan": 41,
-          "France": 28,
-          "Ireland": 23,
+          "France": 27,
           "United Kingdom": 23,
-          "Netherlands": 20,
+          "Ireland": 20,
+          "Netherlands": 18,
           "Singapore": 18,
           "Australia": 11,
           "South Korea": 10,
@@ -1743,20 +1725,20 @@
           "Germany": 7,
           "India": 6,
           "Spain": 6,
-          "Israel": 4,
           "United Arab Emirates": 4,
+          "Colombia": 4,
+          "Israel": 3,
           "Saudi Arabia": 3,
           "Brazil": 3,
-          "Colombia": 3,
-          "Italy": 3,
+          "Italy": 2,
           "Thailand": 2,
+          "Canada": 2,
           "Denmark": 2,
           "Sweden": 2,
+          "Chile": 2,
           "Poland": 2,
           "Indonesia": 2,
           "Portugal": 1,
-          "Canada": 1,
-          "Chile": 1,
           "Austria": 1
         },
         "scanned": 26,
@@ -1766,7 +1748,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 3,
+            "count": 4,
             "examples": [
               {
                 "title": "Manager, Corporate Security",
@@ -1844,15 +1826,8 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 4,
+            "count": 3,
             "examples": [
-              {
-                "title": "FP&A Analyst, Cloud Finance",
-                "location": "New York, New York, USA",
-                "url": "https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437",
-                "matched": "Snowflake",
-                "excerpt": "e close process. Become proficient with financial planning, cost monitoring, and BI tools, including Pigment, Snowflake, Metabase, and Datadog's own Cloud Cost Management (CCM) product. Who You Are: 2+ years of professional exper"
-              },
               {
                 "title": "Legal Operations Analyst",
                 "location": "New York, New York, USA",
@@ -1866,6 +1841,13 @@
                 "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250",
                 "matched": "segment",
                 "excerpt": "o Datadog’s Head of Partner Solutions APAC and Japan, and is aligned to our Channels &amp; Alliances business segment. The Partner SA is responsible for supporting a variety of technical initiatives and activities for our partn"
+              },
+              {
+                "title": "Program Manager - Technical Solutions Enablement",
+                "location": "New York, New York, USA",
+                "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
+                "matched": "Salesforce",
+                "excerpt": "to shape decisions, tell a story, and make the case for where to invest. Comfortable pulling and interpreting Salesforce and LMS data to track program performance. Strong presentation skills — builds well-structured, visually clea"
               }
             ]
           },
@@ -2160,16 +2142,16 @@
       },
       "jobs": {
         "ok": true,
-        "total": 731,
-        "placeable": 659,
-        "unplaceable": 72,
-        "eea": 113,
-        "non_eea": 546,
+        "total": 727,
+        "placeable": 656,
+        "unplaceable": 71,
+        "eea": 114,
+        "non_eea": 542,
         "countries": {
-          "United States": 318,
-          "Ireland": 78,
-          "Canada": 60,
-          "Singapore": 57,
+          "United States": 316,
+          "Ireland": 79,
+          "Canada": 59,
+          "Singapore": 58,
           "India": 46,
           "United Kingdom": 44,
           "Mexico": 27,
@@ -2183,7 +2165,6 @@
           "New Zealand": 3,
           "Luxembourg": 3,
           "Sweden": 2,
-          "Brazil": 2,
           "Malaysia": 2,
           "Italy": 1,
           "Netherlands": 1
@@ -2906,9 +2887,9 @@
           "kind": "subprocessors",
           "url": "https://about.gitlab.com/privacy/subprocessors/",
           "path": "data/snapshots/gitlab/subprocessors.txt",
-          "lines": 239,
-          "chars": 5482,
-          "sha256": "d452cb85288704aa",
+          "lines": 245,
+          "chars": 5611,
+          "sha256": "9e7264ea12c9c5a3",
           "note": null,
           "archive": {
             "ok": true,
@@ -3076,32 +3057,32 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": false
+        "source_documents_changed": true
       },
       "jobs": {
         "ok": true,
-        "total": 230,
-        "placeable": 222,
+        "total": 232,
+        "placeable": 224,
         "unplaceable": 8,
-        "eea": 50,
+        "eea": 52,
         "non_eea": 172,
         "countries": {
           "United States": 91,
-          "United Kingdom": 37,
-          "Canada": 30,
-          "Poland": 17,
-          "India": 17,
+          "United Kingdom": 41,
+          "Canada": 29,
+          "Poland": 19,
+          "India": 18,
           "Netherlands": 12,
           "Singapore": 10,
           "Spain": 9,
           "Australia": 9,
           "Ireland": 8,
           "France": 8,
-          "Brazil": 8,
           "Germany": 8,
+          "Israel": 7,
+          "Brazil": 6,
           "Japan": 5,
           "South Korea": 5,
-          "Israel": 5,
           "Mexico": 2,
           "Sweden": 2,
           "Austria": 1,
@@ -3145,7 +3126,7 @@
             "label": "On-call access",
             "severity": "high",
             "why": "Out-of-hours production access, granted broadly and audited thinly.",
-            "count": 7,
+            "count": 6,
             "examples": [
               {
                 "title": "Backend Engineer, Trusted Agentic Development",
@@ -3214,7 +3195,7 @@
             "label": "Round-the-clock coverage",
             "severity": "medium",
             "why": "Continuous coverage from one time zone is rare; assume more than one.",
-            "count": 2,
+            "count": 1,
             "examples": [
               {
                 "title": "Engineering Manager, Architecture Engineering: Async",
@@ -3222,13 +3203,6 @@
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002",
                 "matched": "24/7",
                 "excerpt": "defining service-level indicators, setting up burn-rate alerting, and planning capacity. Experience running a 24/7 on-call rotation and coordinating high-severity incidents. A track record of balancing operational work and i"
-              },
-              {
-                "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
-                "matched": "24/7",
-                "excerpt": "four longer working days. Shifts run either Sunday through Wednesday or Wednesday through Saturday to provide 24/7/365 security coverage. This role also supports our FedRAMP environment and requires U.S. citizenship and resi"
               }
             ]
           },
@@ -3248,7 +3222,7 @@
               },
               {
                 "title": "Counsel, Senior Compliance Specialist ",
-                "location": "Remote, Netherlands",
+                "location": "Remote, Netherlands; Remote, United Kingdom",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
@@ -3293,22 +3267,6 @@
             ]
           },
           {
-            "key": "nationality",
-            "label": "Nationality restriction",
-            "severity": "low",
-            "why": "Some roles are nationality-gated, which means the rest are deliberately not.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
-                "matched": "U.S. citizen",
-                "excerpt": "Saturday to provide 24/7/365 security coverage. This role also supports our FedRAMP environment and requires U.S. citizenship and residency within the United States. Your primary focus will be detecting and responding to security i"
-              }
-            ]
-          },
-          {
             "key": "sovereignty_work",
             "label": "Sovereignty workstream",
             "severity": "low",
@@ -3327,6 +3285,41 @@
         ]
       },
       "drift": [
+        {
+          "id": "gitlab-subprocessors-2026-12-23",
+          "vendor_id": "gitlab",
+          "vendor_name": "GitLab",
+          "document": "subprocessors",
+          "document_label": "Sub-processor list",
+          "date": "2026-12-23",
+          "url": "https://about.gitlab.com/privacy/subprocessors/",
+          "hunks": [
+            {
+              "before": null,
+              "after": "ZEAL Corporation"
+            },
+            {
+              "before": null,
+              "after": "Japan"
+            },
+            {
+              "before": null,
+              "after": "Professional Services"
+            },
+            {
+              "before": null,
+              "after": "Shelbourne Technology Solutions Inc."
+            },
+            {
+              "before": null,
+              "after": "United States and Canada"
+            },
+            {
+              "before": null,
+              "after": "Professional Services"
+            }
+          ]
+        },
         {
           "id": "gitlab-subprocessors-2026-11-19",
           "vendor_id": "gitlab",
@@ -3469,25 +3462,6 @@
               "after": "GitLab.com, Dedicated, and Self-Managed"
             }
           ]
-        },
-        {
-          "id": "gitlab-privacy-2026-08-14",
-          "vendor_id": "gitlab",
-          "vendor_name": "GitLab",
-          "document": "privacy",
-          "document_label": "Privacy policy",
-          "date": "2026-08-14",
-          "url": "https://about.gitlab.com/privacy/",
-          "hunks": [
-            {
-              "before": "[email protected]",
-              "after": "dpo@gitlab.com"
-            },
-            {
-              "before": "[email protected]",
-              "after": "DPO@gitlab.com"
-            }
-          ]
         }
       ]
     },
@@ -3579,41 +3553,40 @@
       },
       "jobs": {
         "ok": true,
-        "total": 329,
-        "placeable": 329,
+        "total": 318,
+        "placeable": 318,
         "unplaceable": 0,
-        "eea": 130,
-        "non_eea": 199,
+        "eea": 126,
+        "non_eea": 192,
         "countries": {
-          "United States": 102,
-          "Spain": 42,
-          "Canada": 27,
+          "United States": 99,
+          "Spain": 41,
+          "Canada": 26,
           "United Kingdom": 25,
           "Greece": 23,
           "Portugal": 21,
-          "Poland": 16,
-          "Ireland": 14,
+          "Poland": 15,
+          "Ireland": 13,
           "India": 9,
           "Germany": 9,
           "Switzerland": 9,
-          "Romania": 8,
           "Norway": 8,
-          "Australia": 6,
+          "Romania": 8,
           "Japan": 6,
           "Singapore": 5,
           "Costa Rica": 5,
           "Hungary": 5,
+          "Australia": 4,
           "Netherlands": 4,
           "Mexico": 4,
-          "Israel": 4,
           "Brazil": 4,
           "Italy": 3,
           "Sweden": 3,
+          "Israel": 3,
           "France": 2,
           "South Korea": 2,
           "Indonesia": 2,
           "Belgium": 2,
-          "Austria": 1,
           "Denmark": 1,
           "South Africa": 1
         },
@@ -3752,22 +3725,6 @@
                 "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319",
                 "matched": "security clearance",
                 "excerpt": "r success from your first engagement. Given the organisations you will work with, this role requires a French security clearance. If you don't already hold one, you must be eligible to be cleared. What will you be doing: We are looking fo"
-              }
-            ]
-          },
-          {
-            "key": "gov_enclave",
-            "label": "Government enclave",
-            "severity": "low",
-            "why": "A separate sovereign estate exists, which confirms the commercial one is not it.",
-            "count": 1,
-            "examples": [
-              {
-                "title": "Principal Software Developer (Java) - Security - Elasticsearch",
-                "location": "Canada",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
-                "matched": "FedRAMP",
-                "excerpt": "to quantum-resistant cryptographic algorithms. Hands-on experience mapping engine-level technical controls to FedRAMP (Moderate/High), FIPS 140, and SOC 2 requirements. Experience working on the internals of a data store or sea"
               }
             ]
           }
