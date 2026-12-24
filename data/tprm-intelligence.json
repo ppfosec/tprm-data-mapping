@@ -612,8 +612,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 193,
-            "revisions": 192,
+            "captures": 194,
+            "revisions": 193,
             "first": "2024-09-26",
             "last": "2026-12-17"
           }
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "698 of 736 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "697 of 735 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,7 +649,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 597 open roles"
+              "excerpt": "United States: 596 open roles"
             },
             {
               "kind": "stat",
@@ -783,13 +783,13 @@
       },
       "jobs": {
         "ok": true,
-        "total": 737,
-        "placeable": 736,
+        "total": 736,
+        "placeable": 735,
         "unplaceable": 1,
         "eea": 38,
-        "non_eea": 698,
+        "non_eea": 697,
         "countries": {
-          "United States": 597,
+          "United States": 596,
           "United Kingdom": 33,
           "Australia": 19,
           "Japan": 16,
@@ -1190,9 +1190,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 549,
+        "total": 544,
         "placeable": 2,
-        "unplaceable": 547,
+        "unplaceable": 542,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1706,19 +1706,19 @@
       },
       "jobs": {
         "ok": true,
-        "total": 387,
-        "placeable": 387,
+        "total": 379,
+        "placeable": 379,
         "unplaceable": 0,
-        "eea": 66,
-        "non_eea": 321,
+        "eea": 64,
+        "non_eea": 315,
         "countries": {
-          "United States": 194,
+          "United States": 191,
           "Japan": 41,
           "France": 27,
-          "United Kingdom": 23,
-          "Ireland": 20,
-          "Netherlands": 18,
+          "United Kingdom": 22,
+          "Ireland": 18,
           "Singapore": 18,
+          "Netherlands": 17,
           "Australia": 11,
           "South Korea": 10,
           "Mexico": 8,
@@ -1726,19 +1726,19 @@
           "India": 6,
           "Spain": 6,
           "United Arab Emirates": 4,
-          "Colombia": 4,
-          "Israel": 3,
           "Saudi Arabia": 3,
-          "Brazil": 3,
+          "Colombia": 3,
+          "Israel": 2,
           "Italy": 2,
           "Thailand": 2,
           "Canada": 2,
           "Denmark": 2,
           "Sweden": 2,
-          "Chile": 2,
+          "Brazil": 2,
           "Poland": 2,
           "Indonesia": 2,
           "Portugal": 1,
+          "Chile": 1,
           "Austria": 1
         },
         "scanned": 26,
@@ -2142,24 +2142,24 @@
       },
       "jobs": {
         "ok": true,
-        "total": 727,
-        "placeable": 656,
+        "total": 725,
+        "placeable": 654,
         "unplaceable": 71,
         "eea": 114,
-        "non_eea": 542,
+        "non_eea": 540,
         "countries": {
-          "United States": 316,
-          "Ireland": 79,
+          "United States": 318,
+          "Ireland": 78,
           "Canada": 59,
           "Singapore": 58,
-          "India": 46,
           "United Kingdom": 44,
+          "India": 42,
           "Mexico": 27,
           "Japan": 12,
           "Germany": 11,
           "Spain": 10,
           "Australia": 9,
-          "France": 6,
+          "France": 7,
           "Taiwan": 4,
           "Romania": 4,
           "New Zealand": 3,
@@ -2429,7 +2429,7 @@
             "captures": 500,
             "revisions": 499,
             "first": "2024-01-18",
-            "last": "2026-12-19"
+            "last": "2026-12-21"
           }
         },
         {
@@ -2924,11 +2924,11 @@
           "evidence": [
             {
               "kind": "job",
-              "title": "Regional Sales Director, National Security Group",
+              "title": "Director, Ecosystem Operations",
               "location": "Remote, United States",
-              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8858174002",
+              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002",
               "matched": "Salesforce",
-              "excerpt": "terprise technology sales. A process- and data-driven approach to sales operations, including advanced use of Salesforce and other customer relationship management (CRM) and marketing automation tools. Experience selling or leadin"
+              "excerpt": "as they launch. Be the business owner of the partner technology stack, including the partner portal and PRM, Salesforce partner objects, the marketplace platform, and the integrations to CPQ, billing, and finance systems. Partner"
             }
           ],
           "question": "Is Salesforce a sub-processor? If it is, when was it added to the list, and were customers notified? If it never touches customer data, what is it used for?"
@@ -3057,32 +3057,32 @@
         "sensitivity_score": 10,
         "method": "llm",
         "preserved_without_key": true,
-        "source_documents_changed": true
+        "source_documents_changed": false
       },
       "jobs": {
         "ok": true,
-        "total": 232,
-        "placeable": 224,
-        "unplaceable": 8,
-        "eea": 52,
-        "non_eea": 172,
+        "total": 244,
+        "placeable": 235,
+        "unplaceable": 9,
+        "eea": 54,
+        "non_eea": 181,
         "countries": {
-          "United States": 91,
-          "United Kingdom": 41,
-          "Canada": 29,
+          "United States": 95,
+          "United Kingdom": 45,
+          "Canada": 30,
           "Poland": 19,
           "India": 18,
           "Netherlands": 12,
           "Singapore": 10,
+          "Ireland": 9,
           "Spain": 9,
           "Australia": 9,
-          "Ireland": 8,
+          "Germany": 9,
           "France": 8,
-          "Germany": 8,
           "Israel": 7,
+          "South Korea": 6,
           "Brazil": 6,
           "Japan": 5,
-          "South Korea": 5,
           "Mexico": 2,
           "Sweden": 2,
           "Austria": 1,
@@ -3096,7 +3096,7 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 11,
+            "count": 12,
             "examples": [
               {
                 "title": "Customer Success Architect",
@@ -3241,7 +3241,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 7,
+            "count": 8,
             "examples": [
               {
                 "title": "Data Scientist, Enterprise Analytics",
@@ -3251,18 +3251,18 @@
                 "excerpt": "ication, clustering, and survival analysis Deep, hands-on understanding of SQL in cloud data warehouses (like Snowflake SQL), including working with product usage and event data, and in business intelligence tools (Looker, Tablea"
               },
               {
+                "title": "Director, Ecosystem Operations",
+                "location": "Remote, United States",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002",
+                "matched": "Salesforce",
+                "excerpt": "as they launch. Be the business owner of the partner technology stack, including the partner portal and PRM, Salesforce partner objects, the marketplace platform, and the integrations to CPQ, billing, and finance systems. Partner"
+              },
+              {
                 "title": "Manager, Solutions Architects LATAM ",
                 "location": "Remote, Brazil",
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002",
                 "matched": "segment",
                 "excerpt": "AM Team: 1 to 3 Managers, or a larger group of SAs across Latin America The role Leads Managers or a large SA segment across Latin America. Owns regional standards for technical win rate, forecast quality, adoption, expansion i"
-              },
-              {
-                "title": "Regional Sales Director, National Security Group",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8858174002",
-                "matched": "Salesforce",
-                "excerpt": "terprise technology sales. A process- and data-driven approach to sales operations, including advanced use of Salesforce and other customer relationship management (CRM) and marketing automation tools. Experience selling or leadin"
               }
             ]
           },
@@ -3553,16 +3553,16 @@
       },
       "jobs": {
         "ok": true,
-        "total": 318,
-        "placeable": 318,
+        "total": 315,
+        "placeable": 315,
         "unplaceable": 0,
-        "eea": 126,
-        "non_eea": 192,
+        "eea": 127,
+        "non_eea": 188,
         "countries": {
-          "United States": 99,
+          "United States": 97,
           "Spain": 41,
-          "Canada": 26,
-          "United Kingdom": 25,
+          "United Kingdom": 26,
+          "Canada": 24,
           "Greece": 23,
           "Portugal": 21,
           "Poland": 15,
@@ -3574,13 +3574,13 @@
           "Romania": 8,
           "Japan": 6,
           "Singapore": 5,
-          "Costa Rica": 5,
           "Hungary": 5,
           "Australia": 4,
           "Netherlands": 4,
+          "Italy": 4,
+          "Costa Rica": 4,
           "Mexico": 4,
           "Brazil": 4,
-          "Italy": 3,
           "Sweden": 3,
           "Israel": 3,
           "France": 2,
@@ -3691,8 +3691,8 @@
               },
               {
                 "title": "Manager, Salesforce Revenue Cloud",
-                "location": "United States",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
+                "location": "India",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
                 "matched": "Salesforce",
                 "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
@@ -3888,7 +3888,7 @@
           "note": null,
           "archive": {
             "ok": false,
-            "reason": "ConnectionError"
+            "reason": "ConnectTimeout"
           }
         }
       ],
