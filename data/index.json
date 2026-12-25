@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:39:18+00:00",
+  "generated_at": "2026-12-25T10:45:52+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -158,7 +158,7 @@
             "captures": 194,
             "revisions": 193,
             "first": "2024-09-26",
-            "last": "2026-12-17"
+            "last": "2026-12-25"
           }
         },
         {
@@ -171,10 +171,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 104,
-            "revisions": 103,
+            "captures": 105,
+            "revisions": 104,
             "first": "2025-03-11",
-            "last": "2026-12-17"
+            "last": "2026-12-25"
           }
         }
       ],
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Mumbai, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Sydney, Australia",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Mumbai, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Sydney, Australia",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 544,
+        "total": 542,
         "placeable": 2,
-        "unplaceable": 542,
+        "unplaceable": 540,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -778,7 +778,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 3,
+            "count": 4,
             "examples": [
               {
                 "title": "GTM Data Specialist, Consumption & Revenue Operations",
@@ -1120,19 +1120,19 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 379,
-        "placeable": 379,
+        "total": 375,
+        "placeable": 375,
         "unplaceable": 0,
-        "eea": 64,
-        "non_eea": 315,
+        "eea": 63,
+        "non_eea": 312,
         "countries": {
-          "United States": 191,
+          "United States": 188,
           "Japan": 41,
           "France": 27,
           "United Kingdom": 22,
-          "Ireland": 18,
           "Singapore": 18,
           "Netherlands": 17,
+          "Ireland": 17,
           "Australia": 11,
           "South Korea": 10,
           "Mexico": 8,
@@ -1577,16 +1577,16 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 725,
-        "placeable": 654,
+        "total": 721,
+        "placeable": 650,
         "unplaceable": 71,
         "eea": 114,
-        "non_eea": 540,
+        "non_eea": 536,
         "countries": {
-          "United States": 318,
+          "United States": 315,
           "Ireland": 78,
           "Canada": 59,
-          "Singapore": 58,
+          "Singapore": 57,
           "United Kingdom": 44,
           "India": 42,
           "Mexico": 27,
@@ -2474,24 +2474,24 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 244,
-        "placeable": 235,
+        "total": 246,
+        "placeable": 237,
         "unplaceable": 9,
         "eea": 54,
-        "non_eea": 181,
+        "non_eea": 183,
         "countries": {
-          "United States": 95,
+          "United States": 97,
           "United Kingdom": 45,
-          "Canada": 30,
+          "Canada": 29,
           "Poland": 19,
           "India": 18,
           "Netherlands": 12,
           "Singapore": 10,
-          "Ireland": 9,
+          "Germany": 10,
           "Spain": 9,
+          "Ireland": 9,
           "Australia": 9,
-          "Germany": 9,
-          "France": 8,
+          "France": 7,
           "Israel": 7,
           "South Korea": 6,
           "Brazil": 6,
@@ -2654,7 +2654,7 @@
             "label": "Named internal tooling",
             "severity": "low",
             "why": "An internal stack named in a posting is a sub-processor hint to check against the published list.",
-            "count": 8,
+            "count": 7,
             "examples": [
               {
                 "title": "Data Scientist, Enterprise Analytics",
@@ -3054,14 +3054,14 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 315,
-        "placeable": 315,
+        "total": 316,
+        "placeable": 316,
         "unplaceable": 0,
-        "eea": 127,
+        "eea": 128,
         "non_eea": 188,
         "countries": {
           "United States": 97,
-          "Spain": 41,
+          "Spain": 42,
           "United Kingdom": 26,
           "Canada": 24,
           "Greece": 23,
@@ -3192,8 +3192,8 @@
               },
               {
                 "title": "Manager, Salesforce Revenue Cloud",
-                "location": "India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
+                "location": "United States",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
                 "matched": "Salesforce",
                 "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
@@ -3452,7 +3452,7 @@
           "note": null,
           "archive": {
             "ok": false,
-            "reason": "ConnectTimeout"
+            "reason": "ConnectionError"
           }
         }
       ],

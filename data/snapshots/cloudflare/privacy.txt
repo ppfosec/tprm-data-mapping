@@ -1,5 +1,5 @@
 # source: https://www.cloudflare.com/privacypolicy/
-# collected: 2026-12-24
+# collected: 2026-12-25
 
 This Privacy Policy is effective as of November 4th, 2025.
 An updated version of this Privacy Policy goes into effect January 15, 2027.
