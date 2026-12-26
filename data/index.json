@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:45:52+00:00",
+  "generated_at": "2026-12-26T10:14:59+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -1131,8 +1131,8 @@
           "France": 27,
           "United Kingdom": 22,
           "Singapore": 18,
-          "Netherlands": 17,
           "Ireland": 17,
+          "Netherlands": 17,
           "Australia": 11,
           "South Korea": 10,
           "Mexico": 8,
@@ -2488,8 +2488,8 @@
           "Netherlands": 12,
           "Singapore": 10,
           "Germany": 10,
-          "Spain": 9,
           "Ireland": 9,
+          "Spain": 9,
           "Australia": 9,
           "France": 7,
           "Israel": 7,
