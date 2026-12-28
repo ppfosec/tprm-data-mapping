@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:31:48+00:00",
+  "generated_at": "2026-12-28T11:48:27+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -171,22 +171,22 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 105,
-            "revisions": 104,
+            "captures": 106,
+            "revisions": 105,
             "first": "2025-03-11",
-            "last": "2026-12-25"
+            "last": "2026-12-27"
           }
         }
       ],
       "jobs": {
         "ok": true,
-        "total": 738,
-        "placeable": 737,
+        "total": 737,
+        "placeable": 736,
         "unplaceable": 1,
         "eea": 39,
-        "non_eea": 698,
+        "non_eea": 697,
         "countries": {
-          "United States": 596,
+          "United States": 595,
           "United Kingdom": 33,
           "Australia": 19,
           "Japan": 17,
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "698 of 737 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "697 of 736 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,7 +297,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 596 open roles"
+              "excerpt": "United States: 595 open roles"
             },
             {
               "kind": "stat",
@@ -640,9 +640,9 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 541,
+        "total": 540,
         "placeable": 2,
-        "unplaceable": 539,
+        "unplaceable": 538,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1120,19 +1120,19 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 375,
-        "placeable": 375,
+        "total": 374,
+        "placeable": 374,
         "unplaceable": 0,
         "eea": 63,
-        "non_eea": 312,
+        "non_eea": 311,
         "countries": {
           "United States": 188,
           "Japan": 41,
           "France": 27,
           "United Kingdom": 22,
-          "Singapore": 18,
           "Ireland": 17,
           "Netherlands": 17,
+          "Singapore": 17,
           "Australia": 11,
           "South Korea": 10,
           "Mexico": 8,
@@ -2474,17 +2474,17 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 246,
-        "placeable": 237,
+        "total": 245,
+        "placeable": 236,
         "unplaceable": 9,
         "eea": 54,
-        "non_eea": 183,
+        "non_eea": 182,
         "countries": {
           "United States": 97,
           "United Kingdom": 45,
           "Canada": 29,
           "Poland": 19,
-          "India": 18,
+          "India": 17,
           "Netherlands": 12,
           "Singapore": 10,
           "Germany": 10,
@@ -3054,11 +3054,11 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 316,
-        "placeable": 316,
+        "total": 315,
+        "placeable": 315,
         "unplaceable": 0,
         "eea": 128,
-        "non_eea": 188,
+        "non_eea": 187,
         "countries": {
           "United States": 97,
           "Spain": 42,
@@ -3068,17 +3068,17 @@
           "Portugal": 21,
           "Poland": 15,
           "Ireland": 13,
-          "India": 9,
           "Germany": 9,
           "Switzerland": 9,
-          "Romania": 8,
+          "India": 8,
           "Norway": 8,
+          "Romania": 8,
           "Japan": 6,
           "Singapore": 5,
           "Hungary": 5,
           "Australia": 4,
-          "Italy": 4,
           "Netherlands": 4,
+          "Italy": 4,
           "Costa Rica": 4,
           "Mexico": 4,
           "Brazil": 4,
@@ -3192,8 +3192,8 @@
               },
               {
                 "title": "Manager, Salesforce Revenue Cloud",
-                "location": "India",
-                "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
+                "location": "United States",
+                "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
                 "matched": "Salesforce",
                 "excerpt": "ations deliver on the promise of AI. What is The Role This role is responsible for leading the migration from Salesforce CPQ to Revenue Cloud and being responsible for the end-to-end Quote-to-Cash capability. The manager will ensu"
               }
@@ -3439,7 +3439,7 @@
           "note": null,
           "archive": {
             "ok": false,
-            "reason": "ReadTimeout"
+            "reason": "ConnectionError"
           }
         },
         {
