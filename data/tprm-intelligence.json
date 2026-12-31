@@ -612,10 +612,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 196,
-            "revisions": 195,
+            "captures": 198,
+            "revisions": 197,
             "first": "2024-09-26",
-            "last": "2026-12-29"
+            "last": "2026-12-31"
           }
         },
         {
@@ -1053,10 +1053,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 355,
-            "revisions": 354,
+            "captures": 354,
+            "revisions": 353,
             "first": "2021-09-03",
-            "last": "2026-12-27"
+            "last": "2026-12-20"
           }
         },
         {
@@ -1190,9 +1190,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 534,
+        "total": 533,
         "placeable": 2,
-        "unplaceable": 532,
+        "unplaceable": 531,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -1562,10 +1562,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 25,
-            "revisions": 24,
+            "captures": 26,
+            "revisions": 25,
             "first": "2024-05-24",
-            "last": "2026-12-27"
+            "last": "2026-12-31"
           }
         }
       ],
@@ -1993,10 +1993,10 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 256,
-            "revisions": 255,
+            "captures": 255,
+            "revisions": 254,
             "first": "2022-05-27",
-            "last": "2026-12-27"
+            "last": "2026-12-10"
           }
         },
         {
@@ -2135,18 +2135,18 @@
       },
       "jobs": {
         "ok": true,
-        "total": 720,
-        "placeable": 648,
-        "unplaceable": 72,
+        "total": 717,
+        "placeable": 646,
+        "unplaceable": 71,
         "eea": 114,
-        "non_eea": 534,
+        "non_eea": 532,
         "countries": {
-          "United States": 312,
+          "United States": 311,
           "Ireland": 78,
           "Singapore": 59,
           "Canada": 58,
           "United Kingdom": 44,
-          "India": 42,
+          "India": 41,
           "Mexico": 27,
           "Japan": 12,
           "Germany": 11,
@@ -3054,11 +3054,11 @@
       },
       "jobs": {
         "ok": true,
-        "total": 244,
-        "placeable": 235,
+        "total": 243,
+        "placeable": 234,
         "unplaceable": 9,
         "eea": 54,
-        "non_eea": 181,
+        "non_eea": 180,
         "countries": {
           "United States": 97,
           "United Kingdom": 45,
@@ -3068,14 +3068,14 @@
           "Netherlands": 12,
           "Singapore": 10,
           "Germany": 10,
-          "Spain": 9,
           "Ireland": 9,
+          "Spain": 9,
           "Australia": 9,
           "France": 7,
           "Israel": 7,
           "South Korea": 6,
           "Japan": 5,
-          "Brazil": 5,
+          "Brazil": 4,
           "Mexico": 2,
           "Sweden": 2,
           "Austria": 1,
@@ -3546,25 +3546,25 @@
       },
       "jobs": {
         "ok": true,
-        "total": 297,
-        "placeable": 297,
+        "total": 295,
+        "placeable": 295,
         "unplaceable": 0,
         "eea": 120,
-        "non_eea": 177,
+        "non_eea": 175,
         "countries": {
-          "United States": 89,
+          "United States": 88,
           "Spain": 41,
           "United Kingdom": 25,
-          "Canada": 23,
           "Greece": 22,
+          "Canada": 22,
           "Portugal": 20,
           "Poland": 14,
           "Ireland": 12,
           "India": 9,
           "Germany": 9,
           "Switzerland": 8,
-          "Norway": 7,
           "Romania": 7,
+          "Norway": 7,
           "Japan": 6,
           "Singapore": 5,
           "Australia": 4,
@@ -3993,13 +3993,13 @@
       },
       "jobs": {
         "ok": true,
-        "total": 82,
-        "placeable": 78,
+        "total": 81,
+        "placeable": 77,
         "unplaceable": 4,
         "eea": 6,
-        "non_eea": 72,
+        "non_eea": 71,
         "countries": {
-          "United States": 62,
+          "United States": 61,
           "United Kingdom": 11,
           "Germany": 6,
           "Australia": 3,
