@@ -1,5 +1,5 @@
 # source: https://www.anthropic.com/legal/commercial-terms
-# collected: 2026-12-31
+# collected: 2027-01-01
 
 Services
 Welcome to Anthropic!

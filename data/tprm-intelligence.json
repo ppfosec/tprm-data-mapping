@@ -612,10 +612,10 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 198,
-            "revisions": 197,
+            "captures": 201,
+            "revisions": 200,
             "first": "2024-09-26",
-            "last": "2026-12-31"
+            "last": "2027-01-01"
           }
         },
         {
@@ -640,7 +640,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "695 of 734 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "696 of 735 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -649,7 +649,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 593 open roles"
+              "excerpt": "United States: 594 open roles"
             },
             {
               "kind": "stat",
@@ -783,13 +783,13 @@
       },
       "jobs": {
         "ok": true,
-        "total": 735,
-        "placeable": 734,
+        "total": 736,
+        "placeable": 735,
         "unplaceable": 1,
         "eea": 39,
-        "non_eea": 695,
+        "non_eea": 696,
         "countries": {
-          "United States": 593,
+          "United States": 594,
           "United Kingdom": 33,
           "Australia": 19,
           "Japan": 17,
@@ -1190,9 +1190,9 @@
       },
       "jobs": {
         "ok": true,
-        "total": 533,
+        "total": 531,
         "placeable": 2,
-        "unplaceable": 531,
+        "unplaceable": 529,
         "eea": 0,
         "non_eea": 2,
         "countries": {
@@ -3054,13 +3054,13 @@
       },
       "jobs": {
         "ok": true,
-        "total": 243,
-        "placeable": 234,
+        "total": 242,
+        "placeable": 233,
         "unplaceable": 9,
         "eea": 54,
-        "non_eea": 180,
+        "non_eea": 179,
         "countries": {
-          "United States": 97,
+          "United States": 96,
           "United Kingdom": 45,
           "Canada": 29,
           "Poland": 19,
@@ -3068,8 +3068,8 @@
           "Netherlands": 12,
           "Singapore": 10,
           "Germany": 10,
-          "Ireland": 9,
           "Spain": 9,
+          "Ireland": 9,
           "Australia": 9,
           "France": 7,
           "Israel": 7,
@@ -3546,19 +3546,19 @@
       },
       "jobs": {
         "ok": true,
-        "total": 295,
-        "placeable": 295,
+        "total": 293,
+        "placeable": 293,
         "unplaceable": 0,
-        "eea": 120,
+        "eea": 118,
         "non_eea": 175,
         "countries": {
           "United States": 88,
-          "Spain": 41,
+          "Spain": 40,
           "United Kingdom": 25,
-          "Greece": 22,
           "Canada": 22,
-          "Portugal": 20,
-          "Poland": 14,
+          "Greece": 21,
+          "Portugal": 19,
+          "Poland": 13,
           "Ireland": 12,
           "India": 9,
           "Germany": 9,
@@ -3993,19 +3993,19 @@
       },
       "jobs": {
         "ok": true,
-        "total": 81,
-        "placeable": 77,
+        "total": 80,
+        "placeable": 76,
         "unplaceable": 4,
         "eea": 6,
-        "non_eea": 71,
+        "non_eea": 70,
         "countries": {
-          "United States": 61,
+          "United States": 60,
           "United Kingdom": 11,
           "Germany": 6,
           "Australia": 3,
           "Japan": 1
         },
-        "scanned": 22,
+        "scanned": 21,
         "signals": [
           {
             "key": "oncall",

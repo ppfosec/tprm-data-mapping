@@ -1,5 +1,5 @@
 # source: https://www.anthropic.com/legal/data-processing-addendum
-# collected: 2026-12-31
+# collected: 2027-01-01
 
 Definitions
 This Data Processing Addendum (
