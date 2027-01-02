@@ -1,5 +1,5 @@
 # source: https://www.cloudflare.com/cloudflare-customer-dpa/
-# collected: 2027-01-01
+# collected: 2027-01-02
 
 Version 6.4, effective April 3, 2026
 Cloudflare, Inc.

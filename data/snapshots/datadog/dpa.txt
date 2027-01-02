@@ -1,5 +1,5 @@
 # source: https://www.datadoghq.com/legal/data-processing-addendum/
-# collected: 2027-01-01
+# collected: 2027-01-02
 
 Product
 Infrastructure

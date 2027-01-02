@@ -1,5 +1,5 @@
 # source: https://www.elastic.co/legal/privacy-statement
-# collected: 2027-01-01
+# collected: 2027-01-02
 
 General Privacy Statement
 Last Updated:

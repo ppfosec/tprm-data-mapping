@@ -1,5 +1,5 @@
 # source: https://www.anthropic.com/legal/privacy
-# collected: 2027-01-01
+# collected: 2027-01-02
 
 Collection of Personal Data
 Anthropic is an AI safety and research company working to build reliable, interpretable, and steerable AI systems.

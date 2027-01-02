@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:19:29+00:00",
+  "generated_at": "2027-01-02T10:33:16+00:00",
   "vendor_count": 8,
   "signal_catalogue": [
     {
@@ -155,8 +155,8 @@
           "diff": null,
           "archive": {
             "ok": true,
-            "captures": 201,
-            "revisions": 200,
+            "captures": 202,
+            "revisions": 201,
             "first": "2024-09-26",
             "last": "2027-01-01"
           }
@@ -171,22 +171,22 @@
           "note": null,
           "archive": {
             "ok": true,
-            "captures": 108,
-            "revisions": 107,
+            "captures": 109,
+            "revisions": 108,
             "first": "2025-03-11",
-            "last": "2026-12-30"
+            "last": "2027-01-01"
           }
         }
       ],
       "jobs": {
         "ok": true,
-        "total": 736,
-        "placeable": 735,
+        "total": 737,
+        "placeable": 736,
         "unplaceable": 1,
         "eea": 39,
-        "non_eea": 696,
+        "non_eea": 697,
         "countries": {
-          "United States": 594,
+          "United States": 595,
           "United Kingdom": 33,
           "Australia": 19,
           "Japan": 17,
@@ -212,17 +212,17 @@
             "examples": [
               {
                 "title": "Applied AI Architect",
-                "location": "Mumbai, India",
-                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-                "matched": "across time zones",
-                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-              },
-              {
-                "title": "Applied AI Architect",
                 "location": "Sydney, Australia",
                 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
                 "matched": "across time zones",
                 "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+              },
+              {
+                "title": "Applied AI Architect",
+                "location": "Mumbai, India",
+                "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+                "matched": "across time zones",
+                "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
               },
               {
                 "title": "Applied AI Architect,Cybersecurity",
@@ -288,7 +288,7 @@
           "rule": "residency_vs_workforce",
           "severity": "high",
           "headline": "European residency language, largely non-European workforce",
-          "detail": "696 of 735 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
+          "detail": "697 of 736 placeable roles name no EEA site — most prominently United States, United Kingdom, Australia. Storage location and personnel location are different controls, and only one of them is in the clause.",
           "claim": {
             "kind": "privacy",
             "text": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
@@ -297,7 +297,7 @@
           "evidence": [
             {
               "kind": "stat",
-              "excerpt": "United States: 594 open roles"
+              "excerpt": "United States: 595 open roles"
             },
             {
               "kind": "stat",
@@ -328,18 +328,18 @@
             {
               "kind": "job",
               "title": "Applied AI Architect",
-              "location": "Mumbai, India",
-              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-              "matched": "across time zones",
-              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
-            },
-            {
-              "kind": "job",
-              "title": "Applied AI Architect",
               "location": "Sydney, Australia",
               "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
               "matched": "across time zones",
               "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the Australia market You may be a good fit if you"
+            },
+            {
+              "kind": "job",
+              "title": "Applied AI Architect",
+              "location": "Mumbai, India",
+              "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+              "matched": "across time zones",
+              "excerpt": "ntain strong knowledge of the latest developments in LLM capabilities and implementation patterns Collaborate across time zones with global teams while serving as the technical expert for the India market You may be a good fit if you hav"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
@@ -1570,16 +1570,16 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 717,
-        "placeable": 646,
+        "total": 716,
+        "placeable": 645,
         "unplaceable": 71,
         "eea": 114,
-        "non_eea": 532,
+        "non_eea": 531,
         "countries": {
           "United States": 311,
           "Ireland": 78,
           "Singapore": 59,
-          "Canada": 58,
+          "Canada": 57,
           "United Kingdom": 44,
           "India": 41,
           "Mexico": 27,
@@ -2467,13 +2467,13 @@
       ],
       "jobs": {
         "ok": true,
-        "total": 242,
-        "placeable": 233,
+        "total": 240,
+        "placeable": 231,
         "unplaceable": 9,
         "eea": 54,
-        "non_eea": 179,
+        "non_eea": 177,
         "countries": {
-          "United States": 96,
+          "United States": 94,
           "United Kingdom": 45,
           "Canada": 29,
           "Poland": 19,
@@ -2481,8 +2481,8 @@
           "Netherlands": 12,
           "Singapore": 10,
           "Germany": 10,
-          "Spain": 9,
           "Ireland": 9,
+          "Spain": 9,
           "Australia": 9,
           "France": 7,
           "Israel": 7,
@@ -2502,15 +2502,8 @@
             "label": "Distributed across time zones",
             "severity": "high",
             "why": "Deliberately spread across zones, so the people touching your tenant are as well.",
-            "count": 12,
+            "count": 11,
             "examples": [
-              {
-                "title": "Customer Success Architect",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
-                "matched": "across time zones",
-                "excerpt": "questions, guide roadmaps, and navigate escalations. We work in an all-remote, asynchronous way, coordinating across time zones to support a focused set of strategic accounts and ensure long-term customer success. The base salary range f"
-              },
               {
                 "title": "Customer Success Architect, Australia",
                 "location": "Remote, Australia",
@@ -2524,6 +2517,13 @@
                 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937803002",
                 "matched": "distributed team",
                 "excerpt": "ks or opportunities, and recommend actionable next steps. Comfort working both independently and as part of a distributed team, with attention to detail and alignment to GitLab’s values. Openness to travel as needed and to apply transfe"
+              },
+              {
+                "title": "Customer Success Architect, Japan",
+                "location": "Remote, Japan",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8880999002",
+                "matched": "across time zones",
+                "excerpt": "te escalations, and help them realize measurable value from GitLab. Composed of team members working remotely across time zones, we operate asynchronously to support a focused set of strategic accounts across the region. It's a team well"
               }
             ]
           },
@@ -2634,9 +2634,9 @@
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               },
               {
-                "title": "Customer Success Architect",
-                "location": "Remote, United States",
-                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
+                "title": "Customer Success Architect, Australia",
+                "location": "Remote, Australia",
+                "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002",
                 "matched": "itar",
                 "excerpt": "or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartim"
               }
@@ -2722,19 +2722,19 @@
           "evidence": [
             {
               "kind": "job",
-              "title": "Customer Success Architect",
-              "location": "Remote, United States",
-              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
-              "matched": "across time zones",
-              "excerpt": "questions, guide roadmaps, and navigate escalations. We work in an all-remote, asynchronous way, coordinating across time zones to support a focused set of strategic accounts and ensure long-term customer success. The base salary range f"
-            },
-            {
-              "kind": "job",
               "title": "Customer Success Architect, Australia",
               "location": "Remote, Australia",
               "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002",
               "matched": "across time zones",
               "excerpt": "te escalations, and help them realize measurable value from GitLab. Composed of team members working remotely across time zones, we operate asynchronously to support a focused set of strategic accounts across the region. It's a team well"
+            },
+            {
+              "kind": "job",
+              "title": "Customer Success Architect, France",
+              "location": "Remote, France",
+              "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937803002",
+              "matched": "distributed team",
+              "excerpt": "ks or opportunities, and recommend actionable next steps. Comfort working both independently and as part of a distributed team, with attention to detail and alignment to GitLab’s values. Openness to travel as needed and to apply transfe"
             }
           ],
           "question": "For out-of-hours incidents, who is on the rotation, where are they, and is their access to customer data logged and reviewable by the customer?"
